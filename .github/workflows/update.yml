@@ -1,9 +1,9 @@
 name: Weekly update & deploy
 
 on:
-  # 每週一 08:00 台灣時間（= 週一 00:00 UTC）
+  # 每週一 08:23 台灣時間（= 週一 00:23 UTC）；避開整點，GitHub 排程延遲較少
   schedule:
-    - cron: "0 0 * * 1"
+    - cron: "23 0 * * 1"
   # 第一次上傳檔案（push）就會自動執行，不需手動啟動
   push:
     branches: [main, master]

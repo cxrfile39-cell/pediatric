@@ -83,7 +83,10 @@ SPECIALTIES = [
      '("Neoplasms"[Mesh] OR "Hematologic Diseases"[Mesh] OR leukemi*[tiab] OR lymphoma*[tiab] OR '
      'neuroblastoma[tiab] OR "brain tumo*"[tiab] OR sarcoma*[tiab] OR "Wilms"[tiab] OR "sickle cell"[tiab] '
      'OR thalassemi*[tiab] OR hemophilia[tiab] OR "immune thrombocytopeni*"[tiab] OR "CAR-T"[tiab] OR '
-     '"childhood cancer"[tiab])'),
+     '"childhood cancer"[tiab] OR "aplastic anemia"[tiab] OR "aplastic anaemia"[tiab] OR '
+     '"bone marrow failure"[tiab] OR "Fanconi anemia"[tiab] OR "Diamond-Blackfan"[tiab] OR neutropeni*[tiab] OR '
+     '"hemophagocytic lymphohistiocytosis"[tiab] OR "von Willebrand"[tiab] OR "venous thromboembolism"[tiab] OR '
+     '"iron deficiency"[tiab] OR "hematopoietic stem cell transplant*"[tiab])'),
     ("Pediatric Hospital Medicine",
      '("Hospitalists"[Mesh] OR "Hospitals, Pediatric"[Mesh] OR "hospital medicine"[tiab] OR '
      'hospitalist*[tiab] OR "hospitalized child*"[tiab] OR "length of stay"[tiab] OR bronchiolitis[tiab] '
@@ -236,7 +239,7 @@ MONTHS = {m: i for i, m in enumerate(
 
 def pub_date(art):
     """Return (display string, sortable ISO date)."""
-    for path in ("Journal/JournalIssue/PubDate", "ArticleDate"):
+    for path in ("ArticleDate", "Journal/JournalIssue/PubDate"):   # 優先網路上線日期
         d = art.find(path)
         if d is None:
             continue
@@ -451,6 +454,28 @@ def write_json(path, obj):
     path.write_text(json.dumps(obj, ensure_ascii=False), encoding="utf-8")
 
 
+KEEP_ABSTRACT_WEEKS = int(os.environ.get("KEEP_ABSTRACT_WEEKS", "26"))
+
+
+def slim_archives(now, arch):
+    """超過 KEEP_ABSTRACT_WEEKS 週的週次存檔移除摘要，控制網站大小（標題、書目、IF 保留）。"""
+    cutoff = (this_monday(now) - timedelta(weeks=KEEP_ABSTRACT_WEEKS)).strftime("%Y-%m-%d")
+    for f in sorted(arch.glob("????-??-??.json")):
+        if f.stem >= cutoff:
+            continue
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if d.get("slim"):
+            continue
+        for a in d.get("articles", []):
+            a.pop("abstract", None)
+        d["slim"] = True
+        write_json(f, d)
+        print(f"Slimmed archive {f.name}")
+
+
 def weekly(now, arch):
     monday = this_monday(now)
     event = os.environ.get("RUN_EVENT", "")
@@ -477,6 +502,7 @@ def main():
     now = datetime.now(TPE)
     arch = ROOT / "site" / "archive"
     weekly(now, arch)
+    slim_archives(now, arch)
     write_index(arch)
     # 30 天／1 年／2 年改由網頁即時查詢 PubMed，不再預先回補
 
