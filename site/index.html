@@ -132,6 +132,15 @@
   .iosg-box ol{text-align:left;margin:0 0 10px;padding-left:1.4em;line-height:1.9}
   .iosg-box li::marker{color:var(--c2);font-weight:700}
   .iosg-box li svg{vertical-align:-5px;margin-left:4px}
+  .iosg-lead{margin:0 0 12px;color:var(--muted);font-size:.9rem}
+  .ptabs{display:flex;gap:6px;justify-content:center;margin-bottom:12px}
+  .ptabs button{padding:4px 12px;font-size:.84rem;box-shadow:0 3px 0 var(--c1)}
+  .ptabs button.on{background:var(--c1);color:#fff}
+  .pane{display:none}.pane.on{display:block}
+  #doInstall{margin:0 0 12px}
+  .meta .hbtn{background:none;padding:0}
+  .meta .hbtn button{padding:2px 12px;font-size:.84rem;background:#fff;color:var(--c1);border-color:#fff;box-shadow:0 3px 0 var(--c2)}
+  .acts .inst{border-color:var(--c2);color:var(--c2);box-shadow:0 3px 0 var(--c2)}
   .iosg-note{font-size:.82rem;color:var(--muted);margin:0 0 12px;text-align:left}
   .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--c1);color:#fff;
          padding:10px 18px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:50;box-shadow:0 4px 0 var(--c2)}
@@ -287,6 +296,7 @@
         <span>下次更新 <b id="next">計算中…</b></span>
         <span>收錄範圍 <b id="span">—</b></span>
         <span>製作者 <strong class="maker">JH CHIU MD × Claude 5.5</strong></span>
+        <span class="hbtn"><button id="installBtn2" title="教你把網站加到手機主畫面">📱 加到主畫面</button></span>
         <span class="visits" id="visits" hidden>瀏覽人次 <b id="visitN">—</b></span>
       </div>
     </div>
@@ -333,7 +343,7 @@
       <div class="acts">
         <button id="shareBtn" title="複製目前篩選畫面的連結">🔗 分享</button>
         <button id="risBtn" title="把目前列出的文章匯出成 RIS（EndNote／Zotero／Mendeley 可匯入）">📥 匯出引用</button>
-        <button id="installBtn" hidden title="把網站加到手機主畫面">📱 安裝 App</button>
+        <button id="installBtn" class="inst" title="教你把網站加到手機主畫面，像 App 一樣使用">📱 加到主畫面</button>
       </div>
     </div>
     <div class="past" id="past"></div>
@@ -353,7 +363,7 @@
       <li><b>關鍵字搜尋</b>：7 天時在本週收錄的文章中搜尋；30 天／1 年／2 年時，關鍵字會直接加入 PubMed 查詢條件。</li>
       <li><b>瀏覽人次</b>：頁首顯示網站累計瀏覽人次，由 GoatCounter 統計（不使用 cookie、不收集個人資料；短時間內重新整理不重複計算），僅供參考。</li>
       <li><b>日期</b>：優先顯示文章的網路上線日期（electronic publication），沒有時才顯示期刊出刊日期。</li>
-      <li><b>小工具</b>：⭐ 收藏（存在這台裝置的瀏覽器，跨週次保留）；📥 匯出引用（目前列出的文章匯出為 RIS，可匯入 EndNote／Zotero／Mendeley）；🔗 分享（網址會記住區間、週次、次專科、類型、關鍵字與排序）；📱 安裝 App（兒科寶寶圖示，從主畫面打開為全螢幕；Android Chrome 會跳出安裝提示或按「安裝 App」，iPhone 點按鈕會顯示 Safari「分享 → 加入主畫面」步驟）；🔥 高 IF 為 IF≥10，🆕 新指引為當週新收錄的共識／指引。</li>
+      <li><b>小工具</b>：⭐ 收藏（存在這台裝置的瀏覽器，跨週次保留）；📥 匯出引用（目前列出的文章匯出為 RIS，可匯入 EndNote／Zotero／Mendeley）；🔗 分享（網址會記住區間、週次、次專科、類型、關鍵字與排序）；📱 加到主畫面（頁首與工具列的按鈕會依裝置顯示 iPhone／Android／電腦的加入步驟；加入後為兒科寶寶圖示、全螢幕開啟）；🔥 高 IF 為 IF≥10，🆕 新指引為當週新收錄的共識／指引。</li>
       <li><b>收錄類型</b>：Journal Article、Review、Systematic Review、Meta-Analysis、Guideline、Practice Guideline、Consensus Development Conference。</li>
       <li><b>排除</b>：Comment、Editorial、Letter、Erratum、Case Reports、Retracted Publication、Preprint；並限定<b>有摘要</b>、<b>英文</b>。</li>
       <li><b>篇數</b>：所有區間皆<b>不限篇數</b>，符合條件的文章全部列出；同一篇符合多個次專科時只列一次。</li>
@@ -378,15 +388,39 @@
 <div class="iosg" id="iosGuide" hidden>
   <div class="iosg-box" role="dialog" aria-labelledby="iosgT">
     <img src="icons/apple-touch-icon.png" alt="" width="64" height="64">
-    <h3 id="iosgT">加到 iPhone 主畫面</h3>
-    <ol>
-      <li>點 Safari 下方的<b>分享</b>按鈕
-        <svg viewBox="0 0 24 24" width="22" height="22" aria-label="分享圖示"><path d="M12 3v12M7 8l5-5 5 5" stroke="#12355B" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 11v9h14v-9" stroke="#12355B" stroke-width="2.2" fill="none" stroke-linejoin="round"/></svg></li>
-      <li>往下滑，選<b>「加入主畫面」</b></li>
-      <li>右上角按<b>「新增」</b>，主畫面就會出現兒科寶寶圖示</li>
-    </ol>
-    <p class="iosg-note">若是從 LINE、Facebook 等 App 內開啟，請先點右上角選單改用 <b>Safari</b> 開啟。</p>
-    <button id="iosClose" class="primary">知道了</button>
+    <h3 id="iosgT">把網站加到主畫面</h3>
+    <p class="iosg-lead">加入後會出現兒科寶寶圖示，點開是全螢幕，就像一般 App。</p>
+    <div class="ptabs" role="tablist">
+      <button data-p="ios">iPhone／iPad</button><button data-p="android">Android</button><button data-p="pc">電腦</button>
+    </div>
+    <div class="pane" data-p="ios">
+      <ol>
+        <li>用 <b>Safari</b> 打開本網站</li>
+        <li>點畫面下方（iPad 在右上方）的<b>分享</b>按鈕
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-label="分享圖示"><path d="M12 3v12M7 8l5-5 5 5" stroke="#12355B" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 11v9h14v-9" stroke="#12355B" stroke-width="2.2" fill="none" stroke-linejoin="round"/></svg></li>
+        <li>往下滑，選<b>「加入主畫面」</b></li>
+        <li>右上角按<b>「新增」</b></li>
+      </ol>
+      <p class="iosg-note">從 LINE、Facebook 等 App 內打開時看不到這個選項，請先點右上角選單改用 Safari 開啟。</p>
+    </div>
+    <div class="pane" data-p="android">
+      <ol>
+        <li>用 <b>Chrome</b> 打開本網站</li>
+        <li>若畫面下方跳出<b>「安裝」</b>提示，直接點它即可</li>
+        <li>沒有提示時：點右上角 <b>⋮</b> 選單</li>
+        <li>選<b>「加到主畫面」</b>或<b>「安裝應用程式」</b>，再按<b>「安裝」</b></li>
+      </ol>
+      <button id="doInstall" class="primary" hidden>📲 立即安裝</button>
+    </div>
+    <div class="pane" data-p="pc">
+      <ol>
+        <li>用 <b>Chrome</b> 或 <b>Edge</b> 打開本網站</li>
+        <li>點網址列右側的<b>安裝</b>圖示（螢幕加箭頭），或右上角選單 →<b>「安裝兒科次專科最新文獻週報」</b></li>
+        <li>安裝後會出現在桌面／開始選單，像程式一樣開啟</li>
+      </ol>
+      <p class="iosg-note">Mac 的 Safari：選單「檔案」→「加入 Dock」。</p>
+    </div>
+    <button id="iosClose">知道了</button>
   </div>
 </div>
 <footer>
@@ -960,22 +994,38 @@ function shareLink() {
   }, 350);
 }
 
-// ===== 📱 加到手機主畫面 =====
+// ===== 📱 加到手機主畫面：按鈕永遠顯示，點了顯示各裝置步驟 =====
 let installEvt = null;
-// Android Chrome：保留瀏覽器自己的安裝提示，同時顯示「安裝 App」按鈕
-window.addEventListener("beforeinstallprompt", e => { installEvt = e; $("installBtn").hidden = false; });
-window.addEventListener("appinstalled", () => { $("installBtn").hidden = true; toast("📱 已加到主畫面"); });
-function installApp() {
-  if (installEvt) { installEvt.prompt(); installEvt.userChoice.finally(() => { installEvt = null; $("installBtn").hidden = true; }); }
-}
-const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) && !window.MSStream;
+const UA = navigator.userAgent;
+const isIOS = /iPhone|iPad|iPod/i.test(UA) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const isAndroid = /Android/i.test(UA);
 const standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
-if (isIOS && !standalone) {
-  $("installBtn").hidden = false;
-  $("installBtn").onclick = () => { $("iosGuide").hidden = false; };
-  $("iosClose").onclick = () => { $("iosGuide").hidden = true; };
-  $("iosGuide").onclick = e => { if (e.target.id === "iosGuide") $("iosGuide").hidden = true; };
+// Android Chrome：保留瀏覽器自己的安裝提示，並讓「立即安裝」可直接觸發
+window.addEventListener("beforeinstallprompt", e => { installEvt = e; $("doInstall").hidden = false; });
+window.addEventListener("appinstalled", () => { toast("📱 已加到主畫面"); $("iosGuide").hidden = true; });
+function showPane(p) {
+  document.querySelectorAll("#iosGuide .ptabs button").forEach(b => b.classList.toggle("on", b.dataset.p === p));
+  document.querySelectorAll("#iosGuide .pane").forEach(d => d.classList.toggle("on", d.dataset.p === p));
 }
+function openInstallGuide() {
+  if (standalone) { toast("📱 你已經是從主畫面打開的 App 了"); return; }
+  showPane(isIOS ? "ios" : isAndroid ? "android" : "pc");
+  $("doInstall").hidden = !installEvt;
+  $("iosGuide").hidden = false;
+}
+document.querySelector("#iosGuide .ptabs").addEventListener("click", e => {
+  const b = e.target.closest("button[data-p]"); if (b) showPane(b.dataset.p);
+});
+$("doInstall").onclick = () => {
+  if (!installEvt) return;
+  installEvt.prompt();
+  installEvt.userChoice.finally(() => { installEvt = null; $("doInstall").hidden = true; });
+};
+$("iosClose").onclick = () => { $("iosGuide").hidden = true; };
+$("iosGuide").onclick = e => { if (e.target.id === "iosGuide") $("iosGuide").hidden = true; };
+$("installBtn").onclick = openInstallGuide;
+$("installBtn2").onclick = openInstallGuide;
+if (standalone) { $("installBtn").hidden = true; $("installBtn2").parentElement.hidden = true; }
 
 let toastTimer = null;
 function toast(msg) {
@@ -1023,7 +1073,6 @@ $("week").addEventListener("change", e => { window.scrollTo({top: 0, behavior: "
 $("favBtn").onclick = () => { if (state.data) setFavMode(!favMode); };
 $("risBtn").onclick = exportRIS;
 $("shareBtn").onclick = shareLink;
-if (!isIOS) $("installBtn").onclick = installApp;
 $("hiOnly").addEventListener("change", e => {
   hiOnly = e.target.checked; $("hiLab").classList.toggle("on", hiOnly);
   if (!state.data) return;
