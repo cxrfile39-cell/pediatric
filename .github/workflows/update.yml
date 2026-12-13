@@ -49,7 +49,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data site/data.json site/archive
+          git add -A -- site/data.json site/archive  # data/ 資料夾已移除，不再加入
           if git diff --cached --quiet; then
             echo "No changes"
           else
