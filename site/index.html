@@ -3,6 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12355B">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="兒科文獻">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>兒科次專科最新文獻週報 | Pediatric Literature Weekly</title>
 <meta name="description" content="依兒科次專科分類，每週一自動更新 PubMed 最新 journal article、review 與 guideline。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -90,13 +98,33 @@
 
   .ranges{grid-column:1/-1;margin-bottom:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:14px;padding:10px 14px;background:#fff;
           border:2.5px solid var(--c1);border-radius:20px;box-shadow:0 5px 0 var(--c2-soft)}
-  @media (max-width:600px){.ranges{gap:6px;padding:8px 10px}.ranges .rl{width:100%;margin:0 0 2px 4px;font-size:.9rem}
+  @media (max-width:600px){.ranges .favbtn{margin-left:0;flex-basis:100%}.acts{width:100%}.acts button{flex:1}
+    .ranges{gap:6px;padding:8px 10px}.ranges .rl{width:100%;margin:0 0 2px 4px;font-size:.9rem}
     .ranges button{flex:1;padding:5px 0;font-size:.85rem}}
   .ranges .rl{font-weight:700;color:var(--c1);margin-right:4px}
   .ranges button{padding:5px 14px;box-shadow:0 3px 0 var(--c1)}
   .ranges button.on{background:var(--c1);color:#fff}
   .ranges button.on:hover{color:#fff}
   #week.hide{display:none}
+  .acts{display:flex;gap:8px;flex-wrap:wrap}
+  .acts button{padding:6px 12px;font-size:.85rem;box-shadow:0 3px 0 var(--c1)}
+  .ranges .favbtn{margin-left:auto;border-color:var(--c2);color:var(--c2);box-shadow:0 3px 0 var(--c2)}
+  .ranges .favbtn b{background:var(--c2);color:#fff;border-radius:999px;padding:0 7px;font-size:.78rem}
+  .ranges .favbtn.on{background:var(--c2);color:#fff}
+  .ranges .favbtn.on b{background:#fff;color:var(--c2)}
+  #hiLab.on{background:var(--c2);border-color:var(--c2);color:#fff}
+  article.card h3{padding-right:34px}
+  .star{position:absolute;top:10px;right:10px;width:32px;height:32px;padding:0;border:none;box-shadow:none;background:none;
+        font-size:1.35rem;line-height:1;color:var(--c1);opacity:.45;cursor:pointer}
+  .star:hover{transform:scale(1.15);box-shadow:none;opacity:.8}
+  .star.on{color:var(--c2);opacity:1}
+  .badge{display:inline-block;font-size:.72rem;font-weight:700;border-radius:999px;padding:0 8px;margin-right:4px;vertical-align:1px}
+  .badge.hot{background:var(--c1);color:#fff}
+  .badge.new{background:var(--c2);color:#fff;animation:pulse 2s ease-in-out infinite}
+  @keyframes pulse{50%{transform:scale(1.08)}}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--c1);color:#fff;
+         padding:10px 18px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:50;box-shadow:0 4px 0 var(--c2)}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
   .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
   .search{flex:1;min-width:200px;position:relative}
   .search svg{position:absolute;left:14px;top:50%;width:20px;height:20px;transform:translateY(-50%)}
@@ -265,10 +293,12 @@
     <button data-r="30">30 天</button>
     <button data-r="365">1 年</button>
     <button data-r="730">2 年</button>
+    <button id="favBtn" class="favbtn" title="我的收藏（存在這台裝置的瀏覽器）">⭐ 收藏 <b id="favN">0</b></button>
   </div>
   <aside>
     <h2><svg viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 .9-5.1 4.9 1.3 7L12 17.8 5.8 21.3l1.3-7L2 9.4l7-.9z" fill="#E4572E"/></svg>文章類型</h2>
     <div class="types" id="types"></div>
+    <div class="types"><label id="hiLab"><input type="checkbox" id="hiOnly">🔥 只看高 IF（≥10）</label></div>
     <h2><svg viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z" fill="#E4572E"/></svg>次專科</h2>
     <div class="btns">
       <button class="primary" id="all">全選</button>
@@ -289,6 +319,11 @@
         <option value="date">依出版日期</option>
         <option value="journal">依期刊名稱</option>
       </select>
+      <div class="acts">
+        <button id="shareBtn" title="複製目前篩選畫面的連結">🔗 分享</button>
+        <button id="risBtn" title="把目前列出的文章匯出成 RIS（EndNote／Zotero／Mendeley 可匯入）">📥 匯出引用</button>
+        <button id="installBtn" hidden title="把網站加到手機主畫面">📱 安裝 App</button>
+      </div>
     </div>
     <div class="past" id="past"></div>
     <div class="count" id="count"></div>
@@ -307,6 +342,7 @@
       <li><b>關鍵字搜尋</b>：7 天時在本週收錄的文章中搜尋；30 天／1 年／2 年時，關鍵字會直接加入 PubMed 查詢條件。</li>
       <li><b>瀏覽人次</b>：頁首顯示網站累計瀏覽人次，由 GoatCounter 統計（不使用 cookie、不收集個人資料；短時間內重新整理不重複計算），僅供參考。</li>
       <li><b>日期</b>：優先顯示文章的網路上線日期（electronic publication），沒有時才顯示期刊出刊日期。</li>
+      <li><b>小工具</b>：⭐ 收藏（存在這台裝置的瀏覽器，跨週次保留）；📥 匯出引用（目前列出的文章匯出為 RIS，可匯入 EndNote／Zotero／Mendeley）；🔗 分享（網址會記住區間、週次、次專科、類型、關鍵字與排序）；📱 安裝 App（Android 按按鈕安裝，iPhone 用 Safari「分享 → 加入主畫面」）；🔥 高 IF 為 IF≥10，🆕 新指引為當週新收錄的共識／指引。</li>
       <li><b>收錄類型</b>：Journal Article、Review、Systematic Review、Meta-Analysis、Guideline、Practice Guideline、Consensus Development Conference。</li>
       <li><b>排除</b>：Comment、Editorial、Letter、Erratum、Case Reports、Retracted Publication、Preprint；並限定<b>有摘要</b>、<b>英文</b>。</li>
       <li><b>篇數</b>：所有區間皆<b>不限篇數</b>，符合條件的文章全部列出；同一篇符合多個次專科時只列一次。</li>
@@ -327,6 +363,7 @@
   </div>
 </section>
 
+<div class="toast" id="toast" role="status"></div>
 <footer>
   <svg class="wave" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0 26 Q75 0 150 26 T300 26 T450 26 T600 26 T750 26 T900 26 T1050 26 T1200 26 V46 H0z" fill="#E4572E"/>
@@ -349,6 +386,9 @@ const TYPE_ICON = {
   Guideline: '<svg viewBox="0 0 24 24"><path d="M12 2l7 3v6c0 5-3 9-7 11-4-2-7-6-7-11V5z" fill="none" stroke="#E4572E" stroke-width="2.4" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke="#12355B" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>'};
 const CHEV = '<svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const PREVIEW = 3;   // 每區預設顯示篇數
+const HIGH_IF = 10;        // 高 IF 門檻
+let favMode = false, hiOnly = false, lastList = [];
+const ARTS = {};           // pmid -> 目前畫面上的文章（收藏、匯出用）
 const state = {data: null, specs: new Set(), types: new Set(TYPES), q: "", sort: "if", open: new Set(), shown: {}};
 
 // 依 PubMed publication type（及標題關鍵字）分四類；舊存檔也適用
@@ -384,7 +424,12 @@ function buildFilters() {
   const perSpec = {};
   d.articles.forEach(a => a.specialties.forEach(s => perSpec[s] = (perSpec[s] || 0) + 1));
   const known = new Set(d.specialties);
-  if (!state.inited) state.specs = new Set(state.savedSpecs ? state.savedSpecs.filter(s => known.has(s)) : d.specialties);
+  if (!state.inited) {
+    if (state.hashSpecs != null) {
+      state.specs = state.hashSpecs === "none" ? new Set()
+        : new Set(state.hashSpecs.split(".").map(Number).map(i => d.specialties[i]).filter(Boolean));
+    } else state.specs = new Set(state.savedSpecs ? state.savedSpecs.filter(s => known.has(s)) : d.specialties);
+  }
   $("specs").innerHTML = d.specialties.map((s, i) => `
     <label><input type="checkbox" data-spec="${esc(s)}" ${state.specs.has(s) ? "checked" : ""}>
       <span>${esc(s)}</span><span class="n">${perSpec[s] || 0}</span></label>`).join("");
@@ -428,10 +473,15 @@ function pubmedLink(q) {
 }
 
 function card(a) {
+  ARTS[a.pmid] = a;
+  const isNew = a.cat === "Guideline" && !favMode && curRange === 7 && $("week").selectedIndex <= 0;
+  const badges = (isNew ? '<span class="badge new">🆕 新指引</span>' : "") +
+                 ((a.if || 0) >= HIGH_IF ? `<span class="badge hot">🔥 高 IF</span>` : "");
   return `
     <article class="card ${a.cat}">
+      <button class="star ${isFav(a.pmid) ? "on" : ""}" data-fav="${a.pmid}" aria-label="收藏" title="收藏／取消收藏">${isFav(a.pmid) ? "★" : "☆"}</button>
       <h3><a href="https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/" target="_blank" rel="noopener">${esc(a.title)}</a></h3>
-      <div class="sub">${a.if ? `<span class="if" title="期刊影響力（OpenAlex 2-year mean citedness）">IF≈${a.if.toFixed(1)}</span> ` : ""}<i>${esc(a.journal)}</i> · ${esc(a.date)} · ${esc(a.authors.join(", "))}</div>
+      <div class="sub">${badges}${a.if ? `<span class="if" title="期刊影響力（OpenAlex 2-year mean citedness）">IF≈${a.if.toFixed(1)}</span> ` : ""}<i>${esc(a.journal)}</i> · ${esc(a.date)} · ${esc(a.authors.join(", "))}</div>
       <div class="tags">
         <span class="tag type ${a.cat}">${TYPE_LABEL[a.cat]}</span>
         ${a.specialties.map(s => `<span class="tag">${esc(s)}</span>`).join("")}
@@ -461,21 +511,28 @@ function secHTML(t, count, cards, foot, open) {
 }
 
 function render() {
-  if (curRange !== 7) { liveSchedule(700); return; }
+  writeHash();
+  if (!favMode && curRange !== 7) { liveSchedule(700); return; }
   const q = state.q.trim();
   const words = norm(q).split(/\s+/).filter(Boolean);
-  let list = state.data.articles.filter(a =>
+  const src = favMode ? favList() : state.data.articles;
+  let list = src.filter(a =>
     state.types.has(a.cat) &&
-    a.specialties.some(s => state.specs.has(s)) &&
-    words.every(w => a._hay.includes(w)));
+    (favMode || a.specialties.some(s => state.specs.has(s))) &&
+    (!hiOnly || (a.if || 0) >= HIGH_IF) &&
+    words.every(w => (a._hay || (a._hay = norm([a.title, a.journal, a.abstract, (a.authors || []).join(" ")].join(" ")))).includes(w)));
   const byDate = (a, b) => (b.sortDate || "").localeCompare(a.sortDate || "");
   if (state.sort === "journal") list = [...list].sort((a, b) => a.journal.localeCompare(b.journal) || byDate(a, b));
   else if (state.sort === "date") list = [...list].sort(byDate);
   else list = [...list].sort((a, b) => (b.if || 0) - (a.if || 0) || byDate(a, b));
-  $("count").innerHTML = `顯示 <b>${list.length.toLocaleString()}</b> 篇（共 ${state.data.articles.length.toLocaleString()} 篇）` +
-    (q ? `<div class="pm">想找更長時間的文章？${pubmedLink(q)}</div>` : "");
+  lastList = list;
+  $("count").innerHTML = favMode
+    ? `我的收藏：顯示 <b>${list.length}</b> 篇（共 ${src.length} 篇，存在這台裝置的瀏覽器）`
+    : `顯示 <b>${list.length.toLocaleString()}</b> 篇（共 ${state.data.articles.length.toLocaleString()} 篇）` +
+      (q ? `<div class="pm">想找更長時間的文章？${pubmedLink(q)}</div>` : "");
   if (!list.length) {
-    $("results").innerHTML = `<div class="empty">${SLEEPY}${!state.specs.size ? "請至少勾選一個次專科"
+    $("results").innerHTML = `<div class="empty">${SLEEPY}${favMode ? (src.length ? "收藏中沒有符合條件的文章" : "還沒有收藏的文章<br>點文章右上角的 ☆ 就能收藏，下次打開還在")
+      : !state.specs.size ? "請至少勾選一個次專科"
       : q ? `本週收錄的文章中沒有「${esc(q)}」<br>${pubmedLink(q)}` : "沒有符合條件的文章"}</div>`;
     return;
   }
@@ -580,7 +637,9 @@ async function liveMore(t, n, seq) {
   }
 }
 function renderLive() {
+  if (favMode) return;
   const types = TYPES.filter(t => live.secs[t]);
+  lastList = types.flatMap(t => live.secs[t].items).filter(a => !hiOnly || (a.if || 0) >= HIGH_IF);
   const total = types.reduce((n, t) => n + live.secs[t].count, 0);
   const q = state.q.trim();
   $("count").innerHTML = `PubMed 即時搜尋：共 <b>${total.toLocaleString()}</b> 篇（依出版日期由新到舊）` +
@@ -591,7 +650,8 @@ function renderLive() {
   }
   $("results").innerHTML = types.map(t => {
     const s = live.secs[t], open = state.open.has(t);
-    const shown = open ? s.items : s.items.slice(0, PREVIEW);
+    const pool = hiOnly ? s.items.filter(a => (a.if || 0) >= HIGH_IF) : s.items;
+    const shown = open ? pool : pool.slice(0, PREVIEW);
     let foot = "";
     if (s.loading) foot = '<div class="sec-empty">載入中…</div>';
     else if (!open && s.count > PREVIEW) foot = `<button class="more" data-sec="${t}">展開（共 ${s.count.toLocaleString()} 篇）▾</button>`;
@@ -660,10 +720,12 @@ async function addImpact(arts) {
 }
 
 $("results").addEventListener("click", e => {
+  const f = e.target.closest("[data-fav]");
+  if (f) { toggleFav(f.dataset.fav, f); return; }
   const m = e.target.closest("[data-more]");
   if (m) {
     const t = m.dataset.more;
-    if (curRange === 7) { state.shown[t] = (state.shown[t] || STATIC_PAGE) + STATIC_PAGE; render(); }
+    if (favMode || curRange === 7) { state.shown[t] = (state.shown[t] || STATIC_PAGE) + STATIC_PAGE; render(); }
     else liveMore(t, LIVE_PAGE);
     return;
   }
@@ -671,7 +733,7 @@ $("results").addEventListener("click", e => {
   const t = b.dataset.sec;
   state.open.has(t) ? state.open.delete(t) : state.open.add(t);
   delete state.shown[t];
-  if (curRange === 7) render();
+  if (favMode || curRange === 7) render();
   else {
     renderLive();
     const s = live.secs[t];
@@ -709,6 +771,7 @@ function showData(d, note) {
 }
 function setRange(days) {
   if (!state.data) return;
+  setFavMode(false, true);
   curRange = days;
   document.querySelectorAll("#ranges button").forEach(b => b.classList.toggle("on", +b.dataset.r === days));
   $("week").classList.toggle("hide", days !== 7);
@@ -717,12 +780,13 @@ function setRange(days) {
   $("q").placeholder = days === 7 ? "在本週收錄的文章中搜尋（標題、摘要、期刊、作者）"
                                   : "輸入關鍵字，直接查詢 PubMed（例：severe aplastic anemia）";
   state.open.clear(); state.shown = {};
-  if (days === 7) { showWeek($("week").value).catch(noData); return; }
+  if (days === 7) { showWeek($("week").value).catch(noData); writeHash(); return; }
   const f = d => d.toISOString().slice(0, 10);
   live.from = f(new Date(Date.now() - days * 864e5)); live.to = f(new Date());
   $("span").textContent = `${ymd(live.from)}–${ymd(live.to)}（${RANGE_NAME[days]}）`;
   $("past").className = "past on";
   $("past").innerHTML = `即時查詢 PubMed：${RANGE_NAME[days]}內符合條件的文章全部列出、不限篇數，依出版日期由新到舊；每篇標示 IF，但不依 IF 排序。`;
+  writeHash();
   runLive();
 }
 // 讀 JSON：加時間參數避開瀏覽器／CDN 快取，並回報清楚的錯誤
@@ -756,6 +820,141 @@ function showLogic(d) {
     Object.entries(q.queries).map(([n, s]) =>
       `<details><summary>${esc(n)}</summary><code>${esc(s)}</code></details>`).join("");
 }
+// ===== ⭐ 收藏（存在瀏覽器 localStorage，跨週次保留） =====
+const FAV_KEY = "pedslit-fav";
+let FAVS = {};
+try { FAVS = JSON.parse(localStorage.getItem(FAV_KEY) || "{}") || {}; } catch (e) { FAVS = {}; }
+const isFav = pmid => !!FAVS[pmid];
+function favList() {
+  return Object.values(FAVS).sort((a, b) => (b.savedAt || 0) - (a.savedAt || 0));
+}
+function saveFavs() {
+  try { localStorage.setItem(FAV_KEY, JSON.stringify(FAVS)); }
+  catch (e) { toast("無法儲存收藏（瀏覽器可能是無痕模式）"); }
+  $("favN").textContent = Object.keys(FAVS).length;
+}
+function toggleFav(pmid, btn) {
+  if (FAVS[pmid]) { delete FAVS[pmid]; toast("已取消收藏"); }
+  else {
+    const a = ARTS[pmid]; if (!a) return;
+    FAVS[pmid] = {pmid: a.pmid, title: a.title, journal: a.journal, date: a.date, sortDate: a.sortDate,
+                  authors: a.authors || [], abstract: a.abstract || "", doi: a.doi || "", if: a.if || 0,
+                  cat: a.cat, pubTypes: a.pubTypes || [], specialties: a.specialties || [], savedAt: Date.now()};
+    toast("⭐ 已收藏，下次打開還在");
+  }
+  saveFavs();
+  if (favMode) render();
+  else document.querySelectorAll(`[data-fav="${pmid}"]`).forEach(b => {
+    b.classList.toggle("on", isFav(pmid)); b.textContent = isFav(pmid) ? "★" : "☆"; });
+}
+function setFavMode(on, silent) {
+  favMode = on;
+  $("favBtn").classList.toggle("on", on);
+  document.querySelectorAll("#ranges button[data-r]").forEach(b => b.classList.toggle("on", !on && +b.dataset.r === curRange));
+  $("week").classList.toggle("hide", on || curRange !== 7);
+  document.body.classList.toggle("live", !on && curRange !== 7);
+  $("sort").disabled = !on && curRange !== 7;
+  if (silent) return;
+  state.open = new Set(on ? TYPES : []); state.shown = {};
+  $("past").className = "past" + (on ? " on" : "");
+  $("past").innerHTML = on ? "⭐ 我的收藏：收藏存在這台裝置的瀏覽器（換手機或清除瀏覽資料會不見，可用「📥 匯出引用」備份）。" : "";
+  if (on) { $("span").textContent = "我的收藏"; render(); }
+  else setRange(curRange);
+}
+
+// ===== 📥 匯出引用（RIS：EndNote／Zotero／Mendeley） =====
+function toRIS(a) {
+  const L = [];
+  const tag = (k, v) => { if (v) L.push(`${k}  - ${String(v).replace(/\s+/g, " ").trim()}`); };
+  tag("TY", "JOUR");
+  tag("TI", a.title);
+  (a.authors || []).filter(x => x !== "et al.").forEach(x => tag("AU", x.replace(/ ([A-Z]{1,4})$/, ", $1")));
+  tag("JO", a.journal); tag("T2", a.journal);
+  const y = (a.sortDate || a.date || "").slice(0, 4); tag("PY", y);
+  if (a.date) tag("DA", a.date.replace(/-/g, "/"));
+  tag("DO", a.doi); tag("AN", a.pmid); tag("UR", `https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/`);
+  tag("AB", a.abstract);
+  (a.pubTypes || []).forEach(p => tag("KW", p));
+  tag("N1", a.if ? `IF≈${a.if}（OpenAlex 2-year mean citedness）` : "");
+  L.push("ER  - ");
+  return L.join("\r\n");
+}
+function exportRIS() {
+  if (!lastList.length) { toast("目前沒有可匯出的文章"); return; }
+  const body = lastList.map(toRIS).join("\r\n\r\n") + "\r\n";
+  const blob = new Blob(["﻿" + body], {type: "application/x-research-info-systems;charset=utf-8"});
+  const url = URL.createObjectURL(blob);
+  const el = document.createElement("a");
+  el.href = url; el.download = `pediatric-literature-${new Date().toISOString().slice(0, 10)}.ris`;
+  document.body.appendChild(el); el.click(); el.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+  toast(`📥 已匯出 ${lastList.length} 篇（.ris）`);
+}
+
+// ===== 🔗 分享：把篩選狀態寫進網址 =====
+const TCODE = {Original: "O", Review: "R", Meta: "M", Guideline: "G"};
+let hashTimer = null, booting = true;
+function writeHash() {
+  if (booting) return;
+  clearTimeout(hashTimer);
+  hashTimer = setTimeout(() => {
+    const p = new URLSearchParams();
+    p.set("r", favMode ? "fav" : String(curRange));
+    if (!favMode && curRange === 7 && $("week").selectedIndex > 0) {
+      const m = $("week").value.match(/(\d{4}-\d{2}-\d{2})/); if (m) p.set("w", m[1]);
+    }
+    const all = state.data ? state.data.specialties : [];
+    if (all.length && state.specs.size !== all.length)
+      p.set("s", all.map((n, i) => state.specs.has(n) ? i : -1).filter(i => i >= 0).join(".") || "none");
+    if (state.types.size !== TYPES.length) p.set("t", TYPES.filter(t => state.types.has(t)).map(t => TCODE[t]).join(""));
+    if (state.q.trim()) p.set("q", state.q.trim());
+    if (state.sort !== "if") p.set("o", state.sort);
+    if (hiOnly) p.set("h", "1");
+    history.replaceState(null, "", "#" + p.toString());
+  }, 300);
+}
+function readHash() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  if (![...p.keys()].length) return null;
+  const h = {r: p.get("r"), w: p.get("w"), s: p.get("s")};
+  if (p.get("t")) { const ty = TYPES.filter(t => p.get("t").includes(TCODE[t])); if (ty.length) state.types = new Set(ty); }
+  if (p.get("q")) { state.q = p.get("q"); $("q").value = state.q; }
+  if (["if", "date", "journal"].includes(p.get("o"))) { state.sort = p.get("o"); $("sort").value = state.sort; }
+  if (p.get("h") === "1") { hiOnly = true; $("hiOnly").checked = true; $("hiLab").classList.add("on"); }
+  return h;
+}
+function shareLink() {
+  writeHash();
+  setTimeout(() => {
+    const url = location.href;
+    const done = () => toast("🔗 已複製連結，貼給別人就是同樣的畫面");
+    if (navigator.share && /Mobi|Android|iPhone/i.test(navigator.userAgent))
+      navigator.share({title: document.title, url}).catch(() => {});
+    else if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, () => prompt("複製這個連結：", url));
+    else prompt("複製這個連結：", url);
+  }, 350);
+}
+
+// ===== 📱 加到手機主畫面 =====
+let installEvt = null;
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; $("installBtn").hidden = false; });
+window.addEventListener("appinstalled", () => { $("installBtn").hidden = true; toast("📱 已加到主畫面"); });
+function installApp() {
+  if (installEvt) { installEvt.prompt(); installEvt.userChoice.finally(() => { installEvt = null; $("installBtn").hidden = true; }); }
+}
+const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) && !window.MSStream;
+const standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+if (isIOS && !standalone) {
+  $("installBtn").hidden = false;
+  $("installBtn").onclick = () => toast("iPhone：點 Safari 下方「分享」→「加入主畫面」");
+}
+
+let toastTimer = null;
+function toast(msg) {
+  const t = $("toast"); t.textContent = msg; t.classList.add("on");
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("on"), 2600);
+}
+
 function noData(err) {
   console.error(err);
   $("updated").textContent = "尚無資料";
@@ -764,6 +963,9 @@ function noData(err) {
 
 $("results").innerHTML = '<div class="empty">' + SLEEPY + '文章載入中，請稍候…</div>';
 load();
+const H = readHash();
+if (H && H.s) state.hashSpecs = H.s;
+$("favN").textContent = Object.keys(FAVS).length;
 getJSON("archive/index.json")
   .then(w => Array.isArray(w) ? w : [])
   .catch(e => { console.warn(e); return []; })
@@ -772,14 +974,33 @@ getJSON("archive/index.json")
       $("week").innerHTML = weeks.map((w, i) =>
         `<option value="${esc(w.file)}">${i ? "" : "本週 · "}${md(w.from)}–${md(w.to || w.week)}（${w.count} 篇）</option>`).join("");
     }
+    if (H && H.w) {
+      const opt = [...$("week").options].findIndex(o => o.value.includes(H.w));
+      if (opt >= 0) $("week").selectedIndex = opt;
+    }
     return showWeek($("week").value);
+  })
+  .then(() => {
+    booting = false;
+    if (H && H.r === "fav") setFavMode(true);
+    else if (H && ["30", "365", "730"].includes(H.r)) setRange(+H.r);
+    else writeHash();
   })
   .catch(noData);
 $("ranges").addEventListener("click", e => {
   const b = e.target.closest("button[data-r]"); if (!b) return;
   setRange(+b.dataset.r);
 });
-$("week").addEventListener("change", e => { window.scrollTo({top: 0, behavior: "smooth"}); showWeek(e.target.value).catch(noData); });
+$("week").addEventListener("change", e => { window.scrollTo({top: 0, behavior: "smooth"}); showWeek(e.target.value).then(writeHash).catch(noData); });
+$("favBtn").onclick = () => { if (state.data) setFavMode(!favMode); };
+$("risBtn").onclick = exportRIS;
+$("shareBtn").onclick = shareLink;
+if (!isIOS) $("installBtn").onclick = installApp;
+$("hiOnly").addEventListener("change", e => {
+  hiOnly = e.target.checked; $("hiLab").classList.toggle("on", hiOnly);
+  if (!state.data) return;
+  if (!favMode && curRange !== 7) { renderLive(); writeHash(); } else render();
+});
 $("all").onclick = () => setAll(true);
 $("none").onclick = () => setAll(false);
 $("q").addEventListener("input", e => { state.q = e.target.value; if (state.data) render(); });

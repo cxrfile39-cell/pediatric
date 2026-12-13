@@ -1,0 +1,16 @@
+{
+  "name": "兒科次專科最新文獻週報",
+  "short_name": "兒科文獻",
+  "description": "依兒科次專科分類，每週更新 PubMed 最新 Journal Article、Review 與 Guideline。製作者 JH CHIU MD × Claude 5.5",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBF8F4",
+  "theme_color": "#12355B",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
