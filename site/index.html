@@ -142,6 +142,21 @@
   .meta .hbtn button{padding:2px 12px;font-size:.84rem;background:#fff;color:var(--c1);border-color:#fff;box-shadow:0 3px 0 var(--c2)}
   .acts .inst{border-color:var(--c2);color:var(--c2);box-shadow:0 3px 0 var(--c2)}
   .iosg-note{font-size:.82rem;color:var(--muted);margin:0 0 12px;text-align:left}
+  .focus{background:#fff;border:2.5px solid var(--c2);border-radius:22px;padding:14px 16px 12px;margin-bottom:22px;box-shadow:0 5px 0 var(--c2-soft)}
+  .focus-h{display:flex;align-items:center;gap:10px;color:var(--c1);font-weight:700;font-size:1.05rem;margin-bottom:6px}
+  .focus-h .fi{width:30px;height:30px;border-radius:50%;background:var(--c2);display:grid;place-content:center;font-size:1rem}
+  .focus-h small{font-weight:500;color:var(--muted);font-size:.78rem}
+  .focus-h .num{margin-left:auto;background:var(--c2);color:#fff;border-radius:999px;padding:1px 12px;font-size:.88rem}
+  .focus ol{list-style:none;margin:0;padding:0}
+  .focus li{position:relative;padding:9px 38px 9px 2px;border-top:1.5px dashed var(--line)}
+  .focus li:first-child{border-top:none}
+  .focus .ft{font-size:.95rem;line-height:1.45}
+  .focus .ft a{color:var(--ink);text-decoration:none;font-weight:600}
+  .focus .ft a:hover{color:var(--c2)}
+  .focus .fs{font-size:.8rem;color:var(--muted);margin-top:2px}
+  .focus .fs i{color:var(--c1);font-style:normal;font-weight:700}
+  .focus .fstar{top:6px;right:0}
+  .focus .more{margin-top:6px}
   .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--c1);color:#fff;
          padding:10px 18px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:50;box-shadow:0 4px 0 var(--c2)}
   .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
@@ -364,6 +379,7 @@
       <li><b>瀏覽人次</b>：頁首顯示網站累計瀏覽人次，由 GoatCounter 統計（不使用 cookie、不收集個人資料；短時間內重新整理不重複計算），僅供參考。</li>
       <li><b>日期</b>：優先顯示文章的網路上線日期（electronic publication），沒有時才顯示期刊出刊日期。</li>
       <li><b>小工具</b>：⭐ 收藏（存在這台裝置的瀏覽器，跨週次保留）；📥 匯出引用（目前列出的文章匯出為 RIS，可匯入 EndNote／Zotero／Mendeley）；🔗 分享（網址會記住區間、週次、次專科、類型、關鍵字與排序）；📱 加到主畫面（頁首與工具列的按鈕會依裝置顯示 iPhone／Android／電腦的加入步驟；加入後為兒科寶寶圖示、全螢幕開啟）；🔥 高 IF 為 IF≥10，🆕 新指引為當週新收錄的共識／指引。</li>
+      <li><b>本週焦點</b>（只在「7 天」週次模式顯示）：符合任一條件即列入——① 共識／指引：PubMed 文章類型含 Guideline、Practice Guideline 或 Consensus Development Conference；② 高 IF 期刊：IF ≥ 10（OpenAlex 2 年平均被引次數）。指引排最前面，其他依 IF 由高到低；預設顯示 5 篇，可按「顯示全部」展開。焦點只從目前勾選的次專科、文章類型及搜尋關鍵字符合的文章中挑選。</li>
       <li><b>收錄類型</b>：Journal Article、Review、Systematic Review、Meta-Analysis、Guideline、Practice Guideline、Consensus Development Conference。</li>
       <li><b>排除</b>：Comment、Editorial、Letter、Erratum、Case Reports、Retracted Publication、Preprint；並限定<b>有摘要</b>、<b>英文</b>。</li>
       <li><b>篇數</b>：所有區間皆<b>不限篇數</b>，符合條件的文章全部列出；同一篇符合多個次專科時只列一次。</li>
@@ -595,7 +611,7 @@ function render() {
       : q ? `本週收錄的文章中沒有「${esc(q)}」<br>${pubmedLink(q)}` : "沒有符合條件的文章"}</div>`;
     return;
   }
-  $("results").innerHTML = TYPES.filter(t => state.types.has(t)).map(t => {
+  $("results").innerHTML = (favMode ? "" : focusHTML(list)) + TYPES.filter(t => state.types.has(t)).map(t => {
     const items = list.filter(a => a.cat === t);
     const open = state.open.has(t);
     const lim = open ? (state.shown[t] || STATIC_PAGE) : PREVIEW;
@@ -606,6 +622,34 @@ function render() {
     else if (open && items.length > PREVIEW) foot = `<button class="more" data-sec="${t}">收合 ▴</button>`;
     return secHTML(t, items.length, shown.map(card).join(""), foot, open);
   }).join("");
+}
+
+// ===== ✨ 本週焦點（只在 7 天週次模式）：共識／指引 或 IF ≥ 10，跟著左側篩選與搜尋變動 =====
+const FOCUS_N = 5;
+let focusAll = false;
+const isGuidePT = a => (a.pubTypes || []).some(p => /^(guideline|practice guideline|consensus development conference)/i.test(p));
+function focusHTML(list) {
+  const picks = list.filter(a => isGuidePT(a) || (a.if || 0) >= HIGH_IF)
+    .sort((a, b) => (isGuidePT(b) - isGuidePT(a)) || ((b.if || 0) - (a.if || 0)) || (b.sortDate || "").localeCompare(a.sortDate || ""));
+  if (!picks.length) return "";
+  const shown = focusAll ? picks : picks.slice(0, FOCUS_N);
+  const title = $("week").selectedIndex > 0 ? "該週焦點" : "本週焦點";
+  const rows = shown.map(a => {
+    ARTS[a.pmid] = a;
+    const tag = isGuidePT(a) ? '<span class="badge new">📘 指引</span>' : "";
+    const ifb = a.if ? `<span class="badge hot">IF≈${a.if.toFixed(1)}</span>` : "";
+    return `<li>
+      <button class="star fstar ${isFav(a.pmid) ? "on" : ""}" data-fav="${a.pmid}" aria-label="收藏">${isFav(a.pmid) ? "★" : "☆"}</button>
+      <div class="ft">${tag}${ifb}<a href="https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/" target="_blank" rel="noopener">${esc(a.title)}</a></div>
+      <div class="fs"><i>${esc(a.journal)}</i> · ${esc(a.date)} · ${esc((a.specialties || []).slice(0, 2).join("、"))}</div>
+    </li>`;
+  }).join("");
+  const more = picks.length > FOCUS_N
+    ? `<button class="more" data-focus="1">${focusAll ? "收合 ▴" : `顯示全部 ${picks.length} 篇 ▾`}</button>` : "";
+  return `<section class="focus">
+    <div class="focus-h"><span class="fi">✨</span><span>${title}<br><small>共識／指引＋高 IF（≥${HIGH_IF}）期刊</small></span><span class="num">${picks.length} 篇</span></div>
+    <ol>${rows}</ol>${more}
+  </section>`;
 }
 
 // ===== 30 天／1 年／2 年：網頁直接向 PubMed 即時查詢（不限篇數） =====
@@ -781,6 +825,7 @@ async function addImpact(arts) {
 $("results").addEventListener("click", e => {
   const f = e.target.closest("[data-fav]");
   if (f) { toggleFav(f.dataset.fav, f); return; }
+  if (e.target.closest("[data-focus]")) { focusAll = !focusAll; render(); return; }
   const m = e.target.closest("[data-more]");
   if (m) {
     const t = m.dataset.more;
