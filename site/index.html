@@ -379,7 +379,7 @@
       <li><b>瀏覽人次</b>：頁首顯示網站累計瀏覽人次，由 GoatCounter 統計（不使用 cookie、不收集個人資料；短時間內重新整理不重複計算），僅供參考。</li>
       <li><b>日期</b>：優先顯示文章的網路上線日期（electronic publication），沒有時才顯示期刊出刊日期。</li>
       <li><b>小工具</b>：⭐ 收藏（存在這台裝置的瀏覽器，跨週次保留）；📥 匯出引用（目前列出的文章匯出為 RIS，可匯入 EndNote／Zotero／Mendeley）；🔗 分享（網址會記住區間、週次、次專科、類型、關鍵字與排序）；📱 加到主畫面（頁首與工具列的按鈕會依裝置顯示 iPhone／Android／電腦的加入步驟；加入後為兒科寶寶圖示、全螢幕開啟）；🔥 高 IF 為 IF≥10，🆕 新指引為當週新收錄的共識／指引。</li>
-      <li><b>本週焦點</b>（只在「7 天」週次模式顯示）：符合任一條件即列入——① 共識／指引：PubMed 文章類型含 Guideline、Practice Guideline 或 Consensus Development Conference；② 高 IF 期刊：IF ≥ 10（OpenAlex 2 年平均被引次數）。指引排最前面，其他依 IF 由高到低；預設顯示 5 篇，可按「顯示全部」展開。焦點只從目前勾選的次專科、文章類型及搜尋關鍵字符合的文章中挑選。</li>
+      <li><b>本週焦點</b>（只在「7 天」週次模式顯示）：符合任一條件即列入——① 共識／指引：PubMed 文章類型含 Guideline、Practice Guideline 或 Consensus Development Conference；② 高 IF 期刊：IF ≥ 15（OpenAlex 2 年平均被引次數；文章上的「🔥 高 IF」標籤與篩選仍以 10 為門檻）。指引排最前面，其他依 IF 由高到低；預設顯示 5 篇，可按「顯示全部」展開。焦點只從目前勾選的次專科、文章類型及搜尋關鍵字符合的文章中挑選。</li>
       <li><b>收錄類型</b>：Journal Article、Review、Systematic Review、Meta-Analysis、Guideline、Practice Guideline、Consensus Development Conference。</li>
       <li><b>排除</b>：Comment、Editorial、Letter、Erratum、Case Reports、Retracted Publication、Preprint；並限定<b>有摘要</b>、<b>英文</b>。</li>
       <li><b>篇數</b>：所有區間皆<b>不限篇數</b>，符合條件的文章全部列出；同一篇符合多個次專科時只列一次。</li>
@@ -626,10 +626,11 @@ function render() {
 
 // ===== ✨ 本週焦點（只在 7 天週次模式）：共識／指引 或 IF ≥ 10，跟著左側篩選與搜尋變動 =====
 const FOCUS_N = 5;
+const FOCUS_IF = 15;      // 焦點的 IF 門檻（「🔥 高 IF」標籤與篩選仍為 10）
 let focusAll = false;
 const isGuidePT = a => (a.pubTypes || []).some(p => /^(guideline|practice guideline|consensus development conference)/i.test(p));
 function focusHTML(list) {
-  const picks = list.filter(a => isGuidePT(a) || (a.if || 0) >= HIGH_IF)
+  const picks = list.filter(a => isGuidePT(a) || (a.if || 0) >= FOCUS_IF)
     .sort((a, b) => (isGuidePT(b) - isGuidePT(a)) || ((b.if || 0) - (a.if || 0)) || (b.sortDate || "").localeCompare(a.sortDate || ""));
   if (!picks.length) return "";
   const shown = focusAll ? picks : picks.slice(0, FOCUS_N);
@@ -647,7 +648,7 @@ function focusHTML(list) {
   const more = picks.length > FOCUS_N
     ? `<button class="more" data-focus="1">${focusAll ? "收合 ▴" : `顯示全部 ${picks.length} 篇 ▾`}</button>` : "";
   return `<section class="focus">
-    <div class="focus-h"><span class="fi">✨</span><span>${title}<br><small>共識／指引＋高 IF（≥${HIGH_IF}）期刊</small></span><span class="num">${picks.length} 篇</span></div>
+    <div class="focus-h"><span class="fi">✨</span><span>${title}<br><small>共識／指引＋高 IF（≥${FOCUS_IF}）期刊</small></span><span class="num">${picks.length} 篇</span></div>
     <ol>${rows}</ol>${more}
   </section>`;
 }
