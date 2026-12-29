@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30",
+"updated": "2026-12-30（第二批）",
 "basis": "ABP 各次專科 Content Outline；來源為 PubMed 收錄之指引、共識與重要試驗",
 "specialties": [
 {
@@ -84,6 +84,18 @@
 "full": true
 }
 ]
+},
+{
+"topic": "HPV 疫苗",
+"items": [
+{
+"text": "ACIP 2016：9–14 歲開始接種 HPV 疫苗者改為 2 劑（間隔 6–12 個月）；15–26 歲才開始或免疫低下者仍需 3 劑。",
+"refs": [
+"27977643"
+],
+"full": true
+}
+]
 }
 ]
 },
@@ -161,6 +173,23 @@
 "text": "篩檢陽性者的處置包括免疫球蛋白輸注、預防性抗生素，以及避免接種活性疫苗。",
 "refs": [
 "25138334"
+]
+}
+]
+},
+{
+"topic": "青黴素過敏標籤",
+"items": [
+{
+"text": "818 名疑似 amoxicillin 過敏（良性皮疹）的兒童接受分級口服激發試驗，94.1% 可耐受；2.1% 出現輕微立即反應、3.8% 出現非立即反應。",
+"refs": [
+"27043788"
+]
+},
+{
+"text": "分級口服激發試驗的特異度與陽性預測值皆為 100%，可用於低風險兒童除去不必要的青黴素過敏標籤。",
+"refs": [
+"27043788"
 ]
 }
 ]
@@ -338,6 +367,23 @@
 ]
 }
 ]
+},
+{
+"topic": "受虐兒的同住手足",
+"items": [
+{
+"text": "受虐兒的 <24 個月同住手足或家中幼兒，骨骼 X 光檢查發現 11.9% 有虐待性骨折，且身體檢查都沒有異常；雙胞胎風險更高（OR 20.1）。",
+"refs": [
+"22778300"
+]
+},
+{
+"text": "不論身體檢查結果如何，受虐兒家中 <24 個月的接觸者都應做骨骼 X 光檢查。",
+"refs": [
+"22778300"
+]
+}
+]
 }
 ]
 },
@@ -508,6 +554,34 @@
 ]
 }
 ]
+},
+{
+"topic": "抽動症",
+"items": [
+{
+"text": "AAN 2019 妥瑞症與慢性抽動症指引共 46 項建議，包括說明自然病程、對老師與同儕衛教、評估共病，並定期重新評估是否需要治療。",
+"refs": [
+"31061208"
+]
+},
+{
+"text": "治療選項包括觀察等待、綜合行為介入治療（CBIT）與藥物，應由病人、照顧者與醫師共同決定。",
+"refs": [
+"31061208"
+]
+}
+]
+},
+{
+"topic": "自閉症睡眠問題",
+"items": [
+{
+"text": "自閉症或神經遺傳疾病兒童的失眠，兒童長效型 melatonin 使總睡眠時間增加 57.5 分鐘（安慰劑 9.1 分鐘）、入睡時間縮短 39.6 分鐘，且不會提早醒來。",
+"refs": [
+"29096777"
+]
+}
+]
 }
 ]
 },
@@ -585,6 +659,23 @@
 "text": "PECARN FLUID 試驗：兒童 DKA 的輸液速度（快或慢）與氯化鈉濃度（0.9% 或 0.45%）都不顯著影響神經學結果。",
 "refs": [
 "29897851"
+]
+}
+]
+},
+{
+"topic": "急性腸胃炎",
+"items": [
+{
+"text": "急診兒童腸胃炎口服 ondansetron，嘔吐比例由 35% 降到 14%，需要靜脈補液的比例由 31% 降到 14%。",
+"refs": [
+"16625009"
+]
+},
+{
+"text": "使用 ondansetron 的兒童口服攝取量較多，急診停留時間縮短約 12%。",
+"refs": [
+"16625009"
 ]
 }
 ]
@@ -774,6 +865,23 @@
 "full": true
 }
 ]
+},
+{
+"topic": "幽門螺旋桿菌",
+"items": [
+{
+"text": "ESPGHAN／NASPGHAN 2016：只有在陽性就會治療的情況下才做侵入性檢查。",
+"refs": [
+"28541262"
+]
+},
+{
+"text": "治療目標首次除菌率 90%：依藥物敏感性選擇抗生素、療程 14 天並強調遵從性；clarithromycin 只用於敏感菌株，敏感性未知時用高劑量 PPI＋amoxicillin＋metronidazole 或含鉍四合療法。",
+"refs": [
+"28541262"
+]
+}
+]
 }
 ]
 },
@@ -864,6 +972,17 @@
 ]
 }
 ]
+},
+{
+"topic": "靜脈血栓栓塞",
+"items": [
+{
+"text": "ASH 2018 兒童 VTE 指引共 30 項建議，涵蓋有症狀與無症狀的深部靜脈栓塞，特別著重中心靜脈導管相關 VTE，也涵蓋腎靜脈、門靜脈、腦靜脈竇血栓與同型合子 protein C 缺乏。",
+"refs": [
+"30482766"
+]
+}
+]
 }
 ]
 },
@@ -933,6 +1052,34 @@
 "text": "SCOUT-CAP：門診 CAP 對初始治療有反應的兒童，抗生素 5 天策略優於 10 天；臨床反應與副作用相當，抗生素暴露與抗藥性減少。",
 "refs": [
 "35040920"
+]
+}
+]
+},
+{
+"topic": "細支氣管炎",
+"items": [
+{
+"text": "PARIS 試驗：需要氧氣的細支氣管炎嬰兒早期使用高流量氧療，需升級照護的比例 12%，標準氧療組 23%；住院天數與用氧時間無差異。",
+"refs": [
+"29562151"
+]
+},
+{
+"text": "標準氧療失敗的嬰兒中，61% 對高流量救援治療有反應。",
+"refs": [
+"29562151"
+]
+}
+]
+},
+{
+"topic": "腎毒性藥物",
+"items": [
+{
+"text": "NINJA 品質改善計畫：以電子病歷篩出使用 ≥3 種腎毒性藥物或 aminoglycoside >3 天的住院兒童並每日驗肌酸酐，暴露率下降 38%，急性腎損傷下降 64%。",
+"refs": [
+"27217196"
 ]
 }
 ]
@@ -1020,6 +1167,24 @@
 "refs": [
 "35235726"
 ]
+}
+]
+},
+{
+"topic": "先天性 CMV",
+"items": [
+{
+"text": "2017 國際共識：不支持孕婦全面篩檢 CMV，也不建議常規使用 CMV 免疫球蛋白預防或治療；但建議考慮新生兒全面篩檢，以便及早發現感音神經性聽損與發展遲緩。",
+"refs": [
+"28291720"
+]
+},
+{
+"text": "中重度症狀性先天 CMV 新生兒，建議在出生 1 個月內開始口服 valganciclovir，療程 6 個月。",
+"refs": [
+"28291720"
+],
+"full": true
 }
 ]
 }
@@ -1196,6 +1361,17 @@
 ]
 }
 ]
+},
+{
+"topic": "急性腎損傷",
+"items": [
+{
+"text": "腎毒性藥物是住院兒童急性腎損傷最常見的原因之一；系統性篩檢與每日肌酸酐監測可使腎毒性藥物相關 AKI 下降 64%。",
+"refs": [
+"27217196"
+]
+}
+]
 }
 ]
 },
@@ -1265,6 +1441,24 @@
 "text": "臨床上至少具備四項關鍵表現中的兩項才高度懷疑 PCD：足月新生兒原因不明的呼吸窘迫、6 個月前開始的全年濕咳、6 個月前開始的全年鼻塞、器官位置異常。",
 "refs": [
 "29905515"
+],
+"full": true
+}
+]
+},
+{
+"topic": "支氣管擴張症",
+"items": [
+{
+"text": "ERS 2021 兒童與青少年支氣管擴張症指引，涵蓋定義、診斷、急性惡化的抗生素治療、病原菌根除、長期抗生素、吸入類固醇與支氣管擴張劑、化痰藥與呼吸道清除。",
+"refs": [
+"33542057"
+]
+},
+{
+"text": "急性惡化建議使用抗生素 14 天，並由受訓人員教導呼吸道清除技巧；沒有氣喘的病人不建議常規使用吸入類固醇。",
+"refs": [
+"33542057"
 ],
 "full": true
 }
@@ -1350,6 +1544,24 @@
 "refs": [
 "31021540"
 ]
+}
+]
+},
+{
+"topic": "JIA 治療",
+"items": [
+{
+"text": "ACR 2021 JIA 指引（寡關節炎、顳顎關節炎、全身型）證據品質皆為低或極低，超過一半是條件式建議。",
+"refs": [
+"35233986"
+]
+},
+{
+"text": "寡關節炎建議關節內注射類固醇（優先 triamcinolone hexacetonide）；全身型 JIA 可用 IL-1 或 IL-6 抑制劑作為初始治療。",
+"refs": [
+"35233986"
+],
+"full": true
 }
 ]
 }
@@ -1439,6 +1651,18 @@
 ]
 }
 ]
+},
+{
+"topic": "嬰兒點頭痙攣",
+"items": [
+{
+"text": "ICISS：荷爾蒙治療（prednisolone 或 tetracosactide）加上 vigabatrin，第 14–42 天無痙攣的比例 72%，單用荷爾蒙 57%。",
+"refs": [
+"27838190"
+],
+"full": true
+}
+]
 }
 ]
 },
@@ -1501,6 +1725,35 @@
 "refs": [
 "38300170"
 ]
+}
+]
+},
+{
+"topic": "嬰兒血管瘤",
+"items": [
+{
+"text": "隨機試驗：propranolol 3 mg/kg/日、6 個月，治療成功 60%（安慰劑 4%），88% 在第 5 週就有改善；成功者約 10% 停藥後需要再治療。",
+"refs": [
+"25693013"
+]
+}
+]
+},
+{
+"topic": "異位性皮膚炎預防",
+"items": [
+{
+"text": "BEEP 試驗：高風險嬰兒在第一年每天擦保濕劑，2 歲時濕疹比例 23%，對照組 25%，無法預防濕疹。",
+"refs": [
+"32087126"
+]
+},
+{
+"text": "同一試驗中每日保濕組的皮膚感染略多，不建議以常規保濕預防濕疹。",
+"refs": [
+"32087126"
+],
+"full": true
 }
 ]
 }
@@ -1575,6 +1828,24 @@
 ]
 }
 ]
+},
+{
+"topic": "22q11.2 缺失症候群",
+"items": [
+{
+"text": "22q11.2 Society 2023 更新兒童與青少年照護建議，由 9 國、24 個次專科專家依文獻與共識撰寫，涵蓋身體、認知、行為與精神共病的評估、追蹤及遺傳諮詢。",
+"refs": [
+"36729053"
+]
+},
+{
+"text": "低血鈣在發燒、手術、青春期等壓力時期容易出現，需定期監測血鈣，並評估免疫與心臟問題。",
+"refs": [
+"36729053"
+],
+"full": true
+}
+]
 }
 ]
 },
@@ -1637,6 +1908,23 @@
 "text": "治療面包括病人與家屬衛教、休息、支持、返校安排與症狀處理。",
 "refs": [
 "30193284"
+]
+}
+]
+},
+{
+"topic": "粗動作功能分級",
+"items": [
+{
+"text": "GMFCS 將腦性麻痺兒童的粗動作功能分為五級，由 48 位專家以共識法建立。",
+"refs": [
+"9183258"
+]
+},
+{
+"text": "評分者間信度：<2 歲 kappa 0.55，2–12 歲 0.75。",
+"refs": [
+"9183258"
 ]
 }
 ]
@@ -1711,6 +1999,23 @@
 ]
 }
 ]
+},
+{
+"topic": "兒童失眠",
+"items": [
+{
+"text": "自閉症兒童使用兒童長效型 melatonin 13 週，總睡眠時間或入睡時間達臨床意義改善的比例 68.9%，安慰劑 39.3%。",
+"refs": [
+"29096777"
+]
+},
+{
+"text": "Melatonin 縮短入睡時間約 40 分鐘（安慰劑約 13 分鐘），且未造成提早醒來。",
+"refs": [
+"29096777"
+]
+}
+]
 }
 ]
 },
@@ -1780,6 +2085,23 @@
 ]
 }
 ]
+},
+{
+"topic": "預後溝通",
+"items": [
+{
+"text": "癌症兒童的家長中，接收較多預後資訊者更常覺得醫師的溝通帶來希望（每多一項 OR 1.77），即使治癒機率 <25% 也一樣。",
+"refs": [
+"18065734"
+]
+},
+{
+"text": "坦誠的預後說明不會削弱家長的希望，反而與「溝通讓我有希望」相關。",
+"refs": [
+"18065734"
+]
+}
+]
 }
 ]
 }
@@ -1810,6 +2132,11 @@
 "cite": "Workowski KA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep. 2021;70:1-187.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/34292926/"
 },
+"27977643": {
+"pmid": "27977643",
+"cite": "Meites E, et al. Use of a 2-Dose Schedule for Human Papillomavirus Vaccination - Updated Recommendations of the Advisory Committee on Immunization Practices. MMWR Morb Mortal Wkly Rep. 2016;65:1405-1408.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/27977643/"
+},
 "25705822": {
 "pmid": "25705822",
 "cite": "Du Toit G, et al. Randomized trial of peanut consumption in infants at risk for peanut allergy. N Engl J Med. 2015;372:803-13.",
@@ -1834,6 +2161,11 @@
 "pmid": "25138334",
 "cite": "Kwan A, et al. Newborn screening for severe combined immunodeficiency in 11 screening programs in the United States. JAMA. 2014;312:729-38.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/25138334/"
+},
+"27043788": {
+"pmid": "27043788",
+"cite": "Mill C, et al. Assessing the Diagnostic Properties of a Graded Oral Provocation Challenge for the Diagnosis of Immediate and Nonimmediate Reactions to Amoxicillin in Children. JAMA Pediatr. 2016;170:e160033.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/27043788/"
 },
 "28356445": {
 "pmid": "28356445",
@@ -1879,6 +2211,11 @@
 "pmid": "33852003",
 "cite": "Pierce MC, et al. Validation of a Clinical Decision Rule to Predict Abuse in Young Children Based on Bruising Characteristics. JAMA Netw Open. 2021;4:e215832.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/33852003/"
+},
+"22778300": {
+"pmid": "22778300",
+"cite": "Lindberg DM, et al. Prevalence of abusive injuries in siblings and household contacts of physically abused children. Pediatrics. 2012;130:193-201.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/22778300/"
 },
 "38245889": {
 "pmid": "38245889",
@@ -1930,6 +2267,16 @@
 "cite": "Zubler JM, et al. Evidence-Informed Milestones for Developmental Surveillance Tools. Pediatrics. 2022;149.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/35132439/"
 },
+"31061208": {
+"pmid": "31061208",
+"cite": "Pringsheim T, et al. Practice guideline recommendations summary: Treatment of tics in people with Tourette syndrome and chronic tic disorders. Neurology. 2019;92:896-906.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/31061208/"
+},
+"29096777": {
+"pmid": "29096777",
+"cite": "Gringras P, et al. Efficacy and Safety of Pediatric Prolonged-Release Melatonin for Insomnia in Children With Autism Spectrum Disorder. J Am Acad Child Adolesc Psychiatry. 2017;56:948-957.e4.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/29096777/"
+},
 "19758692": {
 "pmid": "19758692",
 "cite": "Kuppermann N, et al. Identification of children at very low risk of clinically-important brain injuries after head trauma: a prospective cohort study. Lancet. 2009;374:1160-70.",
@@ -1954,6 +2301,11 @@
 "pmid": "29897851",
 "cite": "Kuppermann N, et al. Clinical Trial of Fluid Infusion Rates for Pediatric Diabetic Ketoacidosis. N Engl J Med. 2018;378:2275-2287.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/29897851/"
+},
+"16625009": {
+"pmid": "16625009",
+"cite": "Freedman SB, et al. Oral ondansetron for gastroenteritis in a pediatric emergency department. N Engl J Med. 2006;354:1698-705.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/16625009/"
 },
 "36250645": {
 "pmid": "36250645",
@@ -2010,6 +2362,11 @@
 "cite": "Levine A, et al. ESPGHAN revised porto criteria for the diagnosis of inflammatory bowel disease in children and adolescents. J Pediatr Gastroenterol Nutr. 2014;58:795-806.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/24231644/"
 },
+"28541262": {
+"pmid": "28541262",
+"cite": "Jones NL, et al. Joint ESPGHAN/NASPGHAN Guidelines for the Management of Helicobacter pylori in Children and Adolescents (Update 2016). J Pediatr Gastroenterol Nutr. 2017;64:991-1003.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/28541262/"
+},
 "26465987": {
 "pmid": "26465987",
 "cite": "Hunger SP, et al. Acute Lymphoblastic Leukemia in Children. N Engl J Med. 2015;373:1541-52.",
@@ -2040,6 +2397,11 @@
 "cite": "Lehrnbecher T, et al. Guideline for the Management of Fever and Neutropenia in Pediatric Patients With Cancer and Hematopoietic Cell Transplantation Recipients: 2023 Update. J Clin Oncol. 2023;41:1774-1785.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/36689694/"
 },
+"30482766": {
+"pmid": "30482766",
+"cite": "Monagle P, et al. American Society of Hematology 2018 Guidelines for management of venous thromboembolism: treatment of pediatric venous thromboembolism. Blood Adv. 2018;2:3292-3316.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30482766/"
+},
 "25349312": {
 "pmid": "25349312",
 "cite": "Ralston SL, et al. Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis. Pediatrics. 2014;134:e1474-502.",
@@ -2059,6 +2421,16 @@
 "pmid": "35040920",
 "cite": "Williams DJ, et al. Short- vs Standard-Course Outpatient Antibiotic Therapy for Community-Acquired Pneumonia in Children: The SCOUT-CAP Randomized Clinical Trial. JAMA Pediatr. 2022;176:253-261.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/35040920/"
+},
+"29562151": {
+"pmid": "29562151",
+"cite": "Franklin D, et al. A Randomized Trial of High-Flow Oxygen Therapy in Infants with Bronchiolitis. N Engl J Med. 2018;378:1121-1131.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/29562151/"
+},
+"27217196": {
+"pmid": "27217196",
+"cite": "Goldstein SL, et al. A sustained quality improvement program reduces nephrotoxic medication-associated acute kidney injury. Kidney Int. 2016;90:212-21.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/27217196/"
 },
 "34281996": {
 "pmid": "34281996",
@@ -2084,6 +2456,11 @@
 "pmid": "35235726",
 "cite": "Hammitt LL, et al. Nirsevimab for Prevention of RSV in Healthy Late-Preterm and Term Infants. N Engl J Med. 2022;386:837-846.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/35235726/"
+},
+"28291720": {
+"pmid": "28291720",
+"cite": "Rawlinson WD, et al. Congenital cytomegalovirus infection in pregnancy and the neonate: consensus recommendations for prevention, diagnosis, and therapy. Lancet Infect Dis. 2017;17:e177-e188.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/28291720/"
 },
 "35927462": {
 "pmid": "35927462",
@@ -2150,6 +2527,11 @@
 "cite": "Shapiro AJ, et al. Diagnosis of Primary Ciliary Dyskinesia. An Official American Thoracic Society Clinical Practice Guideline. Am J Respir Crit Care Med. 2018;197:e24-e39.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/29905515/"
 },
+"33542057": {
+"pmid": "33542057",
+"cite": "Chang AB, et al. European Respiratory Society guidelines for the management of children and adolescents with bronchiectasis. Eur Respir J. 2021;58.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/33542057/"
+},
 "35118829": {
 "pmid": "35118829",
 "cite": "Henderson LA, et al. American College of Rheumatology Clinical Guidance for Multisystem Inflammatory Syndrome in Children Associated With SARS-CoV-2 and Hyperinflammation in Pediatric COVID-19: Version 3. Arthritis Rheumatol. 2022;74:e1-e20.",
@@ -2169,6 +2551,11 @@
 "pmid": "31021540",
 "cite": "Angeles-Han ST, et al. 2019 American College of Rheumatology/Arthritis Foundation Guideline for the Screening, Monitoring, and Treatment of Juvenile Idiopathic Arthritis-Associated Uveitis. Arthritis Care Res (Hoboken). 2019;71:703-716.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/31021540/"
+},
+"35233986": {
+"pmid": "35233986",
+"cite": "Onel KB, et al. 2021 American College of Rheumatology Guideline for the Treatment of Juvenile Idiopathic Arthritis: Therapeutic Approaches for Oligoarthritis, Temporomandibular Joint Arthritis, and Systemic Juvenile Idiopathic Arthritis. Arthritis Care Res (Hoboken). 2022;74:521-537.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/35233986/"
 },
 "21285335": {
 "pmid": "21285335",
@@ -2195,6 +2582,11 @@
 "cite": "Ferriero DM, et al. Management of Stroke in Neonates and Children: A Scientific Statement From the American Heart Association/American Stroke Association. Stroke. 2019;50:e51-e96.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/30686119/"
 },
+"27838190": {
+"pmid": "27838190",
+"cite": "O'Callaghan FJ, et al. Safety and effectiveness of hormonal treatment versus hormonal treatment with vigabatrin for infantile spasms (ICISS): a randomised, multicentre, open-label trial. Lancet Neurol. 2017;16:33-42.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/27838190/"
+},
 "30584062": {
 "pmid": "30584062",
 "cite": "Krowchuk DP, et al. Clinical Practice Guideline for the Management of Infantile Hemangiomas. Pediatrics. 2019;143.",
@@ -2209,6 +2601,16 @@
 "pmid": "38300170",
 "cite": "Reynolds RV, et al. Guidelines of care for the management of acne vulgaris. J Am Acad Dermatol. 2024;90:1006.e1-1006.e30.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/38300170/"
+},
+"25693013": {
+"pmid": "25693013",
+"cite": "Léauté-Labrèze C, et al. A randomized, controlled trial of oral propranolol in infantile hemangioma. N Engl J Med. 2015;372:735-46.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/25693013/"
+},
+"32087126": {
+"pmid": "32087126",
+"cite": "Chalmers JR, et al. Daily emollient during infancy for prevention of eczema: the BEEP randomised controlled trial. Lancet. 2020;395:962-972.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/32087126/"
 },
 "34211152": {
 "pmid": "34211152",
@@ -2230,6 +2632,11 @@
 "cite": "Miller DT, et al. Consensus statement: chromosomal microarray is a first-tier clinical diagnostic test for individuals with developmental disabilities or congenital anomalies. Am J Hum Genet. 2010;86:749-64.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/20466091/"
 },
+"36729053": {
+"pmid": "36729053",
+"cite": "Óskarsdóttir S, et al. Updated clinical practice recommendations for managing children with 22q11.2 deletion syndrome. Genet Med. 2023;25:100338.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/36729053/"
+},
 "28715518": {
 "pmid": "28715518",
 "cite": "Novak I, et al. Early, Accurate Diagnosis and Early Intervention in Cerebral Palsy: Advances in Diagnosis and Treatment. JAMA Pediatr. 2017;171:897-907.",
@@ -2244,6 +2651,11 @@
 "pmid": "30193284",
 "cite": "Lumba-Brown A, et al. Centers for Disease Control and Prevention Guideline on the Diagnosis and Management of Mild Traumatic Brain Injury Among Children. JAMA Pediatr. 2018;172:e182853.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/30193284/"
+},
+"9183258": {
+"pmid": "9183258",
+"cite": "Palisano R, et al. Development and reliability of a system to classify gross motor function in children with cerebral palsy. Dev Med Child Neurol. 1997;39:214-23.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/9183258/"
 },
 "22926173": {
 "pmid": "22926173",
@@ -2279,6 +2691,11 @@
 "pmid": "18375901",
 "cite": "Wolfe J, et al. Easing of suffering in children with cancer at the end of life: is care changing?. J Clin Oncol. 2008;26:1717-23.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/18375901/"
+},
+"18065734": {
+"pmid": "18065734",
+"cite": "Mack JW, et al. Hope and prognostic disclosure. J Clin Oncol. 2007;25:5636-42.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/18065734/"
 }
 }
 }
