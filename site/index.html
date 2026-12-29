@@ -1147,8 +1147,11 @@ fetch("https://cxrfile2.goatcounter.com/counter/TOTAL.json")
 .pwa-reload:focus-visible{outline:3px solid #f57c00;outline-offset:3px}
 .pwa-reload.spin svg{animation:pwaspin .8s linear infinite}
 @keyframes pwaspin{to{transform:rotate(360deg)}}
+.pwa-share{bottom:calc(76px + env(safe-area-inset-bottom));background:#12355B}
+.pwa-share:focus-visible{outline-color:#12355B}
 @media print{.pwa-reload{display:none!important}}
 </style>
+<button class="pwa-reload pwa-share" id="pwaShare" type="button" title="分享網站給別人" aria-label="分享網站"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 12v8h14v-8"/></svg></button>
 <button class="pwa-reload" id="pwaReload" type="button" title="重新整理" aria-label="重新整理"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></button>
 <script>
 {
@@ -1156,6 +1159,20 @@ fetch("https://cxrfile2.goatcounter.com/counter/TOTAL.json")
   let framed=true; try{framed=window.self!==window.top}catch(e){}
   const standalone=window.navigator.standalone===true||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
   if(b&&standalone&&!framed){b.classList.add("show");b.addEventListener("click",()=>{b.classList.add("spin");location.reload()})}
+  // 分享按鈕：App 模式沒有網址列，點了用手機分享選單（LINE、訊息…）傳網站網址；不支援時改為複製
+  const sh=document.getElementById("pwaShare");
+  if(sh&&standalone&&!framed){
+    sh.classList.add("show");
+    sh.addEventListener("click",()=>{
+      const url=location.origin+location.pathname;
+      const say=m=>{try{toast(m)}catch(e){alert(m)}};
+      if(navigator.share){
+        navigator.share({title:"兒科次專科最新文獻週報",text:"兒科次專科最新文獻週報（每週一更新）",url}).catch(()=>{});
+      }else if(navigator.clipboard){
+        navigator.clipboard.writeText(url).then(()=>say("🔗 已複製網址，可以貼給別人"),()=>prompt("複製這個網址：",url));
+      }else prompt("複製這個網址：",url);
+    });
+  }
 }
 </script>
 </body>
