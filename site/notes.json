@@ -1,0 +1,2284 @@
+{
+"updated": "2026-12-30",
+"basis": "ABP 各次專科 Content Outline；來源為 PubMed 收錄之指引、共識與重要試驗",
+"specialties": [
+{
+"id": "adolescent",
+"zh": "青少年醫學",
+"name": "Adolescent Medicine",
+"topics": [
+{
+"topic": "避孕",
+"items": [
+{
+"text": "AAP 2014 建議小兒科醫師具備避孕知識，協助青少年降低非預期懷孕及其健康風險。",
+"refs": [
+"25266430"
+]
+},
+{
+"text": "長效可逆避孕法（子宮內避孕器、皮下植入）效果最好，應作為青少年避孕的第一線選擇。",
+"refs": [
+"25266430"
+],
+"full": true
+}
+]
+},
+{
+"topic": "飲食疾患",
+"items": [
+{
+"text": "AAP 2021：飲食疾患可能危及生命，小兒科醫師除了醫療監測，也常需協調跨專業照護並爭取資源。",
+"refs": [
+"33386343"
+]
+},
+{
+"text": "需住院的生命徵象包括白天心跳 <50 次/分（夜間 <45）、收縮壓 <90 mmHg，或體重 ≤75% 的中位 BMI。",
+"refs": [
+"33386343"
+],
+"full": true
+}
+]
+},
+{
+"topic": "憂鬱症",
+"items": [
+{
+"text": "GLAD-PC 2018 適用 10–21 歲，建議 ≥12 歲青少年在健康檢查時每年接受憂鬱症篩檢。",
+"refs": [
+"29483200"
+]
+},
+{
+"text": "USPSTF 2022：12–18 歲青少年篩檢重鬱症有中度淨效益；≤11 歲兒童的證據不足。",
+"refs": [
+"36219440"
+]
+}
+]
+},
+{
+"topic": "性傳染病",
+"items": [
+{
+"text": "CDC 2021 STI 指引：單純淋病改為 ceftriaxone 500 mg 單次肌肉注射；披衣菌首選 doxycycline 7 天。",
+"refs": [
+"34292926"
+],
+"full": true
+},
+{
+"text": "骨盆腔發炎的建議療程新增 metronidazole。",
+"refs": [
+"34292926"
+]
+},
+{
+"text": "有性行為的 25 歲以下女性應每年篩檢披衣菌與淋病。",
+"refs": [
+"34292926"
+],
+"full": true
+}
+]
+}
+]
+},
+{
+"id": "allergy",
+"zh": "小兒過敏免疫",
+"name": "Pediatric Allergy and Immunology",
+"topics": [
+{
+"topic": "食物過敏預防",
+"items": [
+{
+"text": "LEAP 試驗：花生過敏高風險嬰兒（皮膚測試陰性組）早期規律吃花生，5 歲時花生過敏 1.9%，避免組 13.7%。",
+"refs": [
+"25705822"
+]
+},
+{
+"text": "皮膚測試已陽性的嬰兒同樣受益（10.6% 對 35.3%），兩組嚴重不良事件沒有差異。",
+"refs": [
+"25705822"
+]
+}
+]
+},
+{
+"topic": "全身性過敏反應",
+"items": [
+{
+"text": "Epinephrine 是單相或雙相 anaphylaxis 的第一線藥物。",
+"refs": [
+"32001253"
+]
+},
+{
+"text": "嚴重 anaphylaxis 或需要重複注射 epinephrine 是雙相反應的危險因子；抗組織胺和／或類固醇無法可靠預防雙相反應。",
+"refs": [
+"32001253"
+]
+}
+]
+},
+{
+"topic": "食物口服免疫治療",
+"items": [
+{
+"text": "PALISADE：4–17 歲花生過敏者接受 AR101 口服免疫治療，67.2% 能耐受 ≥600 mg 花生蛋白（安慰劑 4.0%），但治療期間超過 95% 受試者有不良事件。",
+"refs": [
+"30449234"
+]
+}
+]
+},
+{
+"topic": "先天免疫缺陷",
+"items": [
+{
+"text": "IUIS 2022 分類新增 55 個單基因缺陷與 1 個自體抗體造成的表型模擬，先天免疫缺陷總數達 485 種。",
+"refs": [
+"35748970"
+]
+}
+]
+},
+{
+"topic": "嚴重複合型免疫缺乏",
+"items": [
+{
+"text": "美國 11 個新生兒 SCID 篩檢計畫：典型、漏型 SCID 與 Omenn 症候群約每 58,000 名嬰兒 1 例；整體存活 87%，接受移植、酵素或基因治療者 92%。",
+"refs": [
+"25138334"
+]
+},
+{
+"text": "篩檢陽性者的處置包括免疫球蛋白輸注、預防性抗生素，以及避免接種活性疫苗。",
+"refs": [
+"25138334"
+]
+}
+]
+}
+]
+},
+{
+"id": "cardiology",
+"zh": "小兒心臟",
+"name": "Pediatric Cardiology",
+"topics": [
+{
+"topic": "川崎病",
+"items": [
+{
+"text": "川崎病是兒童急性血管炎，未治療者約 25% 發生冠狀動脈瘤，是已開發國家兒童後天性心臟病的主因。",
+"refs": [
+"28356445"
+]
+},
+{
+"text": "典型臨床條件不完全時，AHA 2017 更新的流程以補充資料（實驗室與心臟超音波）協助診斷不完全型川崎病。",
+"refs": [
+"28356445"
+]
+},
+{
+"text": "IVIG 是初始治療主軸；約 10–20% 病人對初次 IVIG 無反應，需追加治療。",
+"refs": [
+"28356445"
+]
+},
+{
+"text": "長期追蹤依冠狀動脈最大內徑 Z 分數做風險分層；有冠狀動脈瘤者需終身、不中斷的心臟科追蹤。",
+"refs": [
+"28356445"
+]
+}
+]
+},
+{
+"topic": "感染性心內膜炎預防",
+"items": [
+{
+"text": "AHA 2021 維持 2007 年建議：預防性抗生素只用於發生不良結果風險最高的族群，並強調所有人都需良好口腔衛生與定期牙科照護。",
+"refs": [
+"33853363"
+]
+},
+{
+"text": "2007 年縮減預防適應症後，並無證據顯示草綠色鏈球菌心內膜炎的發生率、併發症或死亡率上升。",
+"refs": [
+"33853363"
+]
+}
+]
+},
+{
+"topic": "急性風濕熱",
+"items": [
+{
+"text": "2015 年修訂的 Jones criteria 依族群風險區分診斷條件，並把 Doppler 心臟超音波發現的心臟侵犯（含亞臨床心臟炎）納入主要條件。",
+"refs": [
+"25908771"
+]
+}
+]
+},
+{
+"topic": "心肌炎",
+"items": [
+{
+"text": "兒童心肌炎表現從輕微症狀到心衰竭、致命性心律不整或心因性休克都有；心內膜心肌切片具侵入性且敏感度低，心臟磁振造影已成為重要的診斷工具。",
+"refs": [
+"34229446"
+]
+}
+]
+},
+{
+"topic": "新生兒重大先天性心臟病篩檢",
+"items": [
+{
+"text": "2020 年更新的脈搏血氧篩檢：上肢與下肢血氧都需 ≥95%（原為任一）才算通過。",
+"refs": [
+"32499387"
+]
+},
+{
+"text": "初次結果既未通過也未失敗者，只需重測 1 次（原為 2 次）。",
+"refs": [
+"32499387"
+]
+}
+]
+}
+]
+},
+{
+"id": "abuse",
+"zh": "兒童虐待",
+"name": "Child Abuse Pediatrics",
+"topics": [
+{
+"topic": "身體虐待評估",
+"items": [
+{
+"text": "AAP 2015：小兒科醫師在辨識可疑傷害、向兒保單位通報、支持受影響家庭與協調照護上扮演關鍵角色。",
+"refs": [
+"25917988"
+]
+},
+{
+"text": "<2 歲疑似身體虐待的兒童，應做全身骨骼 X 光檢查（skeletal survey）。",
+"refs": [
+"25917988"
+],
+"full": true
+}
+]
+},
+{
+"topic": "警示性傷害",
+"items": [
+{
+"text": "確定受虐的嬰兒中 27.5% 先前有警示性傷害（sentinel injury），未受虐的對照組為 0%。",
+"refs": [
+"23478861"
+]
+},
+{
+"text": "警示性傷害以瘀青最常見（80%），其次為口內傷（11%）；66% 發生在 3 個月大前，95% 在 7 個月大以前。",
+"refs": [
+"23478861"
+]
+},
+{
+"text": "41.9% 的個案中醫療人員曾察覺這些傷害；及早辨識並介入可能預防許多虐待。",
+"refs": [
+"23478861"
+]
+}
+]
+},
+{
+"topic": "虐待性頭部外傷",
+"items": [
+{
+"text": "AHT 是 2 歲以下兒童致命頭部傷害的首要原因，診斷需結合病史、身體檢查、影像與檢驗。",
+"refs": [
+"29796797"
+]
+},
+{
+"text": "沒有可靠證據顯示靜脈竇血栓、缺氧缺血、腰椎穿刺或嗆咳嘔吐會造成 AHT 的傷害組合；出生時無症狀的硬腦膜下出血也不會在出生很久後再出血而突然倒下。",
+"refs": [
+"29796797"
+]
+}
+]
+},
+{
+"topic": "瘀青評估",
+"items": [
+{
+"text": "TEN-4-FACESp：4 歲以下兒童若在軀幹、耳朵、頸部、繫帶、下顎角、臉頰肉、眼瞼或結膜下有瘀青，或 4.99 個月以下嬰兒有任何瘀青，或有圖樣性瘀青，就有受虐風險。",
+"refs": [
+"33852003"
+]
+},
+{
+"text": "此規則區分虐待與非虐待外傷的敏感度 95.6%、特異度 87.1%；任一項陽性都應進一步評估。",
+"refs": [
+"33852003"
+]
+}
+]
+}
+]
+},
+{
+"id": "critical",
+"zh": "小兒重症",
+"name": "Pediatric Critical Care Medicine",
+"topics": [
+{
+"topic": "敗血症定義",
+"items": [
+{
+"text": "Phoenix 標準（2024）：疑似感染的兒童 Phoenix Sepsis Score ≥2 分即為 sepsis，代表呼吸、心血管、凝血和／或神經系統可能致命的功能障礙；不再使用 SIRS 與「severe sepsis」。",
+"refs": [
+"38245889"
+]
+},
+{
+"text": "符合 sepsis 者院內死亡率在高資源地區 7.1%、低資源地區 28.5%，為未符合者的 8 倍以上。",
+"refs": [
+"38245889"
+]
+},
+{
+"text": "Septic shock 定義為 sepsis 加上至少 1 分心血管分數（依年齡嚴重低血壓、乳酸 >5 mmol/L 或需要血管活性藥物）。",
+"refs": [
+"38245889"
+]
+}
+]
+},
+{
+"topic": "敗血性休克處置",
+"items": [
+{
+"text": "SSC 2020 兒童指引共 77 項聲明，其中強建議 6 項、弱建議 52 項、最佳實務聲明 9 項，多數證據品質偏低。",
+"refs": [
+"32032273"
+]
+},
+{
+"text": "疑似敗血性休克的兒童應在辨識後 1 小時內給予抗生素。",
+"refs": [
+"32032273"
+],
+"full": true
+}
+]
+},
+{
+"topic": "兒童急性呼吸窘迫症候群",
+"items": [
+{
+"text": "PALICC-2（2023）共 146 項建議與聲明（34 項臨床建議、112 項共識聲明），涵蓋 PARDS 定義、呼吸器與非侵襲性支持、體外循環支持等 11 個主題。",
+"refs": [
+"36661420"
+]
+}
+]
+},
+{
+"topic": "心跳停止後照護",
+"items": [
+{
+"text": "THAPCA：院外心跳停止後昏迷的兒童，治療性低溫與控制常溫相比，12 個月良好神經功能存活（20% 對 12%）與 1 年存活都沒有顯著差異。",
+"refs": [
+"25913022"
+]
+}
+]
+},
+{
+"topic": "重度頭部外傷",
+"items": [
+{
+"text": "兒童重度 TBI 指引第三版共 22 項建議，9 項為新增或修訂，沒有 level I 證據；新增神經影像、高滲透壓治療、止痛鎮靜、癲癇預防、體溫控制與營養等建議。",
+"refs": [
+"30830016"
+]
+}
+]
+},
+{
+"topic": "輸血",
+"items": [
+{
+"text": "TRIPICU：病情穩定的 PICU 病人採限制性輸血（Hb 7 g/dL），輸血量少 44%，新發或惡化的多重器官衰竭（12%）與自由輸血組相當。",
+"refs": [
+"17442904"
+],
+"full": true
+}
+]
+},
+{
+"topic": "輸液復甦",
+"items": [
+{
+"text": "FEAST：非洲嚴重發燒且灌流不良的兒童，給予輸液 bolus 反而使 48 小時死亡率上升（約 10.5% 對 7.3%）。",
+"refs": [
+"21615299"
+]
+}
+]
+}
+]
+},
+{
+"id": "dbp",
+"zh": "發展與行為",
+"name": "Developmental-Behavioral Pediatrics",
+"topics": [
+{
+"topic": "注意力不足過動症",
+"items": [
+{
+"text": "AAP 2019 ADHD 指引只做漸進式更新，新增一項針對共病診斷與治療的關鍵建議。",
+"refs": [
+"31570648"
+]
+},
+{
+"text": "4–6 歲學齡前兒童以家長行為管理訓練為第一線，效果不足時可加 methylphenidate。",
+"refs": [
+"31570648"
+],
+"full": true
+},
+{
+"text": "6–12 歲兒童建議使用 FDA 核准的藥物，並合併家長訓練和／或教室行為介入。",
+"refs": [
+"31570648"
+],
+"full": true
+}
+]
+},
+{
+"topic": "自閉症類群障礙",
+"items": [
+{
+"text": "AAP 2020：美國盛行率約 1/59（1.7%）；建議在 18 與 24 個月做標準化篩檢，並持續發展監測。",
+"refs": [
+"31843864"
+]
+},
+{
+"text": "最早 18 個月即可診斷；應注意睡眠、餵食、腸胃症狀、肥胖、癲癇、ADHD、焦慮與走失等共病。",
+"refs": [
+"31843864"
+]
+}
+]
+},
+{
+"topic": "發展里程碑",
+"items": [
+{
+"text": "CDC／AAP 2022 改以 ≥75% 兒童在該年齡可達成的里程碑為標準，避免「再等等看」，並新增 15 與 30 個月的檢查表。",
+"refs": [
+"35132439"
+]
+},
+{
+"text": "改版後原有里程碑刪除 26.4%、替換 40.9%，保留者中有三分之一移到不同年齡（多數往後移）。",
+"refs": [
+"35132439"
+]
+}
+]
+}
+]
+},
+{
+"id": "emergency",
+"zh": "小兒急診",
+"name": "Pediatric Emergency Medicine",
+"topics": [
+{
+"topic": "頭部外傷",
+"items": [
+{
+"text": "PECARN 規則適用於受傷 24 小時內、GCS 14–15 的兒童，依 <2 歲與 ≥2 歲分別找出可免做 CT 的極低風險族群。",
+"refs": [
+"19758692"
+]
+},
+{
+"text": "<2 歲低風險條件：意識正常、無額部以外的頭皮血腫、無意識喪失或 <5 秒、非嚴重受傷機轉、摸不到顱骨骨折、家長認為行為如常；驗證組陰性預測值 100%。",
+"refs": [
+"19758692"
+]
+},
+{
+"text": "≥2 歲低風險條件：意識正常、無意識喪失、無嘔吐、非嚴重受傷機轉、無顱底骨折徵象、無嚴重頭痛；驗證組陰性預測值 99.95%。",
+"refs": [
+"19758692"
+]
+}
+]
+},
+{
+"topic": "腹部鈍傷",
+"items": [
+{
+"text": "PECARN 腹部規則：無腹壁外傷或安全帶痕、GCS >13、無腹部壓痛、無胸壁外傷、無腹痛、呼吸音未減弱、無嘔吐，7 項皆符合者需急性介入的腹內傷害風險極低（陰性預測值 99.9%）。",
+"refs": [
+"23375510"
+]
+}
+]
+},
+{
+"topic": "癲癇重積狀態",
+"items": [
+{
+"text": "ESETT：苯二氮平類無效的痙攣性癲癇重積，levetiracetam、fosphenytoin、valproate 在 60 分鐘時各約一半病人停止發作且意識改善，不良事件發生率相近。",
+"refs": [
+"31774955"
+]
+}
+]
+},
+{
+"topic": "哮吼",
+"items": [
+{
+"text": "Cochrane 2018（43 篇 RCT）：類固醇在 2 小時內即改善哮吼症狀，效果至少持續 24 小時。",
+"refs": [
+"30133690"
+]
+},
+{
+"text": "類固醇可減少回診或再住院（RR 0.52），並縮短住院約 15 小時。",
+"refs": [
+"30133690"
+]
+}
+]
+},
+{
+"topic": "糖尿病酮酸中毒",
+"items": [
+{
+"text": "PECARN FLUID 試驗：兒童 DKA 的輸液速度（快或慢）與氯化鈉濃度（0.9% 或 0.45%）都不顯著影響神經學結果。",
+"refs": [
+"29897851"
+]
+}
+]
+}
+]
+},
+{
+"id": "endocrinology",
+"zh": "小兒內分泌",
+"name": "Pediatric Endocrinology",
+"topics": [
+{
+"topic": "糖尿病酮酸中毒",
+"items": [
+{
+"text": "ISPAD 2022 DKA 診斷：血糖 >11 mmol/L（200 mg/dL）、靜脈 pH <7.3 或碳酸氫根 <18 mmol/L，加上血酮 ≥3 mmol/L 或中重度酮尿。",
+"refs": [
+"36250645"
+],
+"full": true
+},
+{
+"text": "胰島素靜脈輸注 0.05–0.1 U/kg/h，於開始輸液至少 1 小時後才開始。",
+"refs": [
+"36250645"
+],
+"full": true
+}
+]
+},
+{
+"topic": "先天性甲狀腺低下",
+"items": [
+{
+"text": "確診後應立即開始劑量足夠的 levothyroxine，並密集追蹤檢驗，使甲狀腺素維持在目標範圍。",
+"refs": [
+"33272083"
+]
+},
+{
+"text": "追蹤時應適時評估是否需要持續治療、注意神經發展與神經感覺功能，並規劃從兒科到成人照護的轉銜。",
+"refs": [
+"33272083"
+]
+}
+]
+},
+{
+"topic": "先天性腎上腺增生",
+"items": [
+{
+"text": "21-hydroxylase 缺乏症：生長中的孩子以 hydrocortisone 作為糖皮質素治療，避免使用長效強效製劑（如 dexamethasone）。",
+"refs": [
+"30272171"
+],
+"full": true
+},
+{
+"text": "Endocrine Society 建議所有新生兒篩檢計畫納入 21-hydroxylase 缺乏症，17-OHP 判讀需依出生體重與週數校正。",
+"refs": [
+"30272171"
+],
+"full": true
+}
+]
+},
+{
+"topic": "肥胖",
+"items": [
+{
+"text": "AAP 2023 指引不建議「觀察等待」，應及早提供強度足夠的健康行為與生活型態治療（IHBLT）。",
+"refs": [
+"36622115"
+],
+"full": true
+},
+{
+"text": "≥12 歲肥胖青少年可在生活型態治療之外加上藥物治療；≥13 歲重度肥胖者可轉介評估代謝與減重手術。",
+"refs": [
+"36622115"
+],
+"full": true
+}
+]
+},
+{
+"topic": "生長激素",
+"items": [
+{
+"text": "PES 2016 指引聚焦生長激素缺乏、特發性矮小（ISS）與原發性 IGF-I 缺乏，首度納入 rhIGF-I 治療；ISS 仍屬有爭議的適應症。",
+"refs": [
+"27884013"
+]
+}
+]
+},
+{
+"topic": "中樞性性早熟",
+"items": [
+{
+"text": "GnRH analog 增加成年身高的效果只在早發型（女孩 <6 歲）中樞性性早熟無爭議；共識不支持其造成體重增加或長期骨密度下降的疑慮。",
+"refs": [
+"19332438"
+]
+}
+]
+}
+]
+},
+{
+"id": "gi",
+"zh": "小兒腸胃",
+"name": "Pediatric Gastroenterology",
+"topics": [
+{
+"topic": "胃食道逆流",
+"items": [
+{
+"text": "NASPGHAN／ESPGHAN 2018 依年齡分兩套流程（<12 個月與較大兒童）；不建議用制酸藥治療其他方面健康嬰兒的哭鬧或單純溢奶。",
+"refs": [
+"29470322"
+],
+"full": true
+}
+]
+},
+{
+"topic": "乳糜瀉",
+"items": [
+{
+"text": "懷疑乳糜瀉時先驗總 IgA 與 TGA-IgA；不建議以 DGP 抗體作為初篩，只有總 IgA 低下時才用 IgG 類檢驗。",
+"refs": [
+"31568151"
+]
+},
+{
+"text": "TGA-IgA ≥10 倍正常上限、第二次抽血 EMA-IgA 陽性且家屬同意者，可不做切片直接診斷；HLA 與症狀不是必要條件。",
+"refs": [
+"31568151"
+]
+},
+{
+"text": "TGA-IgA 陽性但 <10 倍上限時需內視鏡切片：遠端十二指腸至少 4 片、十二指腸球部至少 1 片。",
+"refs": [
+"31568151"
+]
+}
+]
+},
+{
+"topic": "功能性便秘",
+"items": [
+{
+"text": "ESPGHAN／NASPGHAN 2014 指引分 <6 個月與較大兒童兩套流程；維持治療首選 polyethylene glycol。",
+"refs": [
+"24345831"
+],
+"full": true
+}
+]
+},
+{
+"topic": "嗜酸性食道炎",
+"items": [
+{
+"text": "診斷需有食道功能異常症狀、食道切片 ≥15 eos/HPF（約 60/mm²），並排除其他造成食道嗜酸性球浸潤的原因。",
+"refs": [
+"30009819"
+]
+},
+{
+"text": "2018 共識不再把 PPI 試驗當作診斷條件，PPI 改歸為治療選項之一。",
+"refs": [
+"30009819"
+]
+}
+]
+},
+{
+"topic": "發炎性腸道疾病",
+"items": [
+{
+"text": "修訂版 Porto 標準：疑似兒童 IBD 應做上消化道內視鏡加迴腸結腸鏡並多處切片；除典型潰瘍性結腸炎外，都需小腸影像（如 MR enterography）。",
+"refs": [
+"24231644"
+],
+"full": true
+}
+]
+}
+]
+},
+{
+"id": "hemonc",
+"zh": "小兒血液腫瘤",
+"name": "Pediatric Hematology and Oncology",
+"topics": [
+{
+"topic": "急性淋巴性白血病",
+"items": [
+{
+"text": "在高所得國家，兒童 ALL 的 5 年存活率已接近 90%。",
+"refs": [
+"26465987"
+],
+"full": true
+}
+]
+},
+{
+"topic": "鐮刀型貧血",
+"items": [
+{
+"text": "BABY HUG：9–18 個月鐮刀型貧血幼兒使用 hydroxyurea，主要終點（脾臟功能、腎絲球過濾率）無顯著差異，但明顯減少疼痛與指（趾）炎。",
+"refs": [
+"21571150"
+]
+},
+{
+"text": "STOP 試驗：經顱都卜勒流速異常（≥200 cm/s）的鐮刀型貧血兒童定期輸血，可大幅降低第一次中風的風險。",
+"refs": [
+"9647873"
+],
+"full": true
+}
+]
+},
+{
+"topic": "免疫性血小板低下",
+"items": [
+{
+"text": "ASH 2019 共 21 項建議，證據都不足以做強建議；整體傾向避免藥物副作用，並重視共同決策，特別是第二線治療。",
+"refs": [
+"31794604"
+]
+},
+{
+"text": "新診斷 ITP 兒童若沒有出血或只有皮膚出血，建議觀察而非使用類固醇。",
+"refs": [
+"31794604"
+],
+"full": true
+}
+]
+},
+{
+"topic": "缺鐵",
+"items": [
+{
+"text": "嬰幼兒缺鐵（無論是否已貧血）可能對神經發展造成長期不良影響，應積極預防與消除。",
+"refs": [
+"20923825"
+]
+},
+{
+"text": "AAP 2010 建議約 1 歲時普遍篩檢貧血（血紅素）並評估缺鐵危險因子。",
+"refs": [
+"20923825"
+],
+"full": true
+}
+]
+},
+{
+"topic": "發燒合併嗜中性球低下",
+"items": [
+{
+"text": "2023 指引：低風險病人若臨床穩定、已退燒且血液培養 48 小時陰性，即使骨髓尚未恢復也可停止經驗性抗生素。",
+"refs": [
+"36689694"
+]
+},
+{
+"text": "臨床不穩定的發燒病人應儘快開始經驗性抗生素；高風險且未接受抗黴菌預防者，可考慮先發性抗黴菌治療。",
+"refs": [
+"36689694"
+]
+}
+]
+}
+]
+},
+{
+"id": "hospital",
+"zh": "小兒住院醫學",
+"name": "Pediatric Hospital Medicine",
+"topics": [
+{
+"topic": "細支氣管炎",
+"items": [
+{
+"text": "AAP 2014 指引適用 1–23 個月；診斷與嚴重度評估以病史與身體檢查為主，不需常規胸部 X 光或病毒檢測。",
+"refs": [
+"25349312"
+],
+"full": true
+},
+{
+"text": "不應使用 albuterol、epinephrine 或全身性類固醇；血氧 ≥90% 時可不給氧。",
+"refs": [
+"25349312"
+],
+"full": true
+}
+]
+},
+{
+"topic": "BRUE",
+"items": [
+{
+"text": "AAP 2016 以 BRUE 取代 ALTE：<1 歲嬰兒突發、短暫且已緩解的發紺或蒼白、呼吸消失／減少／不規則、張力明顯改變或反應程度改變。",
+"refs": [
+"27244835"
+]
+},
+{
+"text": "經適當病史與身體檢查仍無法解釋時才診斷 BRUE，並依病史與身體檢查分為低風險與高風險。",
+"refs": [
+"27244835"
+]
+},
+{
+"text": "低風險條件：>60 天、出生 ≥32 週且矯正 ≥45 週、第一次發作、持續 <1 分鐘、未經受訓人員 CPR、病史與身體檢查無異常。",
+"refs": [
+"27244835"
+],
+"full": true
+}
+]
+},
+{
+"topic": "維持性輸液",
+"items": [
+{
+"text": "AAP 2018：28 天至 18 歲需維持性輸液者，應使用含適量氯化鉀與葡萄糖的等張溶液，可顯著降低低血鈉風險（強建議）。",
+"refs": [
+"30478247"
+]
+}
+]
+},
+{
+"topic": "社區型肺炎",
+"items": [
+{
+"text": "SCOUT-CAP：門診 CAP 對初始治療有反應的兒童，抗生素 5 天策略優於 10 天；臨床反應與副作用相當，抗生素暴露與抗藥性減少。",
+"refs": [
+"35040920"
+]
+}
+]
+}
+]
+},
+{
+"id": "infectious",
+"zh": "小兒感染",
+"name": "Pediatric Infectious Diseases",
+"topics": [
+{
+"topic": "發燒嬰兒",
+"items": [
+{
+"text": "AAP 2021 指引適用於 8–60 天、外觀良好、足月、體溫 ≥38.0°C 的嬰兒，共 21 項關鍵建議。",
+"refs": [
+"34281996"
+]
+},
+{
+"text": "評估流程依年齡分成 8–21 天、22–28 天、29–60 天三套。",
+"refs": [
+"34281996"
+]
+}
+]
+},
+{
+"topic": "急性中耳炎",
+"items": [
+{
+"text": "AAP 2013 指引適用於 6 個月至 12 歲無併發症的急性中耳炎，訂有嚴格的診斷定義，並涵蓋止痛、先觀察或立即給抗生素的選擇與預防措施。",
+"refs": [
+"23439909"
+]
+}
+]
+},
+{
+"topic": "泌尿道感染",
+"items": [
+{
+"text": "2–24 個月發燒幼兒 UTI 的診斷需同時有膿尿，且適當採檢的尿液培養出單一致病菌 ≥50,000 CFU/mL。",
+"refs": [
+"21873693"
+]
+},
+{
+"text": "抗生素治療 7–14 天，並應安排腎臟與膀胱超音波檢查。",
+"refs": [
+"21873693"
+]
+},
+{
+"text": "第一次發燒性 UTI 後不常規做 VCUG；超音波顯示水腎、腎臟疤痕或疑似高度逆流、阻塞性尿路病變時才做。",
+"refs": [
+"21873693"
+]
+}
+]
+},
+{
+"topic": "A 群鏈球菌咽炎",
+"items": [
+{
+"text": "盤尼西林或 amoxicillin 仍是首選；對盤尼西林過敏者的選項包含 clindamycin。",
+"refs": [
+"22965026"
+]
+}
+]
+},
+{
+"topic": "RSV 預防",
+"items": [
+{
+"text": "MELODY 試驗：≥35 週出生的健康嬰兒在 RSV 季前打一劑 nirsevimab，需就醫的 RSV 下呼吸道感染由 5.0% 降到 1.2%（保護效果 74.5%）。",
+"refs": [
+"35235726"
+]
+},
+{
+"text": "同一試驗中 RSV 住院率為 0.6% 對 1.6%，差異未達統計顯著（P = 0.07）。",
+"refs": [
+"35235726"
+]
+}
+]
+}
+]
+},
+{
+"id": "neonatology",
+"zh": "新生兒",
+"name": "Neonatal-Perinatal Medicine (Neonatology)",
+"topics": [
+{
+"topic": "新生兒黃疸",
+"items": [
+{
+"text": "AAP 2022 指引適用於 ≥35 週新生兒，照光與換血門檻依出生週數、小時齡及是否有神經毒性危險因子而定，整體門檻較 2004 年略為提高。",
+"refs": [
+"35927462"
+],
+"full": true
+},
+{
+"text": "新增「升級照護」門檻：總膽紅素達換血門檻減 2 mg/dL 時，即應啟動加強處置並準備換血。",
+"refs": [
+"35927462"
+],
+"full": true
+}
+]
+},
+{
+"topic": "新生兒急救",
+"items": [
+{
+"text": "不需急救的足月與早產兒，建議延遲臍帶結紮至少 30 秒。",
+"refs": [
+"33081528"
+],
+"full": true
+},
+{
+"text": "有效通氣是新生兒急救的首要重點；經適當通氣後心跳仍 <60 次/分，才開始胸外按壓，按壓與通氣比為 3:1。",
+"refs": [
+"33081528"
+],
+"full": true
+}
+]
+},
+{
+"topic": "早發型敗血症",
+"items": [
+{
+"text": "產時抗生素預防使新生兒早發型敗血症發生率大幅下降，但單靠實驗室檢查的敏感度與特異度都不足以決定處置。",
+"refs": [
+"30455342"
+]
+},
+{
+"text": "≥35 週新生兒應以母親與新生兒的臨床特徵評估風險，據以決定是否給予經驗性抗生素。",
+"refs": [
+"30455342"
+]
+}
+]
+},
+{
+"topic": "新生兒低血糖",
+"items": [
+{
+"text": "PES 2015 建議：有持續性低血糖風險的新生兒，出生 48 小時內血糖目標 >50 mg/dL，48 小時後 >60 mg/dL。",
+"refs": [
+"25957977"
+],
+"full": true
+}
+]
+},
+{
+"topic": "缺氧缺血性腦病變",
+"items": [
+{
+"text": "Cochrane 統合 11 篇 RCT（1505 名嬰兒）：中重度 HIE 的足月與晚期早產兒在出生 6 小時內開始低溫治療，可降低死亡率且不增加存活者的重度失能。",
+"refs": [
+"23440789"
+]
+}
+]
+},
+{
+"topic": "支氣管肺發育不全",
+"items": [
+{
+"text": "Jensen 2019 定義依矯正 36 週時的呼吸支持分級：鼻導管 ≤2 L/min 為第 1 級，>2 L/min 或非侵襲性正壓為第 2 級，侵襲性呼吸器為第 3 級。",
+"refs": [
+"30995069"
+]
+},
+{
+"text": "此分級可正確預測 81% 嬰兒在矯正 18–26 個月時的死亡或嚴重呼吸道疾病；不良結果比例從無 BPD 的 10% 逐級升到第 3 級的 77%。",
+"refs": [
+"30995069"
+]
+}
+]
+}
+]
+},
+{
+"id": "nephrology",
+"zh": "小兒腎臟",
+"name": "Pediatric Nephrology",
+"topics": [
+{
+"topic": "高血壓",
+"items": [
+{
+"text": "AAP 2017 指引以「血壓偏高（elevated BP）」取代「高血壓前期」，並改用正常體重兒童資料建立血壓常模。",
+"refs": [
+"28827377"
+]
+},
+{
+"text": "≥13 歲的血壓分類與成人 AHA／ACC 一致：120–129/<80 為偏高，130–139/80–89 為第 1 期，≥140/90 為第 2 期；篩檢只需在預防保健就診時量測。",
+"refs": [
+"28827377"
+],
+"full": true
+},
+{
+"text": "擴大 24 小時動態血壓監測的角色；心臟超音波一般只在開始用藥前安排。",
+"refs": [
+"28827377"
+]
+}
+]
+},
+{
+"topic": "腎病症候群",
+"items": [
+{
+"text": "特發性腎病症候群約 85–90% 在類固醇治療 4–6 週內完全緩解（類固醇敏感型）。",
+"refs": [
+"36269406"
+]
+},
+{
+"text": "類固醇敏感者中 70–80% 至少復發一次，最多一半會頻繁復發或依賴類固醇。",
+"refs": [
+"36269406"
+]
+},
+{
+"text": "IPNA 2023 初次發作建議 prednisone 60 mg/m²/日（或 2 mg/kg）4 週，再 40 mg/m²（或 1.5 mg/kg）隔日 4 週。",
+"refs": [
+"36269406"
+],
+"full": true
+}
+]
+},
+{
+"topic": "膀胱輸尿管逆流",
+"items": [
+{
+"text": "RIVUR：VUR 兒童在 UTI 後使用預防性抗生素可使復發減半（HR 0.50），初次感染為發燒性或合併膀胱腸道功能障礙者特別有效。",
+"refs": [
+"24795142"
+]
+},
+{
+"text": "同一試驗中腎臟疤痕發生率沒有差異（11.9% 對 10.2%）。",
+"refs": [
+"24795142"
+]
+}
+]
+}
+]
+},
+{
+"id": "pulmonology",
+"zh": "小兒胸腔",
+"name": "Pediatric Pulmonology",
+"topics": [
+{
+"topic": "氣喘",
+"items": [
+{
+"text": "NAEPP 2020 以 GRADE 方法更新六大主題，新建議已整合進 EPR-3 的階梯治療圖。",
+"refs": [
+"33280709"
+]
+},
+{
+"text": "≥4 歲中度至重度持續性氣喘（第 3–4 階），建議以同一支 ICS-formoterol 同時作為每日控制與需要時緩解（SMART）。",
+"refs": [
+"33280709"
+],
+"full": true
+},
+{
+"text": "0–4 歲只在呼吸道感染時反覆喘鳴、平時無症狀者，可在感染初期短期使用每日 ICS，並視需要使用 SABA。",
+"refs": [
+"33280709"
+],
+"full": true
+}
+]
+},
+{
+"topic": "囊性纖維化",
+"items": [
+{
+"text": "CF 基金會 2017 共識：所有年齡的 CF 診斷都應以汗液氯離子檢測評估 CFTR 功能。",
+"refs": [
+"28129811"
+]
+},
+{
+"text": "新生兒篩檢 IRT 偏高、但 CFTR 功能與基因檢測無法確定者，稱 CRMS／CFSPID，兩個名詞已合併、意義相同。",
+"refs": [
+"28129811"
+]
+},
+{
+"text": "只帶一個 F508del 加上一個最小功能突變的病人，elexacaftor-tezacaftor-ivacaftor 使 FEV1 預測值提高約 14 個百分點、急性惡化減少 63%、汗液氯離子降低約 42 mmol/L。",
+"refs": [
+"31697873"
+]
+}
+]
+},
+{
+"topic": "原發性纖毛運動障礙",
+"items": [
+{
+"text": "ATS 2018 指引以穿透式電子顯微鏡和／或基因檢測作為 PCD 診斷的參考標準，並評估其他診斷檢查的角色。",
+"refs": [
+"29905515"
+]
+},
+{
+"text": "臨床上至少具備四項關鍵表現中的兩項才高度懷疑 PCD：足月新生兒原因不明的呼吸窘迫、6 個月前開始的全年濕咳、6 個月前開始的全年鼻塞、器官位置異常。",
+"refs": [
+"29905515"
+],
+"full": true
+}
+]
+}
+]
+},
+{
+"id": "rheumatology",
+"zh": "小兒風濕",
+"name": "Pediatric Rheumatology",
+"topics": [
+{
+"topic": "MIS-C",
+"items": [
+{
+"text": "ACR 的 MIS-C 指引（2020 年訂定、2021 年第三版）共 41 項聲明，附診斷流程與初始免疫調節治療建議。",
+"refs": [
+"35118829"
+]
+},
+{
+"text": "第一線治療為 IVIG 合併低至中劑量類固醇，若無禁忌另加低劑量 aspirin。",
+"refs": [
+"35118829"
+],
+"full": true
+}
+]
+},
+{
+"topic": "IgA 血管炎",
+"items": [
+{
+"text": "SHARE 共識共 7 項診斷與 19 項治療建議，包含皮膚與腎臟切片的適當使用與腎臟評估。",
+"refs": [
+"30879080"
+]
+},
+{
+"text": "治療重點包括適當止痛、ACE 抑制劑、類固醇的非腎臟適應症，以及依輕中重度分級治療 IgAV 腎炎。",
+"refs": [
+"30879080"
+]
+}
+]
+},
+{
+"topic": "巨噬細胞活化症候群",
+"items": [
+{
+"text": "2016 sJIA-MAS 分類標準：發燒的 sJIA 病人 ferritin >684 ng/mL，加上血小板 ≤181×10⁹/L、AST >48 U/L、三酸甘油酯 >156 mg/dL、纖維蛋白原 ≤360 mg/dL 中任兩項。",
+"refs": [
+"26865703"
+],
+"full": true
+},
+{
+"text": "此標準在驗證中的敏感度 0.73、特異度 0.99。",
+"refs": [
+"26865703"
+]
+}
+]
+},
+{
+"topic": "JIA 葡萄膜炎",
+"items": [
+{
+"text": "ACR／AF 2019：JIA 兒童應定期接受眼科篩檢，篩檢頻率依個人危險因子決定。",
+"refs": [
+"31021540"
+]
+},
+{
+"text": "初始以局部類固醇控制發炎；需要全身治療時建議 methotrexate 或 TNF 抑制劑 adalimumab、infliximab。",
+"refs": [
+"31021540"
+]
+},
+{
+"text": "持續有視力喪失風險者應及時加上非生物或生物製劑，以維持葡萄膜炎控制。",
+"refs": [
+"31021540"
+]
+}
+]
+}
+]
+},
+{
+"id": "neurology",
+"zh": "小兒神經",
+"name": "Pediatric Neurology",
+"topics": [
+{
+"topic": "熱性痙攣",
+"items": [
+{
+"text": "AAP 2011：6–60 個月簡單熱性痙攣的評估重點是找出發燒原因；有臨床疑慮徵象時才做腰椎穿刺。",
+"refs": [
+"21285335"
+]
+},
+{
+"text": "6–12 個月嬰兒若 Hib 或肺炎鏈球菌疫苗未按時接種或狀態不明，腰椎穿刺是可考慮的選項。",
+"refs": [
+"21285335"
+]
+},
+{
+"text": "簡單熱性痙攣不需常規做腦波、腦部影像或血液檢查。",
+"refs": [
+"21285335"
+],
+"full": true
+}
+]
+},
+{
+"topic": "癲癇分類",
+"items": [
+{
+"text": "ILAE 2017：「partial」改稱「focal」，以意識（awareness）區分局部發作，並淘汰 complex partial 等舊名詞。",
+"refs": [
+"28276060"
+]
+},
+{
+"text": "「focal to bilateral tonic-clonic」取代 secondarily generalized；atonic、clonic、epileptic spasms、myoclonic、tonic 發作可為局部或全面起始。",
+"refs": [
+"28276060"
+]
+}
+]
+},
+{
+"topic": "偏頭痛",
+"items": [
+{
+"text": "AAN／AHS 2019：ibuprofen、acetaminophen（兒童與青少年）與 triptans（主要為青少年）可緩解偏頭痛；青少年口服 sumatriptan/naproxen 或 zolmitriptan 鼻噴劑，2 小時無頭痛的比例高於安慰劑。",
+"refs": [
+"31413171"
+]
+},
+{
+"text": "沒有急性藥物能有效緩解偏頭痛相關的噁心嘔吐；指引強調及早治療。",
+"refs": [
+"31413171"
+]
+}
+]
+},
+{
+"topic": "脊髓性肌肉萎縮症",
+"items": [
+{
+"text": "ENDEAR：嬰兒型 SMA 使用 nusinersen，運動里程碑反應 51% 對 0%，死亡或需永久呼吸器的風險降低（HR 0.53）；及早治療可能才能得到最大效益。",
+"refs": [
+"29091570"
+]
+}
+]
+},
+{
+"topic": "兒童中風",
+"items": [
+{
+"text": "已開發國家兒童中風年發生率每 10 萬人 3–25 例，新生兒風險最高（約每 4000 活產 1 例）；周產期與兒童期中風常延誤診斷。",
+"refs": [
+"30686119"
+]
+}
+]
+}
+]
+},
+{
+"id": "dermatology",
+"zh": "小兒皮膚",
+"name": "Pediatric Dermatology",
+"topics": [
+{
+"topic": "嬰兒血管瘤",
+"items": [
+{
+"text": "嬰兒血管瘤見於最多 5% 的嬰兒，是嬰兒期最常見的良性腫瘤；多數小、無害且會自行消退。",
+"refs": [
+"30584062"
+]
+},
+{
+"text": "最快速生長在 1–3 個月，多數在 5 個月前停止生長；有潛在問題者應及早介入或轉介（理想上 1 個月大前）。",
+"refs": [
+"30584062"
+]
+},
+{
+"text": "需全身治療時首選 propranolol 2–3 mg/kg/日，通常至少 6 個月、常持續到 12 個月大；小而薄的表淺病灶可用局部 timolol。",
+"refs": [
+"30584062"
+]
+}
+]
+},
+{
+"topic": "異位性皮膚炎",
+"items": [
+{
+"text": "6–11 歲重度異位性皮膚炎使用 dupilumab 加局部類固醇，EASI-75 達成率約 67–70%（安慰劑 26.8%）。",
+"refs": [
+"32574587"
+]
+},
+{
+"text": "Dupilumab 劑量依體重：<30 kg 每 4 週 300 mg，≥30 kg 每 2 週 200 mg。",
+"refs": [
+"32574587"
+]
+}
+]
+},
+{
+"topic": "青春痘",
+"items": [
+{
+"text": "AAD 2024 強建議 benzoyl peroxide、局部 retinoid、局部抗生素與口服 doxycycline。",
+"refs": [
+"38300170"
+]
+},
+{
+"text": "嚴重、造成心理負擔或疤痕，或標準治療無效的痤瘡，強烈建議口服 isotretinoin；並應限制全身性抗生素的使用。",
+"refs": [
+"38300170"
+]
+}
+]
+}
+]
+},
+{
+"id": "genetics",
+"zh": "遺傳與代謝",
+"name": "Pediatric Genetics and Metabolism",
+"topics": [
+{
+"topic": "基因檢測",
+"items": [
+{
+"text": "ACMG 2021：先天異常、發展遲緩或智能障礙的兒童，強烈建議考慮以外顯子或全基因體定序作為第一或第二線檢查。",
+"refs": [
+"34211152"
+]
+}
+]
+},
+{
+"topic": "唐氏症",
+"items": [
+{
+"text": "AAP 2022 健康監督指引：所有唐氏症新生兒都應做心臟超音波。",
+"refs": [
+"35490285"
+],
+"full": true
+},
+{
+"text": "甲狀腺功能（TSH）在出生、6 個月、12 個月檢查，之後每年追蹤。",
+"refs": [
+"35490285"
+],
+"full": true
+}
+]
+},
+{
+"topic": "苯酮尿症",
+"items": [
+{
+"text": "PAH 缺乏症（苯酮尿症）是第一個以族群篩檢發現的先天代謝異常；早期治療可預防最嚴重的後遺症，但從出生即治療者仍可能出現神經發展與心理問題。",
+"refs": [
+"24385074"
+]
+},
+{
+"text": "ACMG 2014 建議終生治療，各年齡血中 Phe 目標 120–360 µmol/L；母親血中 Phe 過高對胎兒有毒性。",
+"refs": [
+"24385074"
+],
+"full": true
+}
+]
+},
+{
+"topic": "染色體微陣列",
+"items": [
+{
+"text": "不明原因發展遲緩／智能障礙、自閉症或多重先天異常，染色體微陣列的診斷率 15–20%，傳統染色體核型約 3%（不含唐氏症等可辨識症候群）。",
+"refs": [
+"20466091"
+]
+},
+{
+"text": "ISCA 共識建議以染色體微陣列取代核型作為第一線檢查；平衡轉位與低比例嵌合無法偵測，但在此族群中占比 <1%。",
+"refs": [
+"20466091"
+]
+}
+]
+}
+]
+},
+{
+"id": "rehab",
+"zh": "小兒復健",
+"name": "Pediatric Rehabilitation Medicine",
+"topics": [
+{
+"topic": "腦性麻痺早期診斷",
+"items": [
+{
+"text": "腦性麻痺的臨床徵象在 2 歲前浮現並演變，應結合病史與標準化工具評估風險。",
+"refs": [
+"28715518"
+]
+},
+{
+"text": "矯正 5 個月前最具預測力的工具：足月 MRI（敏感度 86–89%）、Prechtl 全身動作評估（98%）、Hammersmith 嬰兒神經學檢查（90%）。",
+"refs": [
+"28715518"
+]
+},
+{
+"text": "應及時轉介針對腦性麻痺的早期介入，把握動作與認知的可塑性、預防次發性併發症並支持照顧者。",
+"refs": [
+"28715518"
+]
+}
+]
+},
+{
+"topic": "腦性麻痺介入",
+"items": [
+{
+"text": "有效的預防策略包括產前類固醇、硫酸鎂、咖啡因與新生兒低溫治療。",
+"refs": [
+"32086598"
+]
+},
+{
+"text": "證據支持的復健介入包括限制誘發動作治療、雙手訓練、目標導向訓練、石膏矯正、跑步機訓練與居家計畫等。",
+"refs": [
+"32086598"
+]
+}
+]
+},
+{
+"topic": "輕度腦外傷",
+"items": [
+{
+"text": "CDC 2018 兒童輕度 TBI 指引共 19 組建議，涵蓋診斷、預後與治療；不建議為了診斷而常規做頭部 CT。",
+"refs": [
+"30193284"
+],
+"full": true
+},
+{
+"text": "治療面包括病人與家屬衛教、休息、支持、返校安排與症狀處理。",
+"refs": [
+"30193284"
+]
+}
+]
+}
+]
+},
+{
+"id": "sleep",
+"zh": "小兒睡眠",
+"name": "Pediatric Sleep Medicine",
+"topics": [
+{
+"topic": "阻塞性睡眠呼吸中止",
+"items": [
+{
+"text": "AAP 2012：所有兒童與青少年都應篩檢打鼾；打鼾合併 OSAS 症狀或徵象者應做多導睡眠檢查。",
+"refs": [
+"22926173"
+]
+},
+{
+"text": "腺樣體扁桃腺肥大者，扁桃腺與腺樣體切除為第一線治療；高風險病人術後應住院監測。",
+"refs": [
+"22926173"
+]
+},
+{
+"text": "未手術或術後仍有 OSAS 時建議 CPAP；過重或肥胖者建議減重。",
+"refs": [
+"22926173"
+]
+},
+{
+"text": "CHAT：學齡兒童 OSAS 早期手術相較觀察等待，注意力與執行功能測驗無顯著差異，但行為、生活品質、睡眠檢查結果與症狀都有改善。",
+"refs": [
+"23692173"
+]
+}
+]
+},
+{
+"topic": "睡眠時數",
+"items": [
+{
+"text": "AASM 建議每日睡眠（含小睡）：4–12 個月 12–16 小時、1–2 歲 11–14 小時、3–5 歲 10–13 小時、6–12 歲 9–12 小時、13–18 歲 8–10 小時。",
+"refs": [
+"27250809"
+],
+"full": true
+}
+]
+},
+{
+"topic": "嬰兒安全睡眠",
+"items": [
+{
+"text": "美國每年約 3,500 名嬰兒死於睡眠相關死亡，2000 年後下降停滯。",
+"refs": [
+"35726558"
+]
+},
+{
+"text": "AAP 2022 建議仰睡、使用堅固且不傾斜的床面、同房不同床，並避免柔軟寢具與過熱。",
+"refs": [
+"35726558"
+]
+},
+{
+"text": "其他降低 SIDS 的措施：哺餵母乳、避免接觸尼古丁、酒精、大麻、鴉片類與毒品、按時接種疫苗、使用奶嘴。",
+"refs": [
+"35726558"
+]
+}
+]
+}
+]
+},
+{
+"id": "palliative",
+"zh": "兒童緩和醫療",
+"name": "Pediatric Palliative Care",
+"topics": [
+{
+"topic": "核心原則",
+"items": [
+{
+"text": "AAP 2013：兒童安寧緩和照護旨在減輕痛苦、改善生活品質、協助知情決策，並協調不同臨床人員與照護場所。",
+"refs": [
+"28448256"
+]
+},
+{
+"text": "所有臨床人員都應能提供基本緩和照護並及時會診專科；服務生命威脅疾病兒童的大型醫療機構應設置跨專業緩和團隊。",
+"refs": [
+"28448256"
+]
+}
+]
+},
+{
+"topic": "溝通",
+"items": [
+{
+"text": "緩和團隊應促成清楚、體貼且坦誠的病情討論。",
+"refs": [
+"28448256"
+]
+}
+]
+},
+{
+"topic": "癌症末期症狀",
+"items": [
+{
+"text": "Wolfe 2000：死於癌症的兒童中，89% 在最後一個月至少有一項症狀讓孩子「很」或「非常」痛苦，最常見為疼痛、疲倦與呼吸困難。",
+"refs": [
+"10655532"
+]
+},
+{
+"text": "症狀控制常不成功：疼痛治療成功率 27%、呼吸困難 16%；49% 在醫院過世，其中近半在加護病房。",
+"refs": [
+"10655532"
+]
+}
+]
+},
+{
+"topic": "照護趨勢",
+"items": [
+{
+"text": "Wolfe 2008：與早期世代相比，安寧討論更常見（76% 對 54%）且更早（死亡前約 52 天對 28 天），在加護病房或其他醫院過世的比例下降。",
+"refs": [
+"18375901"
+]
+},
+{
+"text": "家長回報孩子因疼痛與呼吸困難受苦的比例下降，家長在孩子最後一個月與死亡時也覺得更有準備。",
+"refs": [
+"18375901"
+]
+}
+]
+}
+]
+}
+],
+"refs": {
+"25266430": {
+"pmid": "25266430",
+"cite": "Committee on Adolescence. Contraception for adolescents. Pediatrics. 2014;134:e1244-56.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/25266430/"
+},
+"33386343": {
+"pmid": "33386343",
+"cite": "Hornberger LL, et al. Identification and Management of Eating Disorders in Children and Adolescents. Pediatrics. 2021;147.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/33386343/"
+},
+"29483200": {
+"pmid": "29483200",
+"cite": "Zuckerbrot RA, et al. Guidelines for Adolescent Depression in Primary Care (GLAD-PC): Part I. Practice Preparation, Identification, Assessment, and Initial Management. Pediatrics. 2018;141.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/29483200/"
+},
+"36219440": {
+"pmid": "36219440",
+"cite": "US Preventive Services Task Force, et al. Screening for Depression and Suicide Risk in Children and Adolescents: US Preventive Services Task Force Recommendation Statement. JAMA. 2022;328:1534-1542.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/36219440/"
+},
+"34292926": {
+"pmid": "34292926",
+"cite": "Workowski KA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep. 2021;70:1-187.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/34292926/"
+},
+"25705822": {
+"pmid": "25705822",
+"cite": "Du Toit G, et al. Randomized trial of peanut consumption in infants at risk for peanut allergy. N Engl J Med. 2015;372:803-13.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/25705822/"
+},
+"32001253": {
+"pmid": "32001253",
+"cite": "Shaker MS, et al. Anaphylaxis-a 2020 practice parameter update, systematic review, and Grading of Recommendations, Assessment, Development and Evaluation (GRADE) analysis. J Allergy Clin Immunol. 2020;145:1082-1123.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/32001253/"
+},
+"30449234": {
+"pmid": "30449234",
+"cite": "PALISADE Group of Clinical Investigators, et al. AR101 Oral Immunotherapy for Peanut Allergy. N Engl J Med. 2018;379:1991-2001.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30449234/"
+},
+"35748970": {
+"pmid": "35748970",
+"cite": "Tangye SG, et al. Human Inborn Errors of Immunity: 2022 Update on the Classification from the International Union of Immunological Societies Expert Committee. J Clin Immunol. 2022;42:1473-1507.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/35748970/"
+},
+"25138334": {
+"pmid": "25138334",
+"cite": "Kwan A, et al. Newborn screening for severe combined immunodeficiency in 11 screening programs in the United States. JAMA. 2014;312:729-38.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/25138334/"
+},
+"28356445": {
+"pmid": "28356445",
+"cite": "McCrindle BW, et al. Diagnosis, Treatment, and Long-Term Management of Kawasaki Disease: A Scientific Statement for Health Professionals From the American Heart Association. Circulation. 2017;135:e927-e999.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/28356445/"
+},
+"33853363": {
+"pmid": "33853363",
+"cite": "Wilson WR, et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021;143:e963-e978.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/33853363/"
+},
+"25908771": {
+"pmid": "25908771",
+"cite": "Gewitz MH, et al. Revision of the Jones Criteria for the diagnosis of acute rheumatic fever in the era of Doppler echocardiography: a scientific statement from the American Heart Association. Circulation. 2015;131:1806-18.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/25908771/"
+},
+"34229446": {
+"pmid": "34229446",
+"cite": "Law YM, et al. Diagnosis and Management of Myocarditis in Children: A Scientific Statement From the American Heart Association. Circulation. 2021;144:e123-e135.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/34229446/"
+},
+"32499387": {
+"pmid": "32499387",
+"cite": "Martin GR, et al. Updated Strategies for Pulse Oximetry Screening for Critical Congenital Heart Disease. Pediatrics. 2020;146.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/32499387/"
+},
+"25917988": {
+"pmid": "25917988",
+"cite": "Christian CW, et al. The evaluation of suspected child physical abuse. Pediatrics. 2015;135:e1337-54.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/25917988/"
+},
+"23478861": {
+"pmid": "23478861",
+"cite": "Sheets LK, et al. Sentinel injuries in infants evaluated for child physical abuse. Pediatrics. 2013;131:701-7.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/23478861/"
+},
+"29796797": {
+"pmid": "29796797",
+"cite": "Choudhary AK, et al. Consensus statement on abusive head trauma in infants and young children. Pediatr Radiol. 2018;48:1048-1065.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/29796797/"
+},
+"33852003": {
+"pmid": "33852003",
+"cite": "Pierce MC, et al. Validation of a Clinical Decision Rule to Predict Abuse in Young Children Based on Bruising Characteristics. JAMA Netw Open. 2021;4:e215832.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/33852003/"
+},
+"38245889": {
+"pmid": "38245889",
+"cite": "Schlapbach LJ, et al. International Consensus Criteria for Pediatric Sepsis and Septic Shock. JAMA. 2024;331:665-674.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/38245889/"
+},
+"32032273": {
+"pmid": "32032273",
+"cite": "Weiss SL, et al. Surviving Sepsis Campaign International Guidelines for the Management of Septic Shock and Sepsis-Associated Organ Dysfunction in Children. Pediatr Crit Care Med. 2020;21:e52-e106.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/32032273/"
+},
+"36661420": {
+"pmid": "36661420",
+"cite": "Emeriaud G, et al. Executive Summary of the Second International Guidelines for the Diagnosis and Management of Pediatric Acute Respiratory Distress Syndrome (PALICC-2). Pediatr Crit Care Med. 2023;24:143-168.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/36661420/"
+},
+"25913022": {
+"pmid": "25913022",
+"cite": "Moler FW, et al. Therapeutic hypothermia after out-of-hospital cardiac arrest in children. N Engl J Med. 2015;372:1898-908.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/25913022/"
+},
+"30830016": {
+"pmid": "30830016",
+"cite": "Kochanek PM, et al. Guidelines for the Management of Pediatric Severe Traumatic Brain Injury, Third Edition: Update of the Brain Trauma Foundation Guidelines, Executive Summary. Pediatr Crit Care Med. 2019;20:280-289.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30830016/"
+},
+"17442904": {
+"pmid": "17442904",
+"cite": "Lacroix J, et al. Transfusion strategies for patients in pediatric intensive care units. N Engl J Med. 2007;356:1609-19.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/17442904/"
+},
+"21615299": {
+"pmid": "21615299",
+"cite": "Maitland K, et al. Mortality after fluid bolus in African children with severe infection. N Engl J Med. 2011;364:2483-95.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/21615299/"
+},
+"31570648": {
+"pmid": "31570648",
+"cite": "Wolraich ML, et al. Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents. Pediatrics. 2019;144.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/31570648/"
+},
+"31843864": {
+"pmid": "31843864",
+"cite": "Hyman SL, et al. Identification, Evaluation, and Management of Children With Autism Spectrum Disorder. Pediatrics. 2020;145.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/31843864/"
+},
+"35132439": {
+"pmid": "35132439",
+"cite": "Zubler JM, et al. Evidence-Informed Milestones for Developmental Surveillance Tools. Pediatrics. 2022;149.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/35132439/"
+},
+"19758692": {
+"pmid": "19758692",
+"cite": "Kuppermann N, et al. Identification of children at very low risk of clinically-important brain injuries after head trauma: a prospective cohort study. Lancet. 2009;374:1160-70.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/19758692/"
+},
+"23375510": {
+"pmid": "23375510",
+"cite": "Holmes JF, et al. Identifying children at very low risk of clinically important blunt abdominal injuries. Ann Emerg Med. 2013;62:107-116.e2.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/23375510/"
+},
+"31774955": {
+"pmid": "31774955",
+"cite": "Kapur J, et al. Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus. N Engl J Med. 2019;381:2103-2113.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/31774955/"
+},
+"30133690": {
+"pmid": "30133690",
+"cite": "Gates A, et al. Glucocorticoids for croup in children. Cochrane Database Syst Rev. 2018;8:CD001955.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30133690/"
+},
+"29897851": {
+"pmid": "29897851",
+"cite": "Kuppermann N, et al. Clinical Trial of Fluid Infusion Rates for Pediatric Diabetic Ketoacidosis. N Engl J Med. 2018;378:2275-2287.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/29897851/"
+},
+"36250645": {
+"pmid": "36250645",
+"cite": "Glaser N, et al. ISPAD clinical practice consensus guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state. Pediatr Diabetes. 2022;23:835-856.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/36250645/"
+},
+"33272083": {
+"pmid": "33272083",
+"cite": "van Trotsenburg P, et al. Congenital Hypothyroidism: A 2020-2021 Consensus Guidelines Update-An ENDO-European Reference Network Initiative Endorsed by the European Society for Pediatric Endocrinology and the European Society for Endocrinology. Thyroid. 2021;31:387-419.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/33272083/"
+},
+"30272171": {
+"pmid": "30272171",
+"cite": "Speiser PW, et al. Congenital Adrenal Hyperplasia Due to Steroid 21-Hydroxylase Deficiency: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2018;103:4043-4088.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30272171/"
+},
+"36622115": {
+"pmid": "36622115",
+"cite": "Hampl SE, et al. Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With Obesity. Pediatrics. 2023;151.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/36622115/"
+},
+"27884013": {
+"pmid": "27884013",
+"cite": "Grimberg A, et al. Guidelines for Growth Hormone and Insulin-Like Growth Factor-I Treatment in Children and Adolescents: Growth Hormone Deficiency, Idiopathic Short Stature, and Primary Insulin-Like Growth Factor-I Deficiency. Horm Res Paediatr. 2016;86:361-397.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/27884013/"
+},
+"19332438": {
+"pmid": "19332438",
+"cite": "Carel JC, et al. Consensus statement on the use of gonadotropin-releasing hormone analogs in children. Pediatrics. 2009;123:e752-62.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/19332438/"
+},
+"29470322": {
+"pmid": "29470322",
+"cite": "Rosen R, et al. Pediatric Gastroesophageal Reflux Clinical Practice Guidelines: Joint Recommendations of the North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition and the European Society for Pediatric Gastroenterology, Hepatology, and Nutrition. J Pediatr Gastroenterol Nutr. 2018;66:516-554.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/29470322/"
+},
+"31568151": {
+"pmid": "31568151",
+"cite": "Husby S, et al. European Society Paediatric Gastroenterology, Hepatology and Nutrition Guidelines for Diagnosing Coeliac Disease 2020. J Pediatr Gastroenterol Nutr. 2020;70:141-156.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/31568151/"
+},
+"24345831": {
+"pmid": "24345831",
+"cite": "Tabbers MM, et al. Evaluation and treatment of functional constipation in infants and children: evidence-based recommendations from ESPGHAN and NASPGHAN. J Pediatr Gastroenterol Nutr. 2014;58:258-74.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/24345831/"
+},
+"30009819": {
+"pmid": "30009819",
+"cite": "Dellon ES, et al. Updated International Consensus Diagnostic Criteria for Eosinophilic Esophagitis: Proceedings of the AGREE Conference. Gastroenterology. 2018;155:1022-1033.e10.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30009819/"
+},
+"24231644": {
+"pmid": "24231644",
+"cite": "Levine A, et al. ESPGHAN revised porto criteria for the diagnosis of inflammatory bowel disease in children and adolescents. J Pediatr Gastroenterol Nutr. 2014;58:795-806.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/24231644/"
+},
+"26465987": {
+"pmid": "26465987",
+"cite": "Hunger SP, et al. Acute Lymphoblastic Leukemia in Children. N Engl J Med. 2015;373:1541-52.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/26465987/"
+},
+"21571150": {
+"pmid": "21571150",
+"cite": "Wang WC, et al. Hydroxycarbamide in very young children with sickle-cell anaemia: a multicentre, randomised, controlled trial (BABY HUG). Lancet. 2011;377:1663-72.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/21571150/"
+},
+"9647873": {
+"pmid": "9647873",
+"cite": "Adams RJ, et al. Prevention of a first stroke by transfusions in children with sickle cell anemia and abnormal results on transcranial Doppler ultrasonography. N Engl J Med. 1998;339:5-11.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/9647873/"
+},
+"31794604": {
+"pmid": "31794604",
+"cite": "Neunert C, et al. American Society of Hematology 2019 guidelines for immune thrombocytopenia. Blood Adv. 2019;3:3829-3866.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/31794604/"
+},
+"20923825": {
+"pmid": "20923825",
+"cite": "Baker RD, et al. Diagnosis and prevention of iron deficiency and iron-deficiency anemia in infants and young children (0-3 years of age). Pediatrics. 2010;126:1040-50.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/20923825/"
+},
+"36689694": {
+"pmid": "36689694",
+"cite": "Lehrnbecher T, et al. Guideline for the Management of Fever and Neutropenia in Pediatric Patients With Cancer and Hematopoietic Cell Transplantation Recipients: 2023 Update. J Clin Oncol. 2023;41:1774-1785.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/36689694/"
+},
+"25349312": {
+"pmid": "25349312",
+"cite": "Ralston SL, et al. Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis. Pediatrics. 2014;134:e1474-502.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/25349312/"
+},
+"27244835": {
+"pmid": "27244835",
+"cite": "Tieder JS, et al. Brief Resolved Unexplained Events (Formerly Apparent Life-Threatening Events) and Evaluation of Lower-Risk Infants. Pediatrics. 2016;137.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/27244835/"
+},
+"30478247": {
+"pmid": "30478247",
+"cite": "Feld LG, et al. Clinical Practice Guideline: Maintenance Intravenous Fluids in Children. Pediatrics. 2018;142.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30478247/"
+},
+"35040920": {
+"pmid": "35040920",
+"cite": "Williams DJ, et al. Short- vs Standard-Course Outpatient Antibiotic Therapy for Community-Acquired Pneumonia in Children: The SCOUT-CAP Randomized Clinical Trial. JAMA Pediatr. 2022;176:253-261.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/35040920/"
+},
+"34281996": {
+"pmid": "34281996",
+"cite": "Pantell RH, et al. Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old. Pediatrics. 2021;148.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/34281996/"
+},
+"23439909": {
+"pmid": "23439909",
+"cite": "Lieberthal AS, et al. The diagnosis and management of acute otitis media. Pediatrics. 2013;131:e964-99.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/23439909/"
+},
+"21873693": {
+"pmid": "21873693",
+"cite": "Subcommittee on Urinary Tract Infection, Steering Committee on Quality Improvement and Management, et al. Urinary tract infection: clinical practice guideline for the diagnosis and management of the initial UTI in febrile infants and children 2 to 24 months. Pediatrics. 2011;128:595-610.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/21873693/"
+},
+"22965026": {
+"pmid": "22965026",
+"cite": "Shulman ST, et al. Clinical practice guideline for the diagnosis and management of group A streptococcal pharyngitis: 2012 update by the Infectious Diseases Society of America. Clin Infect Dis. 2012;55:e86-102.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/22965026/"
+},
+"35235726": {
+"pmid": "35235726",
+"cite": "Hammitt LL, et al. Nirsevimab for Prevention of RSV in Healthy Late-Preterm and Term Infants. N Engl J Med. 2022;386:837-846.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/35235726/"
+},
+"35927462": {
+"pmid": "35927462",
+"cite": "Kemper AR, et al. Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation. Pediatrics. 2022;150.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/35927462/"
+},
+"33081528": {
+"pmid": "33081528",
+"cite": "Aziz K, et al. Part 5: Neonatal Resuscitation: 2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2020;142:S524-S550.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/33081528/"
+},
+"30455342": {
+"pmid": "30455342",
+"cite": "Puopolo KM, et al. Management of Neonates Born at ≥35 0/7 Weeks' Gestation With Suspected or Proven Early-Onset Bacterial Sepsis. Pediatrics. 2018;142.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30455342/"
+},
+"25957977": {
+"pmid": "25957977",
+"cite": "Thornton PS, et al. Recommendations from the Pediatric Endocrine Society for Evaluation and Management of Persistent Hypoglycemia in Neonates, Infants, and Children. J Pediatr. 2015;167:238-45.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/25957977/"
+},
+"23440789": {
+"pmid": "23440789",
+"cite": "Jacobs SE, et al. Cooling for newborns with hypoxic ischaemic encephalopathy. Cochrane Database Syst Rev. 2013;2013:CD003311.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/23440789/"
+},
+"30995069": {
+"pmid": "30995069",
+"cite": "Jensen EA, et al. The Diagnosis of Bronchopulmonary Dysplasia in Very Preterm Infants. An Evidence-based Approach. Am J Respir Crit Care Med. 2019;200:751-759.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30995069/"
+},
+"28827377": {
+"pmid": "28827377",
+"cite": "Flynn JT, et al. Clinical Practice Guideline for Screening and Management of High Blood Pressure in Children and Adolescents. Pediatrics. 2017;140.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/28827377/"
+},
+"36269406": {
+"pmid": "36269406",
+"cite": "Trautmann A, et al. IPNA clinical practice recommendations for the diagnosis and management of children with steroid-sensitive nephrotic syndrome. Pediatr Nephrol. 2023;38:877-919.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/36269406/"
+},
+"24795142": {
+"pmid": "24795142",
+"cite": "RIVUR Trial Investigators, et al. Antimicrobial prophylaxis for children with vesicoureteral reflux. N Engl J Med. 2014;370:2367-76.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/24795142/"
+},
+"33280709": {
+"pmid": "33280709",
+"cite": "Expert Panel Working Group of the National Heart, Lung, and Blood Institute (NHLBI) administered and coordinated National Asthma Education and Prevention Program Coordinating Committee (NAEPPCC), et al. 2020 Focused Updates to the Asthma Management Guidelines: A Report from the National Asthma Education and Prevention Program Coordinating Committee Expert Panel Working Group. J Allergy Clin Immunol. 2020;146:1217-1270.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/33280709/"
+},
+"28129811": {
+"pmid": "28129811",
+"cite": "Farrell PM, et al. Diagnosis of Cystic Fibrosis: Consensus Guidelines from the Cystic Fibrosis Foundation. J Pediatr. 2017;181S:S4-S15.e1.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/28129811/"
+},
+"31697873": {
+"pmid": "31697873",
+"cite": "Middleton PG, et al. Elexacaftor-Tezacaftor-Ivacaftor for Cystic Fibrosis with a Single Phe508del Allele. N Engl J Med. 2019;381:1809-1819.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/31697873/"
+},
+"29905515": {
+"pmid": "29905515",
+"cite": "Shapiro AJ, et al. Diagnosis of Primary Ciliary Dyskinesia. An Official American Thoracic Society Clinical Practice Guideline. Am J Respir Crit Care Med. 2018;197:e24-e39.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/29905515/"
+},
+"35118829": {
+"pmid": "35118829",
+"cite": "Henderson LA, et al. American College of Rheumatology Clinical Guidance for Multisystem Inflammatory Syndrome in Children Associated With SARS-CoV-2 and Hyperinflammation in Pediatric COVID-19: Version 3. Arthritis Rheumatol. 2022;74:e1-e20.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/35118829/"
+},
+"30879080": {
+"pmid": "30879080",
+"cite": "Ozen S, et al. European consensus-based recommendations for diagnosis and treatment of immunoglobulin A vasculitis-the SHARE initiative. Rheumatology (Oxford). 2019;58:1607-1616.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30879080/"
+},
+"26865703": {
+"pmid": "26865703",
+"cite": "Ravelli A, et al. 2016 Classification Criteria for Macrophage Activation Syndrome Complicating Systemic Juvenile Idiopathic Arthritis: A European League Against Rheumatism/American College of Rheumatology/Paediatric Rheumatology International Trials Organisation Collaborative Initiative. Ann Rheum Dis. 2016;75:481-9.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/26865703/"
+},
+"31021540": {
+"pmid": "31021540",
+"cite": "Angeles-Han ST, et al. 2019 American College of Rheumatology/Arthritis Foundation Guideline for the Screening, Monitoring, and Treatment of Juvenile Idiopathic Arthritis-Associated Uveitis. Arthritis Care Res (Hoboken). 2019;71:703-716.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/31021540/"
+},
+"21285335": {
+"pmid": "21285335",
+"cite": "Subcommittee on Febrile Seizures, et al. Neurodiagnostic evaluation of the child with a simple febrile seizure. Pediatrics. 2011;127:389-94.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/21285335/"
+},
+"28276060": {
+"pmid": "28276060",
+"cite": "Fisher RS, et al. Operational classification of seizure types by the International League Against Epilepsy: Position Paper of the ILAE Commission for Classification and Terminology. Epilepsia. 2017;58:522-530.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/28276060/"
+},
+"31413171": {
+"pmid": "31413171",
+"cite": "Oskoui M, et al. Practice guideline update summary: Acute treatment of migraine in children and adolescents: Report of the Guideline Development, Dissemination, and Implementation Subcommittee of the American Academy of Neurology and the American Headache Society. Neurology. 2019;93:487-499.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/31413171/"
+},
+"29091570": {
+"pmid": "29091570",
+"cite": "Finkel RS, et al. Nusinersen versus Sham Control in Infantile-Onset Spinal Muscular Atrophy. N Engl J Med. 2017;377:1723-1732.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/29091570/"
+},
+"30686119": {
+"pmid": "30686119",
+"cite": "Ferriero DM, et al. Management of Stroke in Neonates and Children: A Scientific Statement From the American Heart Association/American Stroke Association. Stroke. 2019;50:e51-e96.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30686119/"
+},
+"30584062": {
+"pmid": "30584062",
+"cite": "Krowchuk DP, et al. Clinical Practice Guideline for the Management of Infantile Hemangiomas. Pediatrics. 2019;143.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30584062/"
+},
+"32574587": {
+"pmid": "32574587",
+"cite": "Paller AS, et al. Efficacy and safety of dupilumab with concomitant topical corticosteroids in children 6 to 11 years old with severe atopic dermatitis: A randomized, double-blinded, placebo-controlled phase 3 trial. J Am Acad Dermatol. 2020;83:1282-1293.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/32574587/"
+},
+"38300170": {
+"pmid": "38300170",
+"cite": "Reynolds RV, et al. Guidelines of care for the management of acne vulgaris. J Am Acad Dermatol. 2024;90:1006.e1-1006.e30.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/38300170/"
+},
+"34211152": {
+"pmid": "34211152",
+"cite": "Manickam K, et al. Exome and genome sequencing for pediatric patients with congenital anomalies or intellectual disability: an evidence-based clinical guideline of the American College of Medical Genetics and Genomics (ACMG). Genet Med. 2021;23:2029-2037.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/34211152/"
+},
+"35490285": {
+"pmid": "35490285",
+"cite": "Bull MJ, et al. Health Supervision for Children and Adolescents With Down Syndrome. Pediatrics. 2022;149.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/35490285/"
+},
+"24385074": {
+"pmid": "24385074",
+"cite": "Vockley J, et al. Phenylalanine hydroxylase deficiency: diagnosis and management guideline. Genet Med. 2014;16:188-200.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/24385074/"
+},
+"20466091": {
+"pmid": "20466091",
+"cite": "Miller DT, et al. Consensus statement: chromosomal microarray is a first-tier clinical diagnostic test for individuals with developmental disabilities or congenital anomalies. Am J Hum Genet. 2010;86:749-64.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/20466091/"
+},
+"28715518": {
+"pmid": "28715518",
+"cite": "Novak I, et al. Early, Accurate Diagnosis and Early Intervention in Cerebral Palsy: Advances in Diagnosis and Treatment. JAMA Pediatr. 2017;171:897-907.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/28715518/"
+},
+"32086598": {
+"pmid": "32086598",
+"cite": "Novak I, et al. State of the Evidence Traffic Lights 2019: Systematic Review of Interventions for Preventing and Treating Children with Cerebral Palsy. Curr Neurol Neurosci Rep. 2020;20:3.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/32086598/"
+},
+"30193284": {
+"pmid": "30193284",
+"cite": "Lumba-Brown A, et al. Centers for Disease Control and Prevention Guideline on the Diagnosis and Management of Mild Traumatic Brain Injury Among Children. JAMA Pediatr. 2018;172:e182853.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30193284/"
+},
+"22926173": {
+"pmid": "22926173",
+"cite": "Marcus CL, et al. Diagnosis and management of childhood obstructive sleep apnea syndrome. Pediatrics. 2012;130:576-84.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/22926173/"
+},
+"23692173": {
+"pmid": "23692173",
+"cite": "Marcus CL, et al. A randomized trial of adenotonsillectomy for childhood sleep apnea. N Engl J Med. 2013;368:2366-76.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/23692173/"
+},
+"27250809": {
+"pmid": "27250809",
+"cite": "Paruthi S, et al. Recommended Amount of Sleep for Pediatric Populations: A Consensus Statement of the American Academy of Sleep Medicine. J Clin Sleep Med. 2016;12:785-6.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/27250809/"
+},
+"35726558": {
+"pmid": "35726558",
+"cite": "Moon RY, et al. Sleep-Related Infant Deaths: Updated 2022 Recommendations for Reducing Infant Deaths in the Sleep Environment. Pediatrics. 2022;150.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/35726558/"
+},
+"28448256": {
+"pmid": "28448256",
+"cite": "SECTION ON HOSPICE AND PALLIATIVE MEDICINE AND COMMITTEE ON HOSPITAL CARE. Pediatric Palliative Care and Hospice Care Commitments, Guidelines, and Recommendations. Pediatrics. 2013;132:966-972.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/28448256/"
+},
+"10655532": {
+"pmid": "10655532",
+"cite": "Wolfe J, et al. Symptoms and suffering at the end of life in children with cancer. N Engl J Med. 2000;342:326-33.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/10655532/"
+},
+"18375901": {
+"pmid": "18375901",
+"cite": "Wolfe J, et al. Easing of suffering in children with cancer at the end of life: is care changing?. J Clin Oncol. 2008;26:1717-23.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/18375901/"
+}
+}
+}

@@ -47,6 +47,10 @@
   header h1 span{color:var(--c2);display:inline-block;background:#fff;padding:0 .4em;border-radius:14px;transform:rotate(-2deg);margin-left:.15em}
   header p{margin:.5rem 0 0;opacity:.9;font-size:.95rem}
   .meta{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:14px;font-size:.86rem}
+  .tabs{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+  .tabs a{color:#fff;text-decoration:none;border:2px solid rgba(255,255,255,.7);border-radius:999px;padding:3px 14px;font-weight:700;font-size:.9rem}
+  .tabs a.on{background:#fff;color:var(--c1);border-color:#fff}
+  .tabs a:hover{border-color:var(--c2)}
   .meta>span{background:rgba(255,255,255,.12);border-radius:999px;padding:3px 12px}
   .meta b{color:#fff;background:var(--c2);padding:1px 9px;border-radius:999px;font-weight:700}
   .wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:46px;display:block}
@@ -306,6 +310,7 @@
     <div>
       <h1>兒科次專科<span>最新文獻週報</span></h1>
       <p>Pediatric Subspecialty Literature Weekly — 收錄 PubMed 最新 Journal Article / Review / Guideline</p>
+      <nav class="tabs"><a href="./" class="on">📰 文獻週報</a><a href="notes.html">📒 次專科重點筆記</a></nav>
       <div class="meta">
         <span>更新時間 <b id="updated">載入中…</b></span>
         <span>下次更新 <b id="next">計算中…</b></span>
