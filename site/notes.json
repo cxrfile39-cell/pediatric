@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30（第十一批）",
+"updated": "2026-12-30（第十二批）",
 "basis": "ABP 各次專科 Content Outline；來源為 PubMed 收錄之指引、共識與重要試驗",
 "specialties": [
 {
@@ -577,6 +577,23 @@
 ]
 }
 ]
+},
+{
+"topic": "虐待性頭部外傷預測規則",
+"items": [
+{
+"text": "PediBIRN 4 變項規則（3 歲以下、入住 PICU 的頭部外傷）：入院前呼吸窘迫；軀幹、耳或頸部瘀青；雙側或半球間硬腦膜下出血；顱骨骨折（單側、無分離、線性頂骨骨折除外）。",
+"refs": [
+"25404722"
+]
+},
+{
+"text": "驗證研究中此規則敏感度 0.96、特異度 0.46、陰性預測值 0.93，屬於篩檢工具。",
+"refs": [
+"25404722"
+]
+}
+]
 }
 ]
 },
@@ -718,6 +735,23 @@
 "text": "THAPCA 院內心跳停止試驗：昏迷兒童治療性低溫與常溫相比，12 個月良好神經行為存活（36% 對 39%）與 1 年存活（49% 對 46%）都沒有差異，試驗因無效而提前終止。",
 "refs": [
 "28118559"
+]
+}
+]
+},
+{
+"topic": "重症血糖控制",
+"items": [
+{
+"text": "CHiP：PICU 需呼吸器與升壓劑的兒童，嚴格血糖控制（72–126 mg/dL）與一般控制（<216 mg/dL）相比，30 天內存活且不需呼吸器的天數沒有差異。",
+"refs": [
+"24401049"
+]
+},
+{
+"text": "嚴格控制組嚴重低血糖（<36 mg/dL）明顯較多（7.3% 對 1.5%）。",
+"refs": [
+"24401049"
 ]
 }
 ]
@@ -1159,6 +1193,23 @@
 "text": "單用 metformin 約一半病人無法長期維持血糖控制，且在非西班牙裔黑人效果最差；合併 rosiglitazone 對女孩效果最好。",
 "refs": [
 "22540912"
+]
+}
+]
+},
+{
+"topic": "青少年肥胖藥物",
+"items": [
+{
+"text": "STEP TEENS：12–17 歲肥胖青少年每週注射 semaglutide 2.4 mg 加生活型態介入 68 週，BMI 平均下降 16.1%，安慰劑組上升 0.6%。",
+"refs": [
+"36322838"
+]
+},
+{
+"text": "Semaglutide 組 73% 體重減輕 ≥5%（安慰劑 18%）；腸胃道不良事件較多（62% 對 42%）。",
+"refs": [
+"36322838"
 ]
 }
 ]
@@ -1757,6 +1808,23 @@
 ]
 }
 ]
+},
+{
+"topic": "急性中耳炎療程",
+"items": [
+{
+"text": "6–23 個月急性中耳炎，amoxicillin-clavulanate 5 天的臨床失敗率 34%，10 天為 16%，短療程失敗較多。",
+"refs": [
+"28002709"
+]
+},
+{
+"text": "兩組復發、不良事件與青黴素不敏感菌移生沒有差異；每週與 ≥3 名兒童相處 ≥10 小時者臨床失敗較多。",
+"refs": [
+"28002709"
+]
+}
+]
 }
 ]
 },
@@ -2049,6 +2117,23 @@
 ]
 }
 ]
+},
+{
+"topic": "難治型腎病症候群",
+"items": [
+{
+"text": "日本多中心 RCT：兒童期發病的複雜型頻繁復發或類固醇依賴型腎病症候群，rituximab（375 mg/m² 每週 1 次共 4 次）無復發期中位 267 天，安慰劑 101 天（HR 0.27）。",
+"refs": [
+"24965823"
+]
+},
+{
+"text": "同一試驗嚴重不良事件 rituximab 組 42%、安慰劑 25%，差異不顯著。",
+"refs": [
+"24965823"
+]
+}
+]
 }
 ]
 },
@@ -2323,6 +2408,23 @@
 "text": "Tocilizumab 常見不良事件包括感染、嗜中性球低下（19 人）與轉胺酶上升（21 人超過正常上限 2.5 倍）。",
 "refs": [
 "23252525"
+]
+}
+]
+},
+{
+"topic": "重症川崎病",
+"items": [
+{
+"text": "RAISE：日本重症川崎病患者，IVIG 加 prednisolone 冠狀動脈異常 3%，單用 IVIG 23%。",
+"refs": [
+"22405251"
+]
+},
+{
+"text": "兩組嚴重不良事件相近；這是開放標籤試驗，終點評估採盲法。",
+"refs": [
+"22405251"
 ]
 }
 ]
@@ -2900,6 +3002,23 @@
 ]
 }
 ]
+},
+{
+"topic": "腦震盪後休息",
+"items": [
+{
+"text": "11–22 歲急診腦震盪患者，嚴格休息 5 天與一般照護（休息 1–2 天後逐步恢復活動）相比，神經認知與平衡結果沒有臨床差異。",
+"refs": [
+"25560444"
+]
+},
+{
+"text": "嚴格休息組 10 天內腦震盪後症狀反而較多、緩解較慢。",
+"refs": [
+"25560444"
+]
+}
+]
 }
 ]
 },
@@ -3346,6 +3465,11 @@
 "cite": "Lindberg D, et al. Utility of hepatic transaminases to recognize abuse in children. Pediatrics. 2009;124:509-16.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/19620197/"
 },
+"25404722": {
+"pmid": "25404722",
+"cite": "Hymel KP, et al. Validation of a clinical prediction rule for pediatric abusive head trauma. Pediatrics. 2014;134:e1537-44.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/25404722/"
+},
 "38245889": {
 "pmid": "38245889",
 "cite": "Schlapbach LJ, et al. International Consensus Criteria for Pediatric Sepsis and Septic Shock. JAMA. 2024;331:665-674.",
@@ -3395,6 +3519,11 @@
 "pmid": "28118559",
 "cite": "Moler FW, et al. Therapeutic Hypothermia after In-Hospital Cardiac Arrest in Children. N Engl J Med. 2017;376:318-329.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/28118559/"
+},
+"24401049": {
+"pmid": "24401049",
+"cite": "Macrae D, et al. A randomized trial of hyperglycemic control in pediatric intensive care. N Engl J Med. 2014;370:107-18.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/24401049/"
 },
 "31570648": {
 "pmid": "31570648",
@@ -3525,6 +3654,11 @@
 "pmid": "22540912",
 "cite": "TODAY Study Group, et al. A clinical trial to maintain glycemic control in youth with type 2 diabetes. N Engl J Med. 2012;366:2247-56.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/22540912/"
+},
+"36322838": {
+"pmid": "36322838",
+"cite": "Weghuber D, et al. Once-Weekly Semaglutide in Adolescents with Obesity. N Engl J Med. 2022;387:2245-2257.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/36322838/"
 },
 "29470322": {
 "pmid": "29470322",
@@ -3706,6 +3840,11 @@
 "cite": "Bielicki JA, et al. Effect of Amoxicillin Dose and Treatment Duration on the Need for Antibiotic Re-treatment in Children With Community-Acquired Pneumonia: The CAP-IT Randomized Clinical Trial. JAMA. 2021;326:1713-1724.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/34726708/"
 },
+"28002709": {
+"pmid": "28002709",
+"cite": "Hoberman A, et al. Shortened Antimicrobial Treatment for Acute Otitis Media in Young Children. N Engl J Med. 2016;375:2446-2456.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/28002709/"
+},
 "35927462": {
 "pmid": "35927462",
 "cite": "Kemper AR, et al. Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation. Pediatrics. 2022;150.",
@@ -3786,6 +3925,11 @@
 "cite": "ESCAPE Trial Group, et al. Strict blood-pressure control and progression of renal failure in children. N Engl J Med. 2009;361:1639-50.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/19846849/"
 },
+"24965823": {
+"pmid": "24965823",
+"cite": "Iijima K, et al. Rituximab for childhood-onset, complicated, frequently relapsing nephrotic syndrome or steroid-dependent nephrotic syndrome: a multicentre, double-blind, randomised, placebo-controlled trial. Lancet. 2014;384:1273-81.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/24965823/"
+},
 "33280709": {
 "pmid": "33280709",
 "cite": "Expert Panel Working Group of the National Heart, Lung, and Blood Institute (NHLBI) administered and coordinated National Asthma Education and Prevention Program Coordinating Committee (NAEPPCC), et al. 2020 Focused Updates to the Asthma Management Guidelines: A Report from the National Asthma Education and Prevention Program Coordinating Committee Expert Panel Working Group. J Allergy Clin Immunol. 2020;146:1217-1270.",
@@ -3860,6 +4004,11 @@
 "pmid": "23252525",
 "cite": "De Benedetti F, et al. Randomized trial of tocilizumab in systemic juvenile idiopathic arthritis. N Engl J Med. 2012;367:2385-95.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/23252525/"
+},
+"22405251": {
+"pmid": "22405251",
+"cite": "Kobayashi T, et al. Efficacy of immunoglobulin plus prednisolone for prevention of coronary artery abnormalities in severe Kawasaki disease (RAISE study): a randomised, open-label, blinded-endpoints trial. Lancet. 2012;379:1613-20.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/22405251/"
 },
 "21285335": {
 "pmid": "21285335",
@@ -4020,6 +4169,11 @@
 "pmid": "30932166",
 "cite": "Hoare BJ, et al. Constraint-induced movement therapy in children with unilateral cerebral palsy. Cochrane Database Syst Rev. 2019;4:CD004149.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/30932166/"
+},
+"25560444": {
+"pmid": "25560444",
+"cite": "Thomas DG, et al. Benefits of strict rest after acute concussion: a randomized controlled trial. Pediatrics. 2015;135:213-23.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/25560444/"
 },
 "22926173": {
 "pmid": "22926173",
