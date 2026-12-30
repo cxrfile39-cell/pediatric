@@ -317,7 +317,7 @@
         <span>收錄範圍 <b id="span">—</b></span>
         <span>製作者 <strong class="maker">JHC × Claude 5.5</strong></span>
         <span class="hbtn"><button id="installBtn2" title="教你把網站加到手機主畫面">📱 加到主畫面</button></span>
-        <span class="visits" id="visits" hidden>瀏覽人次 <b id="visitN">—</b></span>
+        <span class="visits" id="visits" data-gc-today-box hidden>今日本頁瀏覽人次 <b data-gc-today>—</b></span>
       </div>
     </div>
   </div>
@@ -381,7 +381,7 @@
       <li><b>兒科條件</b>：MeSH 為 Child、Infant、Adolescent、Pediatrics，或標題／摘要含 pediatric、paediatric、child、infant、neonat、newborn、adolescen 等字。</li>
       <li><b>次專科條件</b>：每個次專科各有一組 MeSH 主題詞與標題／摘要關鍵字（見下方完整搜尋式），三者以 AND 結合：<i>次專科</i> AND <i>兒科</i> AND <i>文章類型</i>。</li>
       <li><b>關鍵字搜尋</b>：7 天時在本週收錄的文章中搜尋；30 天／1 年／2 年時，關鍵字會直接加入 PubMed 查詢條件。</li>
-      <li><b>瀏覽人次</b>：頁首顯示網站累計瀏覽人次，由 GoatCounter 統計（不使用 cookie、不收集個人資料；短時間內重新整理不重複計算），僅供參考。</li>
+      <li><b>瀏覽人次</b>：頁首顯示今日本頁瀏覽人次，由 GoatCounter 統計（不使用 cookie、不收集個人資料；短時間內重新整理不重複計算），僅供參考。</li>
       <li><b>日期</b>：優先顯示文章的網路上線日期（electronic publication），沒有時才顯示期刊出刊日期。</li>
       <li><b>小工具</b>：⭐ 收藏（存在這台裝置的瀏覽器，跨週次保留）；📥 匯出引用（目前列出的文章匯出為 RIS，可匯入 EndNote／Zotero／Mendeley）；🔗 分享（網址會記住區間、週次、次專科、類型、關鍵字與排序）；📱 加到主畫面（頁首與工具列的按鈕會依裝置顯示 iPhone／Android／電腦的加入步驟；加入後為兒科寶寶圖示、全螢幕開啟）；🔥 高 IF 為 IF≥10，🆕 新指引為當週新收錄的共識／指引。</li>
       <li><b>本週焦點</b>（只在「7 天」週次模式顯示）：符合任一條件即列入——① 共識／指引：PubMed 文章類型含 Guideline、Practice Guideline 或 Consensus Development Conference；② 高 IF 期刊：IF ≥ 15（OpenAlex 2 年平均被引次數；文章上的「🔥 高 IF」標籤與篩選仍以 10 為門檻）。指引排最前面，其他依 IF 由高到低；預設顯示 5 篇，可按「顯示全部」展開。焦點只從目前勾選的次專科、文章類型及搜尋關鍵字符合的文章中挑選。</li>
@@ -1137,11 +1137,19 @@ $("sort").addEventListener("change", e => { state.sort = e.target.value; if (sta
 <!-- 瀏覽人次統計：GoatCounter -->
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="https://gc.zgo.at/count.js"></script>
 <script>
-// 顯示累計瀏覽人次（需在 GoatCounter 設定中開啟 "Allow adding visitor counts on your website"）
-fetch("https://cxrfile2.goatcounter.com/counter/TOTAL.json")
-  .then(r => r.ok ? r.json() : Promise.reject(r.status))
-  .then(j => { document.getElementById("visitN").textContent = j.count; document.getElementById("visits").hidden = false; })
-  .catch(() => {});
+/* 今日本頁瀏覽人次：GoatCounter 本頁路徑、台北今天起算（數字最多延遲約 4 小時） */
+(function(){
+  var day=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);
+  fetch("https://cxrfile2.goatcounter.com/counter/"+encodeURIComponent(location.pathname)+".json?start="+day)
+    .then(function(r){ return r.status===404 ? {count:"0"} : (r.ok ? r.json() : null); })
+    .then(function(j){
+      if(!j || j.count==null) return;
+      var n=String(j.count).trim();
+      document.querySelectorAll("[data-gc-today]").forEach(function(e){ e.textContent=n; });
+      document.querySelectorAll("[data-gc-today-text]").forEach(function(e){ e.textContent="今日本頁瀏覽人次 "+n; });
+      document.querySelectorAll("[data-gc-today-box]").forEach(function(e){ e.hidden=false; });
+    }).catch(function(){});
+})();
 </script>
 <!-- 重新整理按鈕：只在「加到主畫面」打開時出現（瀏覽器有自己的重新整理；在整合入口頁 iframe 中也不顯示） -->
 <style>
