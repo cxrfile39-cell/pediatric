@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30（第三批）",
+"updated": "2026-12-30（第四批）",
 "basis": "ABP 各次專科 Content Outline；來源為 PubMed 收錄之指引、共識與重要試驗",
 "specialties": [
 {
@@ -96,6 +96,23 @@
 "full": true
 }
 ]
+},
+{
+"topic": "青少年減重手術",
+"items": [
+{
+"text": "Teen-LABS：重度肥胖青少年（平均 BMI 53）減重手術 3 年後，體重平均下降 27%；胃繞道與袖狀胃切除效果相近。",
+"refs": [
+"26544725"
+]
+},
+{
+"text": "3 年時第二型糖尿病緩解 95%、腎功能異常 86%、前期糖尿病 76%、血壓偏高 74%、血脂異常 66%；但 57% 出現低鐵蛋白，13% 需再接受腹內手術。",
+"refs": [
+"26544725"
+]
+}
+]
 }
 ]
 },
@@ -190,6 +207,23 @@
 "text": "分級口服激發試驗的特異度與陽性預測值皆為 100%，可用於低風險兒童除去不必要的青黴素過敏標籤。",
 "refs": [
 "27043788"
+]
+}
+]
+},
+{
+"topic": "花生經皮免疫治療",
+"items": [
+{
+"text": "PEPITES：4–11 歲花生過敏兒童使用花生貼片 12 個月，反應者 35.3%，安慰劑 13.6%；差異顯著，但未達事先設定的信賴區間下限標準。",
+"refs": [
+"30794314"
+]
+},
+{
+"text": "不良事件以貼片部位反應為主（95.4% 對 89%），停藥率相近（10.5% 對 9.3%）。",
+"refs": [
+"30794314"
 ]
 }
 ]
@@ -305,6 +339,23 @@
 "text": "肝纖維化與腎功能異常常見且可能隨時間惡化；認知、神經心理與行為問題的盛行率也很高。",
 "refs": [
 "31256636"
+]
+}
+]
+},
+{
+"topic": "嬰兒上心室頻脈",
+"items": [
+{
+"text": "SAMIS：<4 個月、非 WPW 的上心室頻脈嬰兒，digoxin 與 propranolol 的復發率沒有顯著差異（19% 對 31%）。",
+"refs": [
+"22962431"
+]
+},
+{
+"text": "治療 110 天後兩組都沒有首次復發；6 個月無復發率 79% 對 67%。",
+"refs": [
+"22962431"
 ]
 }
 ]
@@ -511,6 +562,18 @@
 ]
 }
 ]
+},
+{
+"topic": "氧氣目標",
+"items": [
+{
+"text": "Oxy-PICU：急診入住 PICU、插管且需氧氣的兒童，採保守氧合目標（SpO₂ 88–92%）比寬鬆目標（>94%）在 30 天內的器官支持時間或死亡顯著較少（校正 OR 0.84）。",
+"refs": [
+"38048787"
+],
+"full": true
+}
+]
 }
 ]
 },
@@ -602,6 +665,23 @@
 "text": "自閉症或神經遺傳疾病兒童的失眠，兒童長效型 melatonin 使總睡眠時間增加 57.5 分鐘（安慰劑 9.1 分鐘）、入睡時間縮短 39.6 分鐘，且不會提早醒來。",
 "refs": [
 "29096777"
+]
+}
+]
+},
+{
+"topic": "自閉症早期介入",
+"items": [
+{
+"text": "ESDM 隨機試驗：自閉症幼兒接受 2 年早期丹佛模式介入，IQ 平均進步 17.6 分，社區介入組 7.0 分。",
+"refs": [
+"19948568"
+]
+},
+{
+"text": "ESDM 組的適應行為維持與一般發展兒童相近的成長速度，對照組則落後更多；ESDM 組也較常從自閉症轉為較輕的診斷。",
+"refs": [
+"19948568"
 ]
 }
 ]
@@ -1168,6 +1248,24 @@
 ]
 }
 ]
+},
+{
+"topic": "骨髓炎出院後抗生素",
+"items": [
+{
+"text": "2060 名急性骨髓炎兒童：出院後改口服抗生素與經 PICC 靜脈抗生素相比，治療失敗率沒有差異。",
+"refs": [
+"25506733"
+]
+},
+{
+"text": "PICC 組的藥物不良反應略多，並另有導管相關併發症，因此出院後口服治療是合理選擇。",
+"refs": [
+"25506733"
+],
+"full": true
+}
+]
 }
 ]
 },
@@ -1605,6 +1703,23 @@
 "full": true
 }
 ]
+},
+{
+"topic": "吸入類固醇與身高",
+"items": [
+{
+"text": "CAMP 追蹤：兒童期使用 budesonide 的成人身高比安慰劑組矮 1.2 cm，差距在治療頭 2 年就已出現且不會追回。",
+"refs": [
+"22938716"
+]
+},
+{
+"text": "頭 2 年每日劑量越高，成人身高越矮（每 µg/kg 約少 0.1 cm）；生長速率下降主要發生在青春期前。",
+"refs": [
+"22938716"
+]
+}
+]
 }
 ]
 },
@@ -1805,6 +1920,23 @@
 "full": true
 }
 ]
+},
+{
+"topic": "兒童失神癲癇",
+"items": [
+{
+"text": "兒童失神癲癇治療 16 週，ethosuximide（53%）與 valproic acid（58%）的無失敗率相近，都優於 lamotrigine（29%）。",
+"refs": [
+"20200383"
+]
+},
+{
+"text": "Valproic acid 較常造成注意力障礙（49% 對 ethosuximide 33%）；研究結論認為 ethosuximide 療效與 valproic acid 相當且注意力副作用較少。",
+"refs": [
+"20200383"
+]
+}
+]
 }
 ]
 },
@@ -1896,6 +2028,17 @@
 "32087126"
 ],
 "full": true
+}
+]
+},
+{
+"topic": "乾癬",
+"items": [
+{
+"text": "AAD／NPF 2020：乾癬影響約 1% 的兒童，最常在青春期發病；兒童指引考量其生理、藥物動力學與親子醫病互動的特殊性。",
+"refs": [
+"31703821"
+]
 }
 ]
 }
@@ -2204,6 +2347,23 @@
 ]
 }
 ]
+},
+{
+"topic": "嬰兒行為睡眠訓練",
+"items": [
+{
+"text": "嬰兒期接受行為睡眠介入的家庭追蹤 5 年，兒童情緒與行為、睡眠、親子關係、依附與家長憂鬱焦慮都與對照組無差異。",
+"refs": [
+"22966034"
+]
+},
+{
+"text": "研究結論：行為睡眠技巧沒有長期的正面或負面影響，家長與醫療人員可以安心用於改善嬰兒睡眠問題。",
+"refs": [
+"22966034"
+]
+}
+]
 }
 ]
 },
@@ -2325,6 +2485,11 @@
 "cite": "Meites E, et al. Use of a 2-Dose Schedule for Human Papillomavirus Vaccination - Updated Recommendations of the Advisory Committee on Immunization Practices. MMWR Morb Mortal Wkly Rep. 2016;65:1405-1408.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/27977643/"
 },
+"26544725": {
+"pmid": "26544725",
+"cite": "Inge TH, et al. Weight Loss and Health Status 3 Years after Bariatric Surgery in Adolescents. N Engl J Med. 2016;374:113-23.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/26544725/"
+},
 "25705822": {
 "pmid": "25705822",
 "cite": "Du Toit G, et al. Randomized trial of peanut consumption in infants at risk for peanut allergy. N Engl J Med. 2015;372:803-13.",
@@ -2355,6 +2520,11 @@
 "cite": "Mill C, et al. Assessing the Diagnostic Properties of a Graded Oral Provocation Challenge for the Diagnosis of Immediate and Nonimmediate Reactions to Amoxicillin in Children. JAMA Pediatr. 2016;170:e160033.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/27043788/"
 },
+"30794314": {
+"pmid": "30794314",
+"cite": "Fleischer DM, et al. Effect of Epicutaneous Immunotherapy vs Placebo on Reaction to Peanut Protein Ingestion Among Children With Peanut Allergy: The PEPITES Randomized Clinical Trial. JAMA. 2019;321:946-955.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30794314/"
+},
 "28356445": {
 "pmid": "28356445",
 "cite": "McCrindle BW, et al. Diagnosis, Treatment, and Long-Term Management of Kawasaki Disease: A Scientific Statement for Health Professionals From the American Heart Association. Circulation. 2017;135:e927-e999.",
@@ -2384,6 +2554,11 @@
 "pmid": "31256636",
 "cite": "Rychik J, et al. Evaluation and Management of the Child and Adult With Fontan Circulation: A Scientific Statement From the American Heart Association. Circulation. 2019;140:e234-e284.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/31256636/"
+},
+"22962431": {
+"pmid": "22962431",
+"cite": "Sanatani S, et al. The study of antiarrhythmic medications in infancy (SAMIS): a multicenter, randomized controlled trial comparing the efficacy and safety of digoxin versus propranolol for prophylaxis of supraventricular tachycardia in infants. Circ Arrhythm Electrophysiol. 2012;5:984-91.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/22962431/"
 },
 "25917988": {
 "pmid": "25917988",
@@ -2445,6 +2620,11 @@
 "cite": "Maitland K, et al. Mortality after fluid bolus in African children with severe infection. N Engl J Med. 2011;364:2483-95.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/21615299/"
 },
+"38048787": {
+"pmid": "38048787",
+"cite": "Peters MJ, et al. Conservative versus liberal oxygenation targets in critically ill children (Oxy-PICU): a UK multicentre, open, parallel-group, randomised clinical trial. Lancet. 2024;403:355-364.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/38048787/"
+},
 "31570648": {
 "pmid": "31570648",
 "cite": "Wolraich ML, et al. Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents. Pediatrics. 2019;144.",
@@ -2469,6 +2649,11 @@
 "pmid": "29096777",
 "cite": "Gringras P, et al. Efficacy and Safety of Pediatric Prolonged-Release Melatonin for Insomnia in Children With Autism Spectrum Disorder. J Am Acad Child Adolesc Psychiatry. 2017;56:948-957.e4.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/29096777/"
+},
+"19948568": {
+"pmid": "19948568",
+"cite": "Dawson G, et al. Randomized, controlled trial of an intervention for toddlers with autism: the Early Start Denver Model. Pediatrics. 2010;125:e17-23.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/19948568/"
 },
 "19758692": {
 "pmid": "19758692",
@@ -2645,6 +2830,11 @@
 "cite": "Goldstein SL, et al. A sustained quality improvement program reduces nephrotoxic medication-associated acute kidney injury. Kidney Int. 2016;90:212-21.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/27217196/"
 },
+"25506733": {
+"pmid": "25506733",
+"cite": "Keren R, et al. Comparative effectiveness of intravenous vs oral antibiotics for postdischarge treatment of acute osteomyelitis in children. JAMA Pediatr. 2015;169:120-8.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/25506733/"
+},
 "34281996": {
 "pmid": "34281996",
 "cite": "Pantell RH, et al. Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old. Pediatrics. 2021;148.",
@@ -2765,6 +2955,11 @@
 "cite": "Chang AB, et al. European Respiratory Society guidelines for the management of children and adolescents with bronchiectasis. Eur Respir J. 2021;58.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/33542057/"
 },
+"22938716": {
+"pmid": "22938716",
+"cite": "Kelly HW, et al. Effect of inhaled glucocorticoids in childhood on adult height. N Engl J Med. 2012;367:904-12.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/22938716/"
+},
 "35118829": {
 "pmid": "35118829",
 "cite": "Henderson LA, et al. American College of Rheumatology Clinical Guidance for Multisystem Inflammatory Syndrome in Children Associated With SARS-CoV-2 and Hyperinflammation in Pediatric COVID-19: Version 3. Arthritis Rheumatol. 2022;74:e1-e20.",
@@ -2820,6 +3015,11 @@
 "cite": "O'Callaghan FJ, et al. Safety and effectiveness of hormonal treatment versus hormonal treatment with vigabatrin for infantile spasms (ICISS): a randomised, multicentre, open-label trial. Lancet Neurol. 2017;16:33-42.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/27838190/"
 },
+"20200383": {
+"pmid": "20200383",
+"cite": "Glauser TA, et al. Ethosuximide, valproic acid, and lamotrigine in childhood absence epilepsy. N Engl J Med. 2010;362:790-9.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/20200383/"
+},
 "30584062": {
 "pmid": "30584062",
 "cite": "Krowchuk DP, et al. Clinical Practice Guideline for the Management of Infantile Hemangiomas. Pediatrics. 2019;143.",
@@ -2844,6 +3044,11 @@
 "pmid": "32087126",
 "cite": "Chalmers JR, et al. Daily emollient during infancy for prevention of eczema: the BEEP randomised controlled trial. Lancet. 2020;395:962-972.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/32087126/"
+},
+"31703821": {
+"pmid": "31703821",
+"cite": "Menter A, et al. Joint American Academy of Dermatology-National Psoriasis Foundation guidelines of care for the management and treatment of psoriasis in pediatric patients. J Am Acad Dermatol. 2020;82:161-201.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/31703821/"
 },
 "34211152": {
 "pmid": "34211152",
@@ -2924,6 +3129,11 @@
 "pmid": "35726558",
 "cite": "Moon RY, et al. Sleep-Related Infant Deaths: Updated 2022 Recommendations for Reducing Infant Deaths in the Sleep Environment. Pediatrics. 2022;150.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/35726558/"
+},
+"22966034": {
+"pmid": "22966034",
+"cite": "Price AM, et al. Five-year follow-up of harms and benefits of behavioral infant sleep intervention: randomized trial. Pediatrics. 2012;130:643-51.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/22966034/"
 },
 "28448256": {
 "pmid": "28448256",
