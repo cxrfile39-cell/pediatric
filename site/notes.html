@@ -53,6 +53,13 @@
   details.refs summary{cursor:pointer;color:var(--c1);font-weight:700}
   details.refs ol{margin:.4em 0 0;padding-left:1.6em;color:#2F3A47}
   details.refs li{margin:.2em 0}
+  .recent{margin-top:10px;background:var(--c2-soft);border:2px dashed var(--c2);border-radius:16px;padding:10px 14px;font-size:.86rem}
+  .recent h4{margin:0 0 4px;color:var(--c2);font-size:.92rem}
+  .recent h4 small{color:var(--muted);font-weight:500}
+  .recent ul{margin:0;padding-left:1.2em}
+  .recent li{margin:.25em 0}
+  .recent .meta{color:var(--muted);font-size:.8rem}
+  .recent details summary{cursor:pointer;color:var(--c1);font-weight:700;margin-top:4px}
   mark{background:var(--c2-soft);color:inherit;border-radius:3px}
   .empty{background:#fff;border:2.5px dashed var(--c1);border-radius:22px;padding:28px;text-align:center;color:var(--muted)}
   .note{background:#fff;border:2.5px dashed var(--c1);border-radius:22px;padding:14px 18px;font-size:.86rem;color:#2F3A47;margin-top:24px}
@@ -83,6 +90,7 @@
   <div class="note" id="about">
     <b>關於這份筆記</b>：主題依 ABP 各次專科 Content Outline 挑選，每條重點只寫來源直接支持的內容，並附上 PubMed（PMID）或官方指引連結；
     多數主題只收錄核心重點，會分批擴充。每條都已核對來源：一般條目與 PubMed 摘要內容一致；標 <b>†</b> 者因摘要未載明細節（或 PubMed 無摘要），是依指引或文章全文的建議撰寫，建議點開原文確認。
+    各科上方的「🆕 近期新指引」由網站每週一抓到的新指引自動列出（近 12 週），只附標題與連結、尚未整理成重點；確認後才會改寫為正式條目。
     內容為學習整理，臨床決策請以原文與最新指引為準。
   </div>
 </main>
@@ -95,7 +103,7 @@
 <script>
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let DATA = null, cur = "all", q = "";
+let DATA = null, RECENT = null, cur = "all", q = "";
 
 function refURL(r) {
   return r.url || (r.pmid ? `https://pubmed.ncbi.nlm.nih.gov/${r.pmid}/` : "#");
@@ -104,6 +112,16 @@ function hl(text) {
   if (!q) return esc(text);
   const words = q.split(/\s+/).filter(Boolean).map(w => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
   return esc(text).replace(new RegExp(`(${words.map(esc).join("|")})`, "gi"), "<mark>$1</mark>");
+}
+function recentBlock(s, words) {
+  if (!RECENT || !RECENT.items) return "";
+  const list = RECENT.items.filter(g => (g.specialties || []).includes(s.name) &&
+    (!words.length || words.every(w => (g.title + " " + g.journal).toLowerCase().includes(w))));
+  if (!list.length) return "";
+  const li = g => `<li><a href="https://pubmed.ncbi.nlm.nih.gov/${esc(g.pmid)}/" target="_blank" rel="noopener">${hl(g.title)}</a> <span class="meta">${esc(g.journal)} · ${esc(g.date)}</span></li>`;
+  const head = list.slice(0, 3).map(li).join(""), rest = list.slice(3).map(li).join("");
+  return `<div class="recent"><h4>🆕 近期新指引 <small>（每週自動收錄 ${RECENT.from}～${RECENT.to}，共 ${list.length} 篇；尚未整理成重點，請點原文）</small></h4>
+    <ul>${head}</ul>${rest ? `<details><summary>顯示其餘 ${list.length - 3} 篇</summary><ul>${rest}</ul></details>` : ""}</div>`;
 }
 function render() {
   const words = q.toLowerCase().split(/\s+/).filter(Boolean);
@@ -123,11 +141,12 @@ function render() {
         const dag = it.full ? `<span class="dag" title="此條依指引或文章全文的建議撰寫，PubMed 摘要未載明細節，請以原文為準">†</span>` : "";
         return `<li>${hl(it.text)}<sup>${sups}</sup>${dag}</li>`; }).join("")}</ul></div>`;
     }).join("");
-    if (!topics) return "";
+    const recent = recentBlock(s, words);
+    if (!topics && !recent) return "";
     const refList = local.map(id => { const r = DATA.refs[id] || {};
       return `<li><a href="${esc(refURL(r))}" target="_blank" rel="noopener">${esc(r.cite || id)}</a>${r.pmid ? ` PMID ${esc(r.pmid)}` : ""}</li>`; }).join("");
-    return `<section class="spec" id="${s.id}"><h2>${esc(s.zh)} <small>${esc(s.name)}</small></h2>${topics}
-      <details class="refs"><summary>參考文獻（${local.length}）</summary><ol>${refList}</ol></details></section>`;
+    return `<section class="spec" id="${s.id}"><h2>${esc(s.zh)} <small>${esc(s.name)}</small></h2>${recent}${topics}
+      ${local.length ? `<details class="refs"><summary>參考文獻（${local.length}）</summary><ol>${refList}</ol></details>` : ""}</section>`;
   }).join("");
   $("list").innerHTML = html || `<div class="empty">沒有符合「${esc(q)}」的重點</div>`;
   $("info").innerHTML = `顯示 <b>${nItems}</b> 條重點、${nRefs.size} 筆來源` + (cur === "all" ? `（共 ${DATA.specialties.length} 科）` : "");
@@ -144,6 +163,8 @@ $("chips").addEventListener("click", e => {
 let t = null;
 $("q").addEventListener("input", e => { clearTimeout(t); t = setTimeout(() => { q = e.target.value.trim(); render(); }, 200); });
 
+fetch("notes_recent.json?t=" + Date.now(), {cache: "no-store"}).then(r => r.ok ? r.json() : null)
+  .then(d => { RECENT = d; if (DATA) render(); }).catch(() => {});
 fetch("notes.json?t=" + Date.now(), {cache: "no-store"}).then(r => r.json()).then(d => {
   DATA = d;
   const h = location.hash.slice(1);
