@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30（第八批）",
+"updated": "2026-12-30（第九批）",
 "basis": "ABP 各次專科 Content Outline；來源為 PubMed 收錄之指引、共識與重要試驗",
 "specialties": [
 {
@@ -523,6 +523,23 @@
 "text": "2018 更新涵蓋檢查紀錄、性傳染病檢測、兒童 HPV 與單純皰疹病灶的判讀，以及身體檢查發現的判讀。",
 "refs": [
 "29294380"
+]
+}
+]
+},
+{
+"topic": "腹部隱匿傷害篩檢",
+"items": [
+{
+"text": "疑似身體虐待的 5 歲以下兒童，AST 或 ALT >80 IU/L 偵測腹部傷害的敏感度 77%、特異度 82%；腹部傷害占 3.2%。",
+"refs": [
+"19620197"
+]
+},
+{
+"text": "轉胺酶升高的腹部傷害中 26% 沒有腹部瘀青、壓痛或腫脹；作者建議 AST 或 ALT >80 或有腹部徵象時考慮腹部影像。",
+"refs": [
+"19620197"
 ]
 }
 ]
@@ -1603,6 +1620,23 @@
 "full": true
 }
 ]
+},
+{
+"topic": "社區型肺炎",
+"items": [
+{
+"text": "CAP-IT：6 個月以上、出院口服 amoxicillin 的 CAP 兒童，低劑量（35–50 mg/kg/d）不劣於高劑量（70–90），3 天療程不劣於 7 天；28 天內需再用抗生素都約 12.5%。",
+"refs": [
+"34726708"
+]
+},
+{
+"text": "3 天療程咳嗽時間略長（中位 12 天對 10 天）；14 項次要結果中只有咳嗽相關兩項有差異。",
+"refs": [
+"34726708"
+]
+}
+]
 }
 ]
 },
@@ -1861,6 +1895,23 @@
 ]
 }
 ]
+},
+{
+"topic": "慢性腎臟病血壓目標",
+"items": [
+{
+"text": "ESCAPE：3–18 歲慢性腎臟病兒童在 ramipril 之外，把 24 小時平均動脈壓控制在第 50 百分位以下，5 年內腎功能減半或進展到末期腎病的比例 29.9%，常規控制組 41.7%（HR 0.65）。",
+"refs": [
+"19846849"
+]
+},
+{
+"text": "長期使用 ACE 抑制劑時，蛋白尿起初下降約 50%，之後會逐漸回升；達到血壓目標與蛋白尿下降都是腎病延緩進展的獨立預測因子。",
+"refs": [
+"19846849"
+]
+}
+]
 }
 ]
 },
@@ -2101,6 +2152,23 @@
 "text": "治療重點包括使用 hydroxychloroquine、採用減少類固醇的方案，並重視服藥遵從性不佳的問題。",
 "refs": [
 "28630236"
+]
+}
+]
+},
+{
+"topic": "全身型 JIA",
+"items": [
+{
+"text": "TENDER：對 NSAID 與類固醇反應不佳的全身型 JIA，tocilizumab（IL-6 受體抗體）12 週達主要療效指標 85%，安慰劑 24%；52 週時 52% 已停用口服類固醇。",
+"refs": [
+"23252525"
+]
+},
+{
+"text": "Tocilizumab 常見不良事件包括感染、嗜中性球低下（19 人）與轉胺酶上升（21 人超過正常上限 2.5 倍）。",
+"refs": [
+"23252525"
 ]
 }
 ]
@@ -2627,6 +2695,23 @@
 ]
 }
 ]
+},
+{
+"topic": "單側腦性麻痺上肢治療",
+"items": [
+{
+"text": "Cochrane 2019（36 篇試驗）：限制誘導動作治療（CIMT）比低劑量治療（如一般職能治療）更能改善雙手表現與患側單手能力，但證據品質低。",
+"refs": [
+"30932166"
+]
+},
+{
+"text": "與高劑量或相同劑量的其他治療（如雙手密集訓練）相比，CIMT 在雙手表現上沒有較好；少數研究報告挫折、拒絕配戴與石膏造成的可逆皮膚刺激。",
+"refs": [
+"30932166"
+]
+}
+]
 }
 ]
 },
@@ -3024,6 +3109,11 @@
 "cite": "Adams JA, et al. Interpretation of Medical Findings in Suspected Child Sexual Abuse: An Update for 2018. J Pediatr Adolesc Gynecol. 2018;31:225-231.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/29294380/"
 },
+"19620197": {
+"pmid": "19620197",
+"cite": "Lindberg D, et al. Utility of hepatic transaminases to recognize abuse in children. Pediatrics. 2009;124:509-16.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/19620197/"
+},
 "38245889": {
 "pmid": "38245889",
 "cite": "Schlapbach LJ, et al. International Consensus Criteria for Pediatric Sepsis and Septic Shock. JAMA. 2024;331:665-674.",
@@ -3354,6 +3444,11 @@
 "cite": "Lantos PM, et al. Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA), American Academy of Neurology (AAN), and American College of Rheumatology (ACR): 2020 Guidelines for the Prevention, Diagnosis and Treatment of Lyme Disease. Clin Infect Dis. 2021;72:e1-e48.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/33417672/"
 },
+"34726708": {
+"pmid": "34726708",
+"cite": "Bielicki JA, et al. Effect of Amoxicillin Dose and Treatment Duration on the Need for Antibiotic Re-treatment in Children With Community-Acquired Pneumonia: The CAP-IT Randomized Clinical Trial. JAMA. 2021;326:1713-1724.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/34726708/"
+},
 "35927462": {
 "pmid": "35927462",
 "cite": "Kemper AR, et al. Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation. Pediatrics. 2022;150.",
@@ -3424,6 +3519,11 @@
 "cite": "Kaddourah A, et al. Epidemiology of Acute Kidney Injury in Critically Ill Children and Young Adults. N Engl J Med. 2017;376:11-20.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/27959707/"
 },
+"19846849": {
+"pmid": "19846849",
+"cite": "ESCAPE Trial Group, et al. Strict blood-pressure control and progression of renal failure in children. N Engl J Med. 2009;361:1639-50.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/19846849/"
+},
 "33280709": {
 "pmid": "33280709",
 "cite": "Expert Panel Working Group of the National Heart, Lung, and Blood Institute (NHLBI) administered and coordinated National Asthma Education and Prevention Program Coordinating Committee (NAEPPCC), et al. 2020 Focused Updates to the Asthma Management Guidelines: A Report from the National Asthma Education and Prevention Program Coordinating Committee Expert Panel Working Group. J Allergy Clin Immunol. 2020;146:1217-1270.",
@@ -3488,6 +3588,11 @@
 "pmid": "28630236",
 "cite": "Groot N, et al. European evidence-based recommendations for diagnosis and treatment of childhood-onset systemic lupus erythematosus: the SHARE initiative. Ann Rheum Dis. 2017;76:1788-1796.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/28630236/"
+},
+"23252525": {
+"pmid": "23252525",
+"cite": "De Benedetti F, et al. Randomized trial of tocilizumab in systemic juvenile idiopathic arthritis. N Engl J Med. 2012;367:2385-95.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/23252525/"
 },
 "21285335": {
 "pmid": "21285335",
@@ -3633,6 +3738,11 @@
 "pmid": "20101040",
 "cite": "Quality Standards Subcommittee of the American Academy of Neurology and the Practice Committee of the Child Neurology Society, et al. Practice parameter: pharmacologic treatment of spasticity in children and adolescents with cerebral palsy (an evidence-based review): report of the Quality Standards Subcommittee of the American Academy of Neurology and the Practice Committee of the Child Neurology Society. Neurology. 2010;74:336-43.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/20101040/"
+},
+"30932166": {
+"pmid": "30932166",
+"cite": "Hoare BJ, et al. Constraint-induced movement therapy in children with unilateral cerebral palsy. Cochrane Database Syst Rev. 2019;4:CD004149.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30932166/"
 },
 "22926173": {
 "pmid": "22926173",
