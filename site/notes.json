@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30（第四批）",
+"updated": "2026-12-30（第五批）",
 "basis": "ABP 各次專科 Content Outline；來源為 PubMed 收錄之指引、共識與重要試驗",
 "specialties": [
 {
@@ -359,6 +359,23 @@
 ]
 }
 ]
+},
+{
+"topic": "家族性高膽固醇血症",
+"items": [
+{
+"text": "EAS 2015 共識：兒童 LDL-C ≥190 mg/dL，或 ≥160 mg/dL 合併早發冠心病家族史或父母高膽固醇，即符合表型診斷；父母帶有基因缺陷時，切點為 ≥130 mg/dL。",
+"refs": [
+"26009596"
+]
+},
+{
+"text": "建議以表型加基因的家族串聯篩檢，兒童從 5 歲開始檢測；異型合子 FH 以健康生活型態加 statin（8–10 歲起）為治療基礎，>10 歲目標 LDL-C <130 mg/dL。",
+"refs": [
+"26009596"
+]
+}
+]
 }
 ]
 },
@@ -455,6 +472,23 @@
 "text": "不論身體檢查結果如何，受虐兒家中 <24 個月的接觸者都應做骨骼 X 光檢查。",
 "refs": [
 "22778300"
+]
+}
+]
+},
+{
+"topic": "性虐待評估",
+"items": [
+{
+"text": "多數遭受性虐待的兒童沒有生殖器或肛門傷痕，非急性期檢查尤其如此：非急性期只有 2.2% 有診斷性發現，急性期檢查為 21.4%。",
+"refs": [
+"29294380"
+]
+},
+{
+"text": "2018 更新涵蓋檢查紀錄、性傳染病檢測、兒童 HPV 與單純皰疹病灶的判讀，以及身體檢查發現的判讀。",
+"refs": [
+"29294380"
 ]
 }
 ]
@@ -1612,6 +1646,23 @@
 ]
 }
 ]
+},
+{
+"topic": "重症兒童急性腎損傷",
+"items": [
+{
+"text": "AWARE：PICU 病人 26.9% 發生 AKI、11.6% 為重度；重度 AKI 使 28 天死亡風險上升（校正 OR 1.77，死亡率 11.0% 對 2.5%）。",
+"refs": [
+"27959707"
+]
+},
+{
+"text": "只用血清肌酸酐判斷，會漏掉 67.2% 以尿量減少表現的 AKI。",
+"refs": [
+"27959707"
+]
+}
+]
 }
 ]
 },
@@ -1819,6 +1870,23 @@
 "35233986"
 ],
 "full": true
+}
+]
+},
+{
+"topic": "兒童紅斑性狼瘡",
+"items": [
+{
+"text": "SHARE 2017 兒童 SLE 建議共 25 項（診斷 11、監測 9、治療 5），涵蓋分類標準、疾病活動度與損傷指數、自體抗體評估與次發性巨噬細胞活化症候群。",
+"refs": [
+"28630236"
+]
+},
+{
+"text": "治療重點包括使用 hydroxychloroquine、採用減少類固醇的方案，並重視服藥遵從性不佳的問題。",
+"refs": [
+"28630236"
+]
 }
 ]
 }
@@ -2259,6 +2327,23 @@
 "full": true
 }
 ]
+},
+{
+"topic": "痙攣的藥物治療",
+"items": [
+{
+"text": "AAN 2010：需要治療的局部或節段性痙攣，應提供 A 型肉毒桿菌素，為有效且大致安全的治療（Level A）；但對功能改善的證據不一致。",
+"refs": [
+"20101040"
+]
+},
+{
+"text": "全身性痙攣可考慮 diazepam（可能有效），tizanidine 可能有效；口服或鞘內 baclofen、dantrolene 的證據不足，且常有毒性報告。",
+"refs": [
+"20101040"
+]
+}
+]
 }
 ]
 },
@@ -2450,6 +2535,40 @@
 ]
 }
 ]
+},
+{
+"topic": "預立醫療照護計畫",
+"items": [
+{
+"text": "FACE-TC 隨機試驗：罹癌青少年與家人接受以家庭為中心的預立醫療照護計畫，在 6 種情境中有 4 種的雙方意願一致性顯著較高。",
+"refs": [
+"23479062"
+]
+},
+{
+"text": "介入組青少年全部（100%）願意讓家人在當下做最好的決定（對照組 62%），對臨終決策的了解也顯著較多。",
+"refs": [
+"23479062"
+]
+}
+]
+},
+{
+"topic": "與孩子談論死亡",
+"items": [
+{
+"text": "罹癌過世兒童的家長調查：147 位曾和罹癌孩子談論死亡的家長，沒有人後悔；沒談的 258 位家長中，27% 事後後悔。",
+"refs": [
+"15371575"
+]
+},
+{
+"text": "家長若察覺孩子意識到自己即將死亡，更可能事後後悔沒談（47% 對 13%）。",
+"refs": [
+"15371575"
+]
+}
+]
 }
 ]
 }
@@ -2560,6 +2679,11 @@
 "cite": "Sanatani S, et al. The study of antiarrhythmic medications in infancy (SAMIS): a multicenter, randomized controlled trial comparing the efficacy and safety of digoxin versus propranolol for prophylaxis of supraventricular tachycardia in infants. Circ Arrhythm Electrophysiol. 2012;5:984-91.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/22962431/"
 },
+"26009596": {
+"pmid": "26009596",
+"cite": "Wiegman A, et al. Familial hypercholesterolaemia in children and adolescents: gaining decades of life by optimizing detection and treatment. Eur Heart J. 2015;36:2425-37.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/26009596/"
+},
 "25917988": {
 "pmid": "25917988",
 "cite": "Christian CW, et al. The evaluation of suspected child physical abuse. Pediatrics. 2015;135:e1337-54.",
@@ -2584,6 +2708,11 @@
 "pmid": "22778300",
 "cite": "Lindberg DM, et al. Prevalence of abusive injuries in siblings and household contacts of physically abused children. Pediatrics. 2012;130:193-201.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/22778300/"
+},
+"29294380": {
+"pmid": "29294380",
+"cite": "Adams JA, et al. Interpretation of Medical Findings in Suspected Child Sexual Abuse: An Update for 2018. J Pediatr Adolesc Gynecol. 2018;31:225-231.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/29294380/"
 },
 "38245889": {
 "pmid": "38245889",
@@ -2930,6 +3059,11 @@
 "cite": "Schwartz GJ, et al. New equations to estimate GFR in children with CKD. J Am Soc Nephrol. 2009;20:629-37.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/19158356/"
 },
+"27959707": {
+"pmid": "27959707",
+"cite": "Kaddourah A, et al. Epidemiology of Acute Kidney Injury in Critically Ill Children and Young Adults. N Engl J Med. 2017;376:11-20.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/27959707/"
+},
 "33280709": {
 "pmid": "33280709",
 "cite": "Expert Panel Working Group of the National Heart, Lung, and Blood Institute (NHLBI) administered and coordinated National Asthma Education and Prevention Program Coordinating Committee (NAEPPCC), et al. 2020 Focused Updates to the Asthma Management Guidelines: A Report from the National Asthma Education and Prevention Program Coordinating Committee Expert Panel Working Group. J Allergy Clin Immunol. 2020;146:1217-1270.",
@@ -2984,6 +3118,11 @@
 "pmid": "35233986",
 "cite": "Onel KB, et al. 2021 American College of Rheumatology Guideline for the Treatment of Juvenile Idiopathic Arthritis: Therapeutic Approaches for Oligoarthritis, Temporomandibular Joint Arthritis, and Systemic Juvenile Idiopathic Arthritis. Arthritis Care Res (Hoboken). 2022;74:521-537.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/35233986/"
+},
+"28630236": {
+"pmid": "28630236",
+"cite": "Groot N, et al. European evidence-based recommendations for diagnosis and treatment of childhood-onset systemic lupus erythematosus: the SHARE initiative. Ann Rheum Dis. 2017;76:1788-1796.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/28630236/"
 },
 "21285335": {
 "pmid": "21285335",
@@ -3110,6 +3249,11 @@
 "cite": "Birnkrant DJ, et al. Diagnosis and management of Duchenne muscular dystrophy, part 1: diagnosis, and neuromuscular, rehabilitation, endocrine, and gastrointestinal and nutritional management. Lancet Neurol. 2018;17:251-267.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/29395989/"
 },
+"20101040": {
+"pmid": "20101040",
+"cite": "Quality Standards Subcommittee of the American Academy of Neurology and the Practice Committee of the Child Neurology Society, et al. Practice parameter: pharmacologic treatment of spasticity in children and adolescents with cerebral palsy (an evidence-based review): report of the Quality Standards Subcommittee of the American Academy of Neurology and the Practice Committee of the Child Neurology Society. Neurology. 2010;74:336-43.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/20101040/"
+},
 "22926173": {
 "pmid": "22926173",
 "cite": "Marcus CL, et al. Diagnosis and management of childhood obstructive sleep apnea syndrome. Pediatrics. 2012;130:576-84.",
@@ -3154,6 +3298,16 @@
 "pmid": "18065734",
 "cite": "Mack JW, et al. Hope and prognostic disclosure. J Clin Oncol. 2007;25:5636-42.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/18065734/"
+},
+"23479062": {
+"pmid": "23479062",
+"cite": "Lyon ME, et al. Family-centered advance care planning for teens with cancer. JAMA Pediatr. 2013;167:460-7.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/23479062/"
+},
+"15371575": {
+"pmid": "15371575",
+"cite": "Kreicbergs U, et al. Talking about death with children who have severe malignant disease. N Engl J Med. 2004;351:1175-86.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/15371575/"
 }
 }
 }
