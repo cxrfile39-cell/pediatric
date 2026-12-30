@@ -1,59 +1,73 @@
 {
-"updated": "2026-12-30（第十三批）",
-"basis": "ABP 各次專科 Content Outline；來源為 PubMed 收錄之指引、共識與重要試驗",
+"updated": "2026-12-30（第十三批・英文版）",
+"basis": "ABP subspecialty content outlines; sources are guidelines, consensus statements, and key trials indexed in PubMed",
+"lang": "en",
 "specialties": [
 {
 "id": "adolescent",
 "zh": "青少年醫學",
 "name": "Adolescent Medicine",
+"short": "Adolescent",
 "topics": [
 {
-"topic": "避孕",
+"topic": "Contraception",
 "items": [
 {
-"text": "AAP 2014 建議小兒科醫師具備避孕知識，協助青少年降低非預期懷孕及其健康風險。",
+"text": "AAP 2014: pediatricians should be knowledgeable about contraception to help adolescents reduce unintended pregnancy and its health risks.",
 "refs": [
 "25266430"
 ]
 },
 {
-"text": "長效可逆避孕法（子宮內避孕器、皮下植入）效果最好，應作為青少年避孕的第一線選擇。",
+"text": "Long-acting reversible contraception (intrauterine devices, implants) is the most effective method and should be the first-line option for adolescents.",
 "refs": [
 "25266430"
+],
+"full": true
+},
+{
+"text": "CHOICE cohort: failure rate with pills, patch, or ring was 4.55 per 100 participant-years vs 0.27 with LARC (IUD, implant) (adjusted HR 21.8).",
+"refs": [
+"22621627"
+]
+},
+{
+"text": "Among pill, patch, or ring users, those <21 years had about twice the risk of unintended pregnancy of older users; LARC rates were similarly low regardless of age.",
+"refs": [
+"22621627"
+]
+}
+]
+},
+{
+"topic": "Eating disorders",
+"items": [
+{
+"text": "AAP 2021: eating disorders can be life-threatening; beyond medical monitoring, pediatricians often coordinate multidisciplinary care and advocate for resources.",
+"refs": [
+"33386343"
+]
+},
+{
+"text": "Vital-sign criteria for hospitalization include daytime heart rate <50/min (<45 at night), systolic BP <90 mmHg, or weight ≤75% of median BMI.",
+"refs": [
+"33386343"
 ],
 "full": true
 }
 ]
 },
 {
-"topic": "飲食疾患",
+"topic": "Depression",
 "items": [
 {
-"text": "AAP 2021：飲食疾患可能危及生命，小兒科醫師除了醫療監測，也常需協調跨專業照護並爭取資源。",
-"refs": [
-"33386343"
-]
-},
-{
-"text": "需住院的生命徵象包括白天心跳 <50 次/分（夜間 <45）、收縮壓 <90 mmHg，或體重 ≤75% 的中位 BMI。",
-"refs": [
-"33386343"
-],
-"full": true
-}
-]
-},
-{
-"topic": "憂鬱症",
-"items": [
-{
-"text": "GLAD-PC 2018 適用 10–21 歲，建議 ≥12 歲青少年在健康檢查時每年接受憂鬱症篩檢。",
+"text": "GLAD-PC 2018 applies to ages 10–21 and recommends annual depression screening at health-supervision visits for adolescents ≥12 years.",
 "refs": [
 "29483200"
 ]
 },
 {
-"text": "USPSTF 2022：12–18 歲青少年篩檢重鬱症有中度淨效益；≤11 歲兒童的證據不足。",
+"text": "USPSTF 2022: screening adolescents aged 12–18 for major depressive disorder has moderate net benefit; evidence is insufficient for children ≤11 years.",
 "refs": [
 "36219440"
 ]
@@ -61,23 +75,23 @@
 ]
 },
 {
-"topic": "性傳染病",
+"topic": "Sexually transmitted infections",
 "items": [
 {
-"text": "CDC 2021 STI 指引：單純淋病改為 ceftriaxone 500 mg 單次肌肉注射；披衣菌首選 doxycycline 7 天。",
+"text": "CDC 2021 STI guidelines: uncomplicated gonorrhea is treated with a single 500 mg IM dose of ceftriaxone; doxycycline for 7 days is preferred for chlamydia.",
 "refs": [
 "34292926"
 ],
 "full": true
 },
 {
-"text": "骨盆腔發炎的建議療程新增 metronidazole。",
+"text": "Metronidazole was added to the recommended regimen for pelvic inflammatory disease.",
 "refs": [
 "34292926"
 ]
 },
 {
-"text": "有性行為的 25 歲以下女性應每年篩檢披衣菌與淋病。",
+"text": "Sexually active females <25 years should be screened annually for chlamydia and gonorrhea.",
 "refs": [
 "34292926"
 ],
@@ -86,79 +100,23 @@
 ]
 },
 {
-"topic": "HPV 疫苗",
+"topic": "HPV vaccine",
 "items": [
 {
-"text": "ACIP 2016：9–14 歲開始接種 HPV 疫苗者改為 2 劑（間隔 6–12 個月）；15–26 歲才開始或免疫低下者仍需 3 劑。",
+"text": "ACIP 2016: persons starting the HPV vaccine at 9–14 years need 2 doses (6–12 months apart); those starting at 15–26 years or who are immunocompromised still need 3 doses.",
 "refs": [
 "27977643"
 ],
 "full": true
-}
-]
 },
 {
-"topic": "青少年減重手術",
-"items": [
-{
-"text": "Teen-LABS：重度肥胖青少年（平均 BMI 53）減重手術 3 年後，體重平均下降 27%；胃繞道與袖狀胃切除效果相近。",
-"refs": [
-"26544725"
-]
-},
-{
-"text": "3 年時第二型糖尿病緩解 95%、腎功能異常 86%、前期糖尿病 76%、血壓偏高 74%、血脂異常 66%；但 57% 出現低鐵蛋白，13% 需再接受腹內手術。",
-"refs": [
-"26544725"
-]
-}
-]
-},
-{
-"topic": "避孕",
-"items": [
-{
-"text": "CHOICE 世代研究：口服避孕藥、貼片或陰道環的失敗率每 100 人年 4.55，長效可逆避孕（LARC：子宮內避孕器、植入劑）僅 0.27（校正 HR 21.8）。",
-"refs": [
-"22621627"
-]
-},
-{
-"text": "使用口服藥、貼片或陰道環者，未滿 21 歲的非預期懷孕風險約為年長者的 2 倍；LARC 則不論年齡都同樣低。",
-"refs": [
-"22621627"
-]
-}
-]
-},
-{
-"topic": "青少年憂鬱症",
-"items": [
-{
-"text": "TADS：12–17 歲重度憂鬱症治療 12 週，反應率 fluoxetine＋CBT 71.0%、單用 fluoxetine 60.6%、單用 CBT 43.2%、安慰劑 34.8%；合併治療優於單一治療。",
-"refs": [
-"15315995"
-]
-},
-{
-"text": "收案時 29% 有臨床顯著自殺意念，四組都改善，合併治療降幅最大；439 人中 7 人（1.6%）自殺未遂，無自殺死亡。",
-"refs": [
-"15315995"
-]
-}
-]
-},
-{
-"topic": "HPV 疫苗",
-"items": [
-{
-"text": "瑞典全國登記（167 萬名 10–30 歲女性）：接種四價 HPV 疫苗者子宮頸侵襲癌累積發生率每 10 萬人 47 例，未接種 94 例；校正後發生率比 0.37。",
+"text": "Swedish nationwide registry (1.67 million girls and women aged 10–30): cumulative incidence of invasive cervical cancer was 47 per 100,000 with quadrivalent HPV vaccination vs 94 without; fully adjusted incidence rate ratio 0.37.",
 "refs": [
 "32997908"
 ]
 },
 {
-"text": "17 歲前接種者校正發生率比 0.12，17–30 歲接種者 0.47，越早接種保護越明顯。",
+"text": "Adjusted incidence rate ratio was 0.12 for vaccination before age 17 and 0.47 for vaccination at 17–30 years.",
 "refs": [
 "32997908"
 ]
@@ -166,16 +124,50 @@
 ]
 },
 {
-"topic": "神經性厭食症",
+"topic": "Adolescent bariatric surgery",
 "items": [
 {
-"text": "12–18 歲神經性厭食症，家庭治療（FBT）與青少年個別治療在治療結束時完全緩解率相近。",
+"text": "Teen-LABS: in adolescents with severe obesity (mean BMI 53), bariatric surgery reduced weight by a mean of 27% at 3 years; gastric bypass and sleeve gastrectomy had similar results.",
+"refs": [
+"26544725"
+]
+},
+{
+"text": "At 3 years, remission occurred for type 2 diabetes in 95%, abnormal kidney function in 86%, prediabetes in 76%, elevated BP in 74%, and dyslipidemia in 66%; however, 57% had low ferritin and 13% needed additional intra-abdominal procedures.",
+"refs": [
+"26544725"
+]
+}
+]
+},
+{
+"topic": "Adolescent depression",
+"items": [
+{
+"text": "TADS: in adolescents aged 12–17 with major depression treated for 12 weeks, response rates were 71.0% with fluoxetine + CBT, 60.6% fluoxetine alone, 43.2% CBT alone, and 34.8% placebo; combination therapy was superior to either alone.",
+"refs": [
+"15315995"
+]
+},
+{
+"text": "Clinically significant suicidal thinking (29% at baseline) improved in all four groups, most with combination therapy; 7 of 439 (1.6%) attempted suicide, with no completed suicides.",
+"refs": [
+"15315995"
+]
+}
+]
+},
+{
+"topic": "Anorexia nervosa",
+"items": [
+{
+"text": "Anorexia nervosa aged 12–18: family-based treatment (FBT) and adolescent-focused individual therapy had similar full remission rates at end of treatment.",
 "refs": [
 "20921118"
 ]
 },
 {
-"text": "追蹤 6 個月與 12 個月時，FBT 的完全緩解率顯著較高。",
+"text": "At 6- and 12-month follow-up, FBT had significantly higher full remission rates.",
 "refs": [
 "20921118"
 ]
@@ -188,18 +180,19 @@
 "id": "allergy",
 "zh": "小兒過敏免疫",
 "name": "Pediatric Allergy and Immunology",
+"short": "Allergy/Immunology",
 "topics": [
 {
-"topic": "食物過敏預防",
+"topic": "Food allergy prevention",
 "items": [
 {
-"text": "LEAP 試驗：花生過敏高風險嬰兒（皮膚測試陰性組）早期規律吃花生，5 歲時花生過敏 1.9%，避免組 13.7%。",
+"text": "LEAP: in high-risk infants (skin-prick negative cohort), early regular peanut consumption reduced peanut allergy at 5 years to 1.9% vs 13.7% with avoidance.",
 "refs": [
 "25705822"
 ]
 },
 {
-"text": "皮膚測試已陽性的嬰兒同樣受益（10.6% 對 35.3%），兩組嚴重不良事件沒有差異。",
+"text": "Infants already skin-prick positive also benefited (10.6% vs 35.3%); serious adverse events did not differ between groups.",
 "refs": [
 "25705822"
 ]
@@ -207,16 +200,16 @@
 ]
 },
 {
-"topic": "全身性過敏反應",
+"topic": "Anaphylaxis",
 "items": [
 {
-"text": "Epinephrine 是單相或雙相 anaphylaxis 的第一線藥物。",
+"text": "Epinephrine is the first-line treatment for uniphasic or biphasic anaphylaxis.",
 "refs": [
 "32001253"
 ]
 },
 {
-"text": "嚴重 anaphylaxis 或需要重複注射 epinephrine 是雙相反應的危險因子；抗組織胺和／或類固醇無法可靠預防雙相反應。",
+"text": "Severe anaphylaxis or needing repeated epinephrine doses are risk factors for biphasic reactions; antihistamines and/or glucocorticoids do not reliably prevent biphasic anaphylaxis.",
 "refs": [
 "32001253"
 ]
@@ -224,10 +217,10 @@
 ]
 },
 {
-"topic": "食物口服免疫治療",
+"topic": "Food oral immunotherapy",
 "items": [
 {
-"text": "PALISADE：4–17 歲花生過敏者接受 AR101 口服免疫治療，67.2% 能耐受 ≥600 mg 花生蛋白（安慰劑 4.0%），但治療期間超過 95% 受試者有不良事件。",
+"text": "PALISADE: in peanut-allergic patients aged 4–17, AR101 oral immunotherapy allowed 67.2% to tolerate ≥600 mg peanut protein (placebo 4.0%), but >95% had adverse events during treatment.",
 "refs": [
 "30449234"
 ]
@@ -235,10 +228,10 @@
 ]
 },
 {
-"topic": "先天免疫缺陷",
+"topic": "Inborn errors of immunity",
 "items": [
 {
-"text": "IUIS 2022 分類新增 55 個單基因缺陷與 1 個自體抗體造成的表型模擬，先天免疫缺陷總數達 485 種。",
+"text": "IUIS 2022 classification added 55 monogenic defects and 1 autoantibody-mediated phenocopy, bringing inborn errors of immunity to 485.",
 "refs": [
 "35748970"
 ]
@@ -246,16 +239,16 @@
 ]
 },
 {
-"topic": "嚴重複合型免疫缺乏",
+"topic": "Severe combined immunodeficiency",
 "items": [
 {
-"text": "美國 11 個新生兒 SCID 篩檢計畫：典型、漏型 SCID 與 Omenn 症候群約每 58,000 名嬰兒 1 例；整體存活 87%，接受移植、酵素或基因治療者 92%。",
+"text": "Eleven US newborn SCID screening programs: typical SCID, leaky SCID, and Omenn syndrome occurred in about 1 in 58,000 infants; overall survival 87%, and 92% among those receiving transplant, enzyme replacement, or gene therapy.",
 "refs": [
 "25138334"
 ]
 },
 {
-"text": "篩檢陽性者的處置包括免疫球蛋白輸注、預防性抗生素，以及避免接種活性疫苗。",
+"text": "Management of screen-positive infants includes immunoglobulin replacement, prophylactic antibiotics, and avoidance of live vaccines.",
 "refs": [
 "25138334"
 ]
@@ -263,16 +256,16 @@
 ]
 },
 {
-"topic": "青黴素過敏標籤",
+"topic": "Penicillin allergy labels",
 "items": [
 {
-"text": "818 名疑似 amoxicillin 過敏（良性皮疹）的兒童接受分級口服激發試驗，94.1% 可耐受；2.1% 出現輕微立即反應、3.8% 出現非立即反應。",
+"text": "818 children with suspected amoxicillin allergy (benign rash) underwent graded oral challenge: 94.1% tolerated it; 2.1% had mild immediate and 3.8% non-immediate reactions.",
 "refs": [
 "27043788"
 ]
 },
 {
-"text": "分級口服激發試驗的特異度與陽性預測值皆為 100%，可用於低風險兒童除去不必要的青黴素過敏標籤。",
+"text": "The graded oral challenge had 100% specificity and positive predictive value and can be used to remove unnecessary penicillin allergy labels in low-risk children.",
 "refs": [
 "27043788"
 ]
@@ -280,50 +273,28 @@
 ]
 },
 {
-"topic": "花生經皮免疫治療",
+"topic": "Peanut epicutaneous immunotherapy",
 "items": [
 {
-"text": "PEPITES：4–11 歲花生過敏兒童使用花生貼片 12 個月，反應者 35.3%，安慰劑 13.6%；差異顯著，但未達事先設定的信賴區間下限標準。",
+"text": "PEPITES: in peanut-allergic children aged 4–11, a 12-month peanut patch produced 35.3% responders vs 13.6% with placebo; significant, but the prespecified lower confidence bound was not met.",
 "refs": [
 "30794314"
 ]
 },
 {
-"text": "不良事件以貼片部位反應為主（95.4% 對 89%），停藥率相近（10.5% 對 9.3%）。",
+"text": "Adverse events were mainly application-site reactions (95.4% vs 89%); discontinuation rates were similar (10.5% vs 9.3%).",
 "refs": [
 "30794314"
 ]
-}
-]
 },
 {
-"topic": "多重食物過敏",
-"items": [
-{
-"text": "OUtMATCH：1–17 歲、對花生及至少另兩種食物過敏者，omalizumab 皮下注射 16–20 週後，67% 能吃下 ≥600 mg 花生蛋白而無限制性症狀，安慰劑組 7%。",
-"refs": [
-"38407394"
-]
-},
-{
-"text": "其他食物結果一致：腰果 41% 對 3%、牛奶 66% 對 10%、蛋 67% 對 0%；兩組安全性指標沒有差異。",
-"refs": [
-"38407394"
-]
-}
-]
-},
-{
-"topic": "花生經皮免疫治療",
-"items": [
-{
-"text": "EPITOPE：1–3 歲花生過敏幼兒每天貼花生貼片 12 個月，達到治療反應（引發劑量提高）67.0%，安慰劑 33.5%。",
+"text": "EPITOPE: in peanut-allergic toddlers aged 1–3, a daily peanut patch for 12 months achieved treatment response (higher eliciting dose) in 67.0% vs 33.5% with placebo.",
 "refs": [
 "37163622"
 ]
 },
 {
-"text": "貼片組嚴重不良事件 8.6%（安慰劑 2.5%），過敏性休克 7.8%（3.4%）；與治療相關的過敏性休克 1.6%。",
+"text": "Serious adverse events 8.6% vs 2.5% and anaphylaxis 7.8% vs 3.4% with the patch; treatment-related anaphylaxis 1.6%.",
 "refs": [
 "37163622"
 ]
@@ -331,16 +302,33 @@
 ]
 },
 {
-"topic": "嗜酸性食道炎",
+"topic": "Multiple food allergies",
 "items": [
 {
-"text": "12 歲以上嗜酸性食道炎，dupilumab 300 mg 每週皮下注射 24 週，組織學緩解約 60%，安慰劑 5–6%。",
+"text": "OUtMATCH: in patients aged 1–17 allergic to peanut and ≥2 other foods, 16–20 weeks of subcutaneous omalizumab allowed 67% to ingest ≥600 mg peanut protein without dose-limiting symptoms vs 7% with placebo.",
+"refs": [
+"38407394"
+]
+},
+{
+"text": "Results were consistent for other foods: cashew 41% vs 3%, milk 66% vs 10%, egg 67% vs 0%; safety end points did not differ.",
+"refs": [
+"38407394"
+]
+}
+]
+},
+{
+"topic": "Eosinophilic esophagitis",
+"items": [
+{
+"text": "Eosinophilic esophagitis (≥12 years): weekly subcutaneous dupilumab 300 mg for 24 weeks gave histologic remission in about 60% vs 5–6% with placebo.",
 "refs": [
 "36546624"
 ]
 },
 {
-"text": "每週給藥可改善吞嚥困難症狀分數；每 2 週給藥組織學緩解相近，但症狀未改善。",
+"text": "Weekly dosing improved dysphagia symptom scores; every-2-week dosing gave similar histologic remission but no symptom improvement.",
 "refs": [
 "36546624"
 ]
@@ -348,16 +336,16 @@
 ]
 },
 {
-"topic": "蛋過敏口服免疫治療",
+"topic": "Egg oral immunotherapy",
 "items": [
 {
-"text": "5–11 歲蛋過敏兒童口服免疫治療 22 個月後 75% 達到減敏（安慰劑 10 個月時 0%）。",
+"text": "Egg-allergic children aged 5–11: after 22 months of oral immunotherapy, 75% were desensitized (0% on placebo at 10 months).",
 "refs": [
 "22808958"
 ]
 },
 {
-"text": "停藥後再挑戰，24 個月時 28% 達到持續無反應，這些孩子到 30、36 個月都能正常吃蛋。",
+"text": "After stopping therapy, 28% had sustained unresponsiveness at 24 months, and all of them were eating egg at 30 and 36 months.",
 "refs": [
 "22808958"
 ]
@@ -370,30 +358,31 @@
 "id": "cardiology",
 "zh": "小兒心臟",
 "name": "Pediatric Cardiology",
+"short": "Cardiology",
 "topics": [
 {
-"topic": "川崎病",
+"topic": "Kawasaki disease",
 "items": [
 {
-"text": "川崎病是兒童急性血管炎，未治療者約 25% 發生冠狀動脈瘤，是已開發國家兒童後天性心臟病的主因。",
+"text": "Kawasaki disease is an acute pediatric vasculitis; about 25% of untreated patients develop coronary aneurysms, and it is the leading cause of acquired heart disease in children in developed countries.",
 "refs": [
 "28356445"
 ]
 },
 {
-"text": "典型臨床條件不完全時，AHA 2017 更新的流程以補充資料（實驗室與心臟超音波）協助診斷不完全型川崎病。",
+"text": "When classic criteria are incomplete, the AHA 2017 algorithm uses supplemental laboratory and echocardiographic findings to diagnose incomplete Kawasaki disease.",
 "refs": [
 "28356445"
 ]
 },
 {
-"text": "IVIG 是初始治療主軸；約 10–20% 病人對初次 IVIG 無反應，需追加治療。",
+"text": "IVIG is the mainstay of initial therapy; about 10–20% do not respond to the first IVIG dose and need additional treatment.",
 "refs": [
 "28356445"
 ]
 },
 {
-"text": "長期追蹤依冠狀動脈最大內徑 Z 分數做風險分層；有冠狀動脈瘤者需終身、不中斷的心臟科追蹤。",
+"text": "Long-term follow-up is risk-stratified by the maximal coronary artery Z score; patients with aneurysms need lifelong, uninterrupted cardiology follow-up.",
 "refs": [
 "28356445"
 ]
@@ -401,16 +390,16 @@
 ]
 },
 {
-"topic": "感染性心內膜炎預防",
+"topic": "Infective endocarditis prophylaxis",
 "items": [
 {
-"text": "AHA 2021 維持 2007 年建議：預防性抗生素只用於發生不良結果風險最高的族群，並強調所有人都需良好口腔衛生與定期牙科照護。",
+"text": "AHA 2021 retains the 2007 recommendations: antibiotic prophylaxis only for those at highest risk of adverse outcomes, with emphasis on good oral hygiene and regular dental care for everyone.",
 "refs": [
 "33853363"
 ]
 },
 {
-"text": "2007 年縮減預防適應症後，並無證據顯示草綠色鏈球菌心內膜炎的發生率、併發症或死亡率上升。",
+"text": "Since prophylaxis indications were narrowed in 2007, there is no evidence of increased incidence, morbidity, or mortality of viridans group streptococcal endocarditis.",
 "refs": [
 "33853363"
 ]
@@ -418,10 +407,10 @@
 ]
 },
 {
-"topic": "急性風濕熱",
+"topic": "Acute rheumatic fever",
 "items": [
 {
-"text": "2015 年修訂的 Jones criteria 依族群風險區分診斷條件，並把 Doppler 心臟超音波發現的心臟侵犯（含亞臨床心臟炎）納入主要條件。",
+"text": "The 2015 revised Jones criteria differentiate diagnostic criteria by population risk and include Doppler echocardiographic carditis (including subclinical carditis) as a major criterion.",
 "refs": [
 "25908771"
 ]
@@ -429,10 +418,10 @@
 ]
 },
 {
-"topic": "心肌炎",
+"topic": "Myocarditis",
 "items": [
 {
-"text": "兒童心肌炎表現從輕微症狀到心衰竭、致命性心律不整或心因性休克都有；心內膜心肌切片具侵入性且敏感度低，心臟磁振造影已成為重要的診斷工具。",
+"text": "Pediatric myocarditis ranges from mild symptoms to heart failure, fatal arrhythmia, or cardiogenic shock; endomyocardial biopsy is invasive with low sensitivity, and cardiac MRI has become an important diagnostic tool.",
 "refs": [
 "34229446"
 ]
@@ -440,16 +429,16 @@
 ]
 },
 {
-"topic": "新生兒重大先天性心臟病篩檢",
+"topic": "Newborn critical CHD screening",
 "items": [
 {
-"text": "2020 年更新的脈搏血氧篩檢：上肢與下肢血氧都需 ≥95%（原為任一）才算通過。",
+"text": "2020 updated pulse-oximetry screening: oxygen saturation must be ≥95% in both the upper and lower extremity (previously either) to pass.",
 "refs": [
 "32499387"
 ]
 },
 {
-"text": "初次結果既未通過也未失敗者，只需重測 1 次（原為 2 次）。",
+"text": "An initial result that neither passes nor fails needs only 1 repeat screen (previously 2).",
 "refs": [
 "32499387"
 ]
@@ -457,22 +446,22 @@
 ]
 },
 {
-"topic": "Fontan 循環",
+"topic": "Fontan circulation",
 "items": [
 {
-"text": "AHA 2019：Fontan 手術病人預估 30 年存活率 >80%，全球約 7 萬人，20 年內預計倍增。",
+"text": "AHA 2019: estimated 30-year survival after the Fontan operation is >80%; about 70,000 patients worldwide, expected to double within 20 years.",
 "refs": [
 "31256636"
 ]
 },
 {
-"text": "缺乏肺下心室造成體靜脈壓慢性升高與心輸出量下降；併發症包括循環衰竭、心室功能不全、房室瓣逆流、心律不整、蛋白流失性腸病與塑型性支氣管炎。",
+"text": "Absence of a subpulmonary ventricle causes chronically elevated systemic venous pressure and reduced cardiac output; complications include circulatory failure, ventricular dysfunction, AV valve regurgitation, arrhythmia, protein-losing enteropathy, and plastic bronchitis.",
 "refs": [
 "31256636"
 ]
 },
 {
-"text": "肝纖維化與腎功能異常常見且可能隨時間惡化；認知、神經心理與行為問題的盛行率也很高。",
+"text": "Liver fibrosis and renal dysfunction are common and may progress over time; cognitive, neuropsychological, and behavioral problems are also highly prevalent.",
 "refs": [
 "31256636"
 ]
@@ -480,16 +469,16 @@
 ]
 },
 {
-"topic": "嬰兒上心室頻脈",
+"topic": "Infant supraventricular tachycardia",
 "items": [
 {
-"text": "SAMIS：<4 個月、非 WPW 的上心室頻脈嬰兒，digoxin 與 propranolol 的復發率沒有顯著差異（19% 對 31%）。",
+"text": "SAMIS: in infants <4 months with non-WPW supraventricular tachycardia, recurrence did not differ significantly between digoxin and propranolol (19% vs 31%).",
 "refs": [
 "22962431"
 ]
 },
 {
-"text": "治療 110 天後兩組都沒有首次復發；6 個月無復發率 79% 對 67%。",
+"text": "No first recurrences occurred after 110 days of treatment; 6-month recurrence-free rates were 79% vs 67%.",
 "refs": [
 "22962431"
 ]
@@ -497,16 +486,16 @@
 ]
 },
 {
-"topic": "家族性高膽固醇血症",
+"topic": "Familial hypercholesterolemia",
 "items": [
 {
-"text": "EAS 2015 共識：兒童 LDL-C ≥190 mg/dL，或 ≥160 mg/dL 合併早發冠心病家族史或父母高膽固醇，即符合表型診斷；父母帶有基因缺陷時，切點為 ≥130 mg/dL。",
+"text": "EAS 2015 consensus: phenotypic diagnosis in children is LDL-C ≥190 mg/dL, or ≥160 mg/dL with a family history of premature CHD or parental hypercholesterolemia; with a parental genetic defect the cutoff is ≥130 mg/dL.",
 "refs": [
 "26009596"
 ]
 },
 {
-"text": "建議以表型加基因的家族串聯篩檢，兒童從 5 歲開始檢測；異型合子 FH 以健康生活型態加 statin（8–10 歲起）為治療基礎，>10 歲目標 LDL-C <130 mg/dL。",
+"text": "Phenotypic plus genetic cascade screening is recommended, testing children from age 5; heterozygous FH treatment is based on healthy lifestyle plus a statin (from age 8–10), with an LDL-C target <130 mg/dL after age 10.",
 "refs": [
 "26009596"
 ]
@@ -514,16 +503,16 @@
 ]
 },
 {
-"topic": "馬凡症候群",
+"topic": "Marfan syndrome",
 "items": [
 {
-"text": "6 個月–25 歲、主動脈根部 z 值 >3 的馬凡症候群，losartan 與 atenolol 3 年內主動脈根部擴張速率沒有顯著差異，兩組 z 值都下降。",
+"text": "Marfan syndrome aged 6 months–25 years with aortic-root z score >3: losartan and atenolol did not differ significantly in the rate of aortic-root dilatation over 3 years; z scores declined in both groups.",
 "refs": [
 "25405392"
 ]
 },
 {
-"text": "兩組 3 年內主動脈根部手術、剝離、死亡的比例也沒有差異。",
+"text": "Rates of aortic-root surgery, dissection, and death over 3 years also did not differ.",
 "refs": [
 "25405392"
 ]
@@ -531,16 +520,16 @@
 ]
 },
 {
-"topic": "單心室 Norwood 手術",
+"topic": "Single ventricle: Norwood procedure",
 "items": [
 {
-"text": "SVR 試驗：Norwood 手術使用右心室–肺動脈分流（RVPA），12 個月無移植存活 74%，改良 BT 分流 64%。",
+"text": "SVR trial: in the Norwood procedure, a right ventricle–pulmonary artery (RVPA) shunt gave 12-month transplant-free survival of 74% vs 64% with a modified BT shunt.",
 "refs": [
 "20505177"
 ]
 },
 {
-"text": "RVPA 分流的非預期介入與併發症較多；12 個月之後兩組無移植存活沒有顯著差異。",
+"text": "The RVPA shunt had more unintended interventions and complications; after 12 months, transplant-free survival did not differ significantly.",
 "refs": [
 "20505177"
 ]
@@ -553,18 +542,19 @@
 "id": "abuse",
 "zh": "兒童虐待",
 "name": "Child Abuse Pediatrics",
+"short": "Child Abuse",
 "topics": [
 {
-"topic": "身體虐待評估",
+"topic": "Physical abuse evaluation",
 "items": [
 {
-"text": "AAP 2015：小兒科醫師在辨識可疑傷害、向兒保單位通報、支持受影響家庭與協調照護上扮演關鍵角色。",
+"text": "AAP 2015: pediatricians play a key role in recognizing suspicious injuries, reporting to child protective services, supporting affected families, and coordinating care.",
 "refs": [
 "25917988"
 ]
 },
 {
-"text": "<2 歲疑似身體虐待的兒童，應做全身骨骼 X 光檢查（skeletal survey）。",
+"text": "Children <2 years with suspected physical abuse should have a skeletal survey.",
 "refs": [
 "25917988"
 ],
@@ -573,22 +563,22 @@
 ]
 },
 {
-"topic": "警示性傷害",
+"topic": "Sentinel injuries",
 "items": [
 {
-"text": "確定受虐的嬰兒中 27.5% 先前有警示性傷害（sentinel injury），未受虐的對照組為 0%。",
+"text": "27.5% of infants with confirmed abuse had a prior sentinel injury vs 0% of non-abused controls.",
 "refs": [
 "23478861"
 ]
 },
 {
-"text": "警示性傷害以瘀青最常見（80%），其次為口內傷（11%）；66% 發生在 3 個月大前，95% 在 7 個月大以前。",
+"text": "Bruising was the most common sentinel injury (80%), followed by intraoral injury (11%); 66% occurred before 3 months and 95% before 7 months of age.",
 "refs": [
 "23478861"
 ]
 },
 {
-"text": "41.9% 的個案中醫療人員曾察覺這些傷害；及早辨識並介入可能預防許多虐待。",
+"text": "In 41.9% of cases, medical providers were aware of the injury; early recognition and intervention could prevent much abuse.",
 "refs": [
 "23478861"
 ]
@@ -596,16 +586,16 @@
 ]
 },
 {
-"topic": "虐待性頭部外傷",
+"topic": "Abusive head trauma",
 "items": [
 {
-"text": "AHT 是 2 歲以下兒童致命頭部傷害的首要原因，診斷需結合病史、身體檢查、影像與檢驗。",
+"text": "AHT is the leading cause of fatal head injury in children <2 years; diagnosis integrates history, examination, imaging, and laboratory findings.",
 "refs": [
 "29796797"
 ]
 },
 {
-"text": "沒有可靠證據顯示靜脈竇血栓、缺氧缺血、腰椎穿刺或嗆咳嘔吐會造成 AHT 的傷害組合；出生時無症狀的硬腦膜下出血也不會在出生很久後再出血而突然倒下。",
+"text": "There is no reliable evidence that venous sinus thrombosis, hypoxic-ischemic injury, lumbar puncture, or choking/vomiting causes the AHT injury constellation; asymptomatic birth-related subdural hemorrhage does not rebleed long after birth to cause sudden collapse.",
 "refs": [
 "29796797"
 ]
@@ -613,16 +603,16 @@
 ]
 },
 {
-"topic": "瘀青評估",
+"topic": "Bruising evaluation",
 "items": [
 {
-"text": "TEN-4-FACESp：4 歲以下兒童若在軀幹、耳朵、頸部、繫帶、下顎角、臉頰肉、眼瞼或結膜下有瘀青，或 4.99 個月以下嬰兒有任何瘀青，或有圖樣性瘀青，就有受虐風險。",
+"text": "TEN-4-FACESp: children <4 years with bruising of the torso, ear, neck, frenulum, angle of jaw, cheek, eyelid, or subconjunctiva, any bruising in infants ≤4.99 months, or patterned bruising are at risk for abuse.",
 "refs": [
 "33852003"
 ]
 },
 {
-"text": "此規則區分虐待與非虐待外傷的敏感度 95.6%、特異度 87.1%；任一項陽性都應進一步評估。",
+"text": "The rule distinguished abuse from non-abusive trauma with 95.6% sensitivity and 87.1% specificity; any positive component warrants further evaluation.",
 "refs": [
 "33852003"
 ]
@@ -630,16 +620,16 @@
 ]
 },
 {
-"topic": "受虐兒的同住手足",
+"topic": "Contacts of abused children",
 "items": [
 {
-"text": "受虐兒的 <24 個月同住手足或家中幼兒，骨骼 X 光檢查發現 11.9% 有虐待性骨折，且身體檢查都沒有異常；雙胞胎風險更高（OR 20.1）。",
+"text": "Skeletal surveys of household contacts <24 months of abused children found abusive fractures in 11.9%, all with normal physical examinations; twins were at higher risk (OR 20.1).",
 "refs": [
 "22778300"
 ]
 },
 {
-"text": "不論身體檢查結果如何，受虐兒家中 <24 個月的接觸者都應做骨骼 X 光檢查。",
+"text": "Household contacts <24 months of abused children should have a skeletal survey regardless of examination findings.",
 "refs": [
 "22778300"
 ]
@@ -647,16 +637,16 @@
 ]
 },
 {
-"topic": "性虐待評估",
+"topic": "Sexual abuse evaluation",
 "items": [
 {
-"text": "多數遭受性虐待的兒童沒有生殖器或肛門傷痕，非急性期檢查尤其如此：非急性期只有 2.2% 有診斷性發現，急性期檢查為 21.4%。",
+"text": "Most sexually abused children have no anogenital injury, especially on non-acute examination: diagnostic findings in only 2.2% of non-acute vs 21.4% of acute examinations.",
 "refs": [
 "29294380"
 ]
 },
 {
-"text": "2018 更新涵蓋檢查紀錄、性傳染病檢測、兒童 HPV 與單純皰疹病灶的判讀，以及身體檢查發現的判讀。",
+"text": "The 2018 update covers documentation, STI testing, interpretation of HPV and herpes simplex lesions in children, and interpretation of physical findings.",
 "refs": [
 "29294380"
 ]
@@ -664,16 +654,16 @@
 ]
 },
 {
-"topic": "腹部隱匿傷害篩檢",
+"topic": "Occult abdominal injury screening",
 "items": [
 {
-"text": "疑似身體虐待的 5 歲以下兒童，AST 或 ALT >80 IU/L 偵測腹部傷害的敏感度 77%、特異度 82%；腹部傷害占 3.2%。",
+"text": "In children <5 years evaluated for physical abuse, AST or ALT >80 IU/L detected abdominal injury with 77% sensitivity and 82% specificity; abdominal injury was present in 3.2%.",
 "refs": [
 "19620197"
 ]
 },
 {
-"text": "轉胺酶升高的腹部傷害中 26% 沒有腹部瘀青、壓痛或腫脹；作者建議 AST 或 ALT >80 或有腹部徵象時考慮腹部影像。",
+"text": "26% of abdominal injuries with elevated transaminases had no abdominal bruising, tenderness, or distention; the authors recommend abdominal imaging if AST or ALT >80 or abdominal signs are present.",
 "refs": [
 "19620197"
 ]
@@ -681,16 +671,16 @@
 ]
 },
 {
-"topic": "虐待性頭部外傷預測規則",
+"topic": "Abusive head trauma prediction rule",
 "items": [
 {
-"text": "PediBIRN 4 變項規則（3 歲以下、入住 PICU 的頭部外傷）：入院前呼吸窘迫；軀幹、耳或頸部瘀青；雙側或半球間硬腦膜下出血；顱骨骨折（單側、無分離、線性頂骨骨折除外）。",
+"text": "PediBIRN 4-variable rule (children <3 years in the PICU with head injury): acute respiratory compromise before admission; bruising of the torso, ears, or neck; bilateral or interhemispheric subdural hemorrhage; any skull fracture other than an isolated unilateral nondiastatic linear parietal fracture.",
 "refs": [
 "25404722"
 ]
 },
 {
-"text": "驗證研究中此規則敏感度 0.96、特異度 0.46、陰性預測值 0.93，屬於篩檢工具。",
+"text": "In validation the rule had sensitivity 0.96, specificity 0.46, and NPV 0.93, making it a screening tool.",
 "refs": [
 "25404722"
 ]
@@ -698,16 +688,16 @@
 ]
 },
 {
-"topic": "骨折型態與虐待",
+"topic": "Fracture patterns and abuse",
 "items": [
 {
-"text": "系統性回顧：排除重大外傷後，肋骨骨折是虐待機率最高的骨折（0.71）；肱骨骨折約 0.48–0.54，股骨 0.28–0.43，顱骨 0.30。",
+"text": "Systematic review: once major trauma is excluded, rib fractures carry the highest probability of abuse (0.71); humerus about 0.48–0.54, femur 0.28–0.43, skull 0.30.",
 "refs": [
 "18832412"
 ]
 },
 {
-"text": "虐待造成的骨折多見於 3 歲以下，多發性骨折較常見；肱骨髁上骨折較不像虐待，股骨骨折需考慮孩子的發展階段。",
+"text": "Abusive fractures are most common in children <3 years and are more often multiple; supracondylar humeral fractures are less likely inflicted, and developmental stage is key for femoral fractures.",
 "refs": [
 "18832412"
 ]
@@ -715,10 +705,10 @@
 ]
 },
 {
-"topic": "虐待性腦傷的臨床特徵",
+"topic": "Clinical features of inflicted brain injury",
 "items": [
 {
-"text": "系統性回顧（14 篇、1655 名兒童）：有顱內傷害的兒童，呼吸暫停（PPV 93%）與視網膜出血（PPV 71%）最能預測虐待性腦傷；癲癇與長骨骨折沒有鑑別力。",
+"text": "Systematic review (14 studies, 1655 children): in children with intracranial injury, apnea (PPV 93%) and retinal hemorrhage (PPV 71%) best predicted inflicted brain injury; seizures and long-bone fractures were not discriminatory.",
 "refs": [
 "19531526"
 ]
@@ -731,24 +721,25 @@
 "id": "critical",
 "zh": "小兒重症",
 "name": "Pediatric Critical Care Medicine",
+"short": "Critical Care",
 "topics": [
 {
-"topic": "敗血症定義",
+"topic": "Sepsis definition",
 "items": [
 {
-"text": "Phoenix 標準（2024）：疑似感染的兒童 Phoenix Sepsis Score ≥2 分即為 sepsis，代表呼吸、心血管、凝血和／或神經系統可能致命的功能障礙；不再使用 SIRS 與「severe sepsis」。",
+"text": "Phoenix criteria (2024): sepsis is a Phoenix Sepsis Score ≥2 in a child with suspected infection, indicating potentially life-threatening respiratory, cardiovascular, coagulation, and/or neurologic dysfunction; SIRS and 'severe sepsis' are no longer used.",
 "refs": [
 "38245889"
 ]
 },
 {
-"text": "符合 sepsis 者院內死亡率在高資源地區 7.1%、低資源地區 28.5%，為未符合者的 8 倍以上。",
+"text": "In-hospital mortality for those meeting sepsis criteria was 7.1% in higher-resource and 28.5% in lower-resource settings, more than 8 times that of children not meeting criteria.",
 "refs": [
 "38245889"
 ]
 },
 {
-"text": "Septic shock 定義為 sepsis 加上至少 1 分心血管分數（依年齡嚴重低血壓、乳酸 >5 mmol/L 或需要血管活性藥物）。",
+"text": "Septic shock is sepsis with ≥1 cardiovascular point (severe hypotension for age, lactate >5 mmol/L, or need for vasoactive medication).",
 "refs": [
 "38245889"
 ]
@@ -756,16 +747,16 @@
 ]
 },
 {
-"topic": "敗血性休克處置",
+"topic": "Septic shock management",
 "items": [
 {
-"text": "SSC 2020 兒童指引共 77 項聲明，其中強建議 6 項、弱建議 52 項、最佳實務聲明 9 項，多數證據品質偏低。",
+"text": "SSC 2020 pediatric guidelines contain 77 statements: 6 strong recommendations, 52 weak recommendations, and 9 best-practice statements; most evidence is of low quality.",
 "refs": [
 "32032273"
 ]
 },
 {
-"text": "疑似敗血性休克的兒童應在辨識後 1 小時內給予抗生素。",
+"text": "Children with suspected septic shock should receive antibiotics within 1 hour of recognition.",
 "refs": [
 "32032273"
 ],
@@ -774,10 +765,10 @@
 ]
 },
 {
-"topic": "兒童急性呼吸窘迫症候群",
+"topic": "Pediatric ARDS",
 "items": [
 {
-"text": "PALICC-2（2023）共 146 項建議與聲明（34 項臨床建議、112 項共識聲明），涵蓋 PARDS 定義、呼吸器與非侵襲性支持、體外循環支持等 11 個主題。",
+"text": "PALICC-2 (2023) has 146 recommendations and statements (34 clinical recommendations, 112 consensus statements) across 11 topics including PARDS definition, ventilatory and noninvasive support, and ECMO.",
 "refs": [
 "36661420"
 ]
@@ -785,21 +776,27 @@
 ]
 },
 {
-"topic": "心跳停止後照護",
+"topic": "Post-cardiac arrest care",
 "items": [
 {
-"text": "THAPCA：院外心跳停止後昏迷的兒童，治療性低溫與控制常溫相比，12 個月良好神經功能存活（20% 對 12%）與 1 年存活都沒有顯著差異。",
+"text": "THAPCA: in comatose children after out-of-hospital cardiac arrest, therapeutic hypothermia vs normothermia did not significantly change 12-month survival with good neurobehavioral outcome (20% vs 12%) or 1-year survival.",
 "refs": [
 "25913022"
+]
+},
+{
+"text": "THAPCA in-hospital arrest trial: in comatose children, hypothermia vs normothermia did not change 12-month survival with good neurobehavioral outcome (36% vs 39%) or 1-year survival (49% vs 46%); the trial was stopped for futility.",
+"refs": [
+"28118559"
 ]
 }
 ]
 },
 {
-"topic": "重度頭部外傷",
+"topic": "Severe traumatic brain injury",
 "items": [
 {
-"text": "兒童重度 TBI 指引第三版共 22 項建議，9 項為新增或修訂，沒有 level I 證據；新增神經影像、高滲透壓治療、止痛鎮靜、癲癇預防、體溫控制與營養等建議。",
+"text": "The third edition severe pediatric TBI guidelines have 22 recommendations, 9 new or revised, with no level I evidence; new topics include neuroimaging, hyperosmolar therapy, analgesia/sedation, seizure prophylaxis, temperature control, and nutrition.",
 "refs": [
 "30830016"
 ]
@@ -807,10 +804,10 @@
 ]
 },
 {
-"topic": "輸血",
+"topic": "Transfusion",
 "items": [
 {
-"text": "TRIPICU：病情穩定的 PICU 病人採限制性輸血（Hb 7 g/dL），輸血量少 44%，新發或惡化的多重器官衰竭（12%）與自由輸血組相當。",
+"text": "TRIPICU: in stable PICU patients, a restrictive transfusion threshold (Hb 7 g/dL) reduced transfusions by 44% with new or progressive multiple organ dysfunction (12%) similar to a liberal strategy.",
 "refs": [
 "17442904"
 ],
@@ -819,10 +816,10 @@
 ]
 },
 {
-"topic": "輸液復甦",
+"topic": "Fluid resuscitation",
 "items": [
 {
-"text": "FEAST：非洲嚴重發燒且灌流不良的兒童，給予輸液 bolus 反而使 48 小時死亡率上升（約 10.5% 對 7.3%）。",
+"text": "FEAST: in African children with severe febrile illness and impaired perfusion, fluid boluses increased 48-hour mortality (about 10.5% vs 7.3%).",
 "refs": [
 "21615299"
 ]
@@ -830,10 +827,10 @@
 ]
 },
 {
-"topic": "氧氣目標",
+"topic": "Oxygen targets",
 "items": [
 {
-"text": "Oxy-PICU：急診入住 PICU、插管且需氧氣的兒童，採保守氧合目標（SpO₂ 88–92%）比寬鬆目標（>94%）在 30 天內的器官支持時間或死亡顯著較少（校正 OR 0.84）。",
+"text": "Oxy-PICU: in children admitted to the PICU from the ED who were intubated and receiving oxygen, a conservative oxygenation target (SpO₂ 88–92%) vs liberal (>94%) significantly reduced duration of organ support or death within 30 days (adjusted OR 0.84).",
 "refs": [
 "38048787"
 ],
@@ -842,16 +839,16 @@
 ]
 },
 {
-"topic": "鎮靜",
+"topic": "Sedation",
 "items": [
 {
-"text": "RESTORE：急性呼吸衰竭插管兒童採護理師執行的目標導向鎮靜流程，呼吸器使用天數與常規照護相同（中位數皆 6.5 天）。",
+"text": "RESTORE: in intubated children with acute respiratory failure, a nurse-implemented goal-directed sedation protocol did not change duration of mechanical ventilation (median 6.5 days in both).",
 "refs": [
 "25602358"
 ]
 },
 {
-"text": "流程組鴉片類使用天數較少、使用的鎮靜藥類別較少，插管期間較常清醒平靜；但拔管後喘鳴略多（7% 對 4%）。",
+"text": "The protocol group had fewer days of opioid exposure, fewer sedative classes, and was more often awake and calm while intubated, but had slightly more post-extubation stridor (7% vs 4%).",
 "refs": [
 "25602358"
 ]
@@ -859,27 +856,16 @@
 ]
 },
 {
-"topic": "心跳停止後照護",
+"topic": "Glycemic control in critical illness",
 "items": [
 {
-"text": "THAPCA 院內心跳停止試驗：昏迷兒童治療性低溫與常溫相比，12 個月良好神經行為存活（36% 對 39%）與 1 年存活（49% 對 46%）都沒有差異，試驗因無效而提前終止。",
-"refs": [
-"28118559"
-]
-}
-]
-},
-{
-"topic": "重症血糖控制",
-"items": [
-{
-"text": "CHiP：PICU 需呼吸器與升壓劑的兒童，嚴格血糖控制（72–126 mg/dL）與一般控制（<216 mg/dL）相比，30 天內存活且不需呼吸器的天數沒有差異。",
+"text": "CHiP: in PICU children on mechanical ventilation and vasoactive drugs, tight glucose control (72–126 mg/dL) vs conventional (<216 mg/dL) did not change days alive and free from mechanical ventilation at 30 days.",
 "refs": [
 "24401049"
 ]
 },
 {
-"text": "嚴格控制組嚴重低血糖（<36 mg/dL）明顯較多（7.3% 對 1.5%）。",
+"text": "Severe hypoglycemia (<36 mg/dL) was more frequent with tight control (7.3% vs 1.5%).",
 "refs": [
 "24401049"
 ]
@@ -887,16 +873,16 @@
 ]
 },
 {
-"topic": "兒童急性肺損傷俯臥",
+"topic": "Prone positioning in acute lung injury",
 "items": [
 {
-"text": "7 家 PICU、102 名急性肺損傷兒童，俯臥與仰臥相比無呼吸器天數沒有差異（15.6 對 15.8 天），試驗因無效提前終止。",
+"text": "In 102 children with acute lung injury in 7 PICUs, prone vs supine positioning did not change ventilator-free days (15.6 vs 15.8); the trial was stopped for futility.",
 "refs": [
 "16014597"
 ]
 },
 {
-"text": "死亡率、肺損傷恢復時間、無器官衰竭天數與出院時認知功能也都沒有差異。",
+"text": "Mortality, time to recovery of lung injury, organ-failure-free days, and cognitive function at discharge also did not differ.",
 "refs": [
 "16014597"
 ]
@@ -904,16 +890,16 @@
 ]
 },
 {
-"topic": "DKA 腦水腫",
+"topic": "DKA cerebral edema",
 "items": [
 {
-"text": "DKA 兒童腦水腫的危險因子：初始 PaCO2 較低、BUN 較高；治療因素中只有使用 bicarbonate 與腦水腫相關（RR 4.2）。",
+"text": "Risk factors for cerebral edema in pediatric DKA: lower initial PaCO2 and higher BUN; among treatment variables, only bicarbonate use was associated with cerebral edema (RR 4.2).",
 "refs": [
 "11172153"
 ]
 },
 {
-"text": "此研究為多中心病例對照：61 名發生腦水腫的 DKA 兒童，與隨機選取及配對的無腦水腫 DKA 兒童比較，兩種對照組結果一致。",
+"text": "This multicenter case-control study compared 61 children with DKA-related cerebral edema with random and matched DKA controls without edema; results were consistent with both control groups.",
 "refs": [
 "11172153"
 ]
@@ -926,25 +912,26 @@
 "id": "dbp",
 "zh": "發展與行為",
 "name": "Developmental-Behavioral Pediatrics",
+"short": "Developmental-Behavioral",
 "topics": [
 {
-"topic": "注意力不足過動症",
+"topic": "ADHD",
 "items": [
 {
-"text": "AAP 2019 ADHD 指引只做漸進式更新，新增一項針對共病診斷與治療的關鍵建議。",
+"text": "AAP 2019 ADHD guideline is an incremental update, adding one key action statement on diagnosis and treatment of comorbid conditions.",
 "refs": [
 "31570648"
 ]
 },
 {
-"text": "4–6 歲學齡前兒童以家長行為管理訓練為第一線，效果不足時可加 methylphenidate。",
+"text": "Preschoolers aged 4–6: parent training in behavior management is first-line; methylphenidate may be added if improvement is insufficient.",
 "refs": [
 "31570648"
 ],
 "full": true
 },
 {
-"text": "6–12 歲兒童建議使用 FDA 核准的藥物，並合併家長訓練和／或教室行為介入。",
+"text": "Children aged 6–12: FDA-approved medication plus parent training and/or classroom behavioral interventions.",
 "refs": [
 "31570648"
 ],
@@ -953,16 +940,16 @@
 ]
 },
 {
-"topic": "自閉症類群障礙",
+"topic": "Autism spectrum disorder",
 "items": [
 {
-"text": "AAP 2020：美國盛行率約 1/59（1.7%）；建議在 18 與 24 個月做標準化篩檢，並持續發展監測。",
+"text": "AAP 2020: US prevalence is about 1 in 59 (1.7%); standardized screening is recommended at 18 and 24 months along with ongoing developmental surveillance.",
 "refs": [
 "31843864"
 ]
 },
 {
-"text": "最早 18 個月即可診斷；應注意睡眠、餵食、腸胃症狀、肥胖、癲癇、ADHD、焦慮與走失等共病。",
+"text": "Diagnosis is possible as early as 18 months; watch for co-occurring sleep, feeding, GI symptoms, obesity, seizures, ADHD, anxiety, and wandering.",
 "refs": [
 "31843864"
 ]
@@ -970,16 +957,16 @@
 ]
 },
 {
-"topic": "發展里程碑",
+"topic": "Developmental milestones",
 "items": [
 {
-"text": "CDC／AAP 2022 改以 ≥75% 兒童在該年齡可達成的里程碑為標準，避免「再等等看」，並新增 15 與 30 個月的檢查表。",
+"text": "CDC/AAP 2022 revised milestones to those achieved by ≥75% of children at each age to discourage 'wait and see', and added 15- and 30-month checklists.",
 "refs": [
 "35132439"
 ]
 },
 {
-"text": "改版後原有里程碑刪除 26.4%、替換 40.9%，保留者中有三分之一移到不同年齡（多數往後移）。",
+"text": "In the revision, 26.4% of milestones were removed and 40.9% replaced; one third of retained milestones moved to a different age (mostly later).",
 "refs": [
 "35132439"
 ]
@@ -987,16 +974,16 @@
 ]
 },
 {
-"topic": "抽動症",
+"topic": "Tic disorders",
 "items": [
 {
-"text": "AAN 2019 妥瑞症與慢性抽動症指引共 46 項建議，包括說明自然病程、對老師與同儕衛教、評估共病，並定期重新評估是否需要治療。",
+"text": "AAN 2019 Tourette syndrome and chronic tic disorder guideline has 46 recommendations, including explaining the natural history, educating teachers and peers, assessing comorbidities, and periodically reassessing the need for treatment.",
 "refs": [
 "31061208"
 ]
 },
 {
-"text": "治療選項包括觀察等待、綜合行為介入治療（CBIT）與藥物，應由病人、照顧者與醫師共同決定。",
+"text": "Treatment options include watchful waiting, Comprehensive Behavioral Intervention for Tics (CBIT), and medication, decided jointly by patient, caregiver, and clinician.",
 "refs": [
 "31061208"
 ]
@@ -1004,10 +991,10 @@
 ]
 },
 {
-"topic": "自閉症睡眠問題",
+"topic": "Sleep problems in autism",
 "items": [
 {
-"text": "自閉症或神經遺傳疾病兒童的失眠，兒童長效型 melatonin 使總睡眠時間增加 57.5 分鐘（安慰劑 9.1 分鐘）、入睡時間縮短 39.6 分鐘，且不會提早醒來。",
+"text": "Insomnia in children with autism or neurogenetic disorders: pediatric prolonged-release melatonin increased total sleep time by 57.5 minutes (placebo 9.1) and shortened sleep latency by 39.6 minutes without earlier waking.",
 "refs": [
 "29096777"
 ]
@@ -1015,16 +1002,16 @@
 ]
 },
 {
-"topic": "自閉症早期介入",
+"topic": "Early intervention for autism",
 "items": [
 {
-"text": "ESDM 隨機試驗：自閉症幼兒接受 2 年早期丹佛模式介入，IQ 平均進步 17.6 分，社區介入組 7.0 分。",
+"text": "ESDM RCT: toddlers with autism receiving 2 years of Early Start Denver Model intervention gained a mean of 17.6 IQ points vs 7.0 with community intervention.",
 "refs": [
 "19948568"
 ]
 },
 {
-"text": "ESDM 組的適應行為維持與一般發展兒童相近的成長速度，對照組則落後更多；ESDM 組也較常從自閉症轉為較輕的診斷。",
+"text": "Adaptive behavior in the ESDM group kept pace with typically developing children while controls fell further behind; ESDM children more often changed from autism to a milder diagnosis.",
 "refs": [
 "19948568"
 ]
@@ -1032,16 +1019,16 @@
 ]
 },
 {
-"topic": "ADHD 治療",
+"topic": "ADHD treatment",
 "items": [
 {
-"text": "MTA：579 名 7–9.9 歲 ADHD 兒童治療 14 個月，系統化藥物管理及藥物＋行為合併治療，核心症狀改善都優於單純密集行為治療與社區常規照護。",
+"text": "MTA: in 579 children aged 7–9.9 with ADHD treated for 14 months, systematic medication management and combined medication + behavioral treatment improved core symptoms more than intensive behavioral treatment or community care.",
 "refs": [
 "10591283"
 ]
 },
 {
-"text": "合併治療與單用藥物直接比較沒有顯著差異，但在對立攻擊、內化症狀、社交技巧、親子關係與閱讀等面向，只有合併治療優於行為治療或社區照護。",
+"text": "Combined and medication-only treatment did not differ in direct comparisons, but only combined treatment was superior to behavioral or community care for oppositional/aggressive and internalizing symptoms, social skills, parent–child relations, and reading.",
 "refs": [
 "10591283"
 ]
@@ -1049,16 +1036,16 @@
 ]
 },
 {
-"topic": "自閉症家長介入",
+"topic": "Parent-mediated autism intervention",
 "items": [
 {
-"text": "PACT：2–4 歲自閉症兒童，在常規治療之外加家長執行的溝通介入 13 個月，自閉症症狀嚴重度與常規治療相比沒有顯著差異。",
+"text": "PACT: in children aged 2–4 with autism, adding a 13-month parent-mediated communication intervention to usual care did not significantly reduce autism symptom severity.",
 "refs": [
 "20494434"
 ]
 },
 {
-"text": "PACT 組家長對孩子的同步回應、孩子主動與家長互動有明顯改善；作者認為不能推薦用來減輕症狀，但對親子社交溝通有好處。",
+"text": "PACT improved parental synchronous response and child initiations with the parent; the authors could not recommend it for symptom reduction but noted clear benefit for parent–child social communication.",
 "refs": [
 "20494434"
 ]
@@ -1066,16 +1053,16 @@
 ]
 },
 {
-"topic": "自閉症篩檢",
+"topic": "Autism screening",
 "items": [
 {
-"text": "M-CHAT-R/F（18 與 24 個月健兒門診篩檢 16,071 名幼兒）：初篩 ≥3 分且追問後 ≥2 分者，47.5% 確診自閉症類群障礙，94.6% 有任何發展遲緩或疑慮。",
+"text": "M-CHAT-R/F (16,071 toddlers screened at 18- and 24-month visits): children scoring ≥3 initially and ≥2 after follow-up had a 47.5% risk of autism spectrum disorder and 94.6% risk of any developmental delay or concern.",
 "refs": [
 "24366990"
 ]
 },
 {
-"text": "使用兩階段篩檢的兒童，診斷年齡比美國全國中位數早約 2 年。",
+"text": "Children screened with the two-stage tool were diagnosed about 2 years earlier than the US national median.",
 "refs": [
 "24366990"
 ]
@@ -1083,16 +1070,16 @@
 ]
 },
 {
-"topic": "學齡前 ADHD",
+"topic": "Preschool ADHD",
 "items": [
 {
-"text": "PATS：3–5.5 歲 ADHD，速效 methylphenidate 2.5、5、7.5 mg 每天 3 次都比安慰劑減少症狀；平均最佳劑量 14.2 mg/天（0.7 mg/kg/天）。",
+"text": "PATS: in ADHD aged 3–5.5 years, immediate-release methylphenidate 2.5, 5, and 7.5 mg three times daily reduced symptoms vs placebo; mean optimal dose 14.2 mg/day (0.7 mg/kg/day).",
 "refs": [
 "17023867"
 ]
 },
 {
-"text": "學齡前兒童的效果量（0.4–0.8）小於學齡兒童，以最佳劑量治療也只有 21% 達到緩解。",
+"text": "Effect sizes in preschoolers (0.4–0.8) were smaller than in school-age children, and only 21% on best-dose MPH achieved remission.",
 "refs": [
 "17023867"
 ]
@@ -1105,24 +1092,25 @@
 "id": "emergency",
 "zh": "小兒急診",
 "name": "Pediatric Emergency Medicine",
+"short": "Emergency",
 "topics": [
 {
-"topic": "頭部外傷",
+"topic": "Head trauma",
 "items": [
 {
-"text": "PECARN 規則適用於受傷 24 小時內、GCS 14–15 的兒童，依 <2 歲與 ≥2 歲分別找出可免做 CT 的極低風險族群。",
+"text": "The PECARN rules apply to children with GCS 14–15 within 24 hours of injury and identify very-low-risk groups who can forgo CT, separately for <2 and ≥2 years.",
 "refs": [
 "19758692"
 ]
 },
 {
-"text": "<2 歲低風險條件：意識正常、無額部以外的頭皮血腫、無意識喪失或 <5 秒、非嚴重受傷機轉、摸不到顱骨骨折、家長認為行為如常；驗證組陰性預測值 100%。",
+"text": "Low risk <2 years: normal mental status, no non-frontal scalp hematoma, no or <5 s loss of consciousness, non-severe injury mechanism, no palpable skull fracture, and acting normally per parents; NPV 100% in validation.",
 "refs": [
 "19758692"
 ]
 },
 {
-"text": "≥2 歲低風險條件：意識正常、無意識喪失、無嘔吐、非嚴重受傷機轉、無顱底骨折徵象、無嚴重頭痛；驗證組陰性預測值 99.95%。",
+"text": "Low risk ≥2 years: normal mental status, no loss of consciousness, no vomiting, non-severe injury mechanism, no signs of basilar skull fracture, and no severe headache; NPV 99.95% in validation.",
 "refs": [
 "19758692"
 ]
@@ -1130,10 +1118,10 @@
 ]
 },
 {
-"topic": "腹部鈍傷",
+"topic": "Blunt abdominal trauma",
 "items": [
 {
-"text": "PECARN 腹部規則：無腹壁外傷或安全帶痕、GCS >13、無腹部壓痛、無胸壁外傷、無腹痛、呼吸音未減弱、無嘔吐，7 項皆符合者需急性介入的腹內傷害風險極低（陰性預測值 99.9%）。",
+"text": "PECARN abdominal rule: no abdominal wall trauma or seat-belt sign, GCS >13, no abdominal tenderness, no thoracic wall trauma, no abdominal pain, no decreased breath sounds, and no vomiting; with all 7 absent, risk of intra-abdominal injury needing acute intervention is very low (NPV 99.9%).",
 "refs": [
 "23375510"
 ]
@@ -1141,10 +1129,10 @@
 ]
 },
 {
-"topic": "癲癇重積狀態",
+"topic": "Status epilepticus",
 "items": [
 {
-"text": "ESETT：苯二氮平類無效的痙攣性癲癇重積，levetiracetam、fosphenytoin、valproate 在 60 分鐘時各約一半病人停止發作且意識改善，不良事件發生率相近。",
+"text": "ESETT: in benzodiazepine-refractory convulsive status epilepticus, levetiracetam, fosphenytoin, and valproate each stopped seizures with improved responsiveness at 60 minutes in about half of patients, with similar adverse event rates.",
 "refs": [
 "31774955"
 ]
@@ -1152,16 +1140,16 @@
 ]
 },
 {
-"topic": "哮吼",
+"topic": "Croup",
 "items": [
 {
-"text": "Cochrane 2018（43 篇 RCT）：類固醇在 2 小時內即改善哮吼症狀，效果至少持續 24 小時。",
+"text": "Cochrane 2018 (43 RCTs): glucocorticoids improve croup symptoms within 2 hours, with effects lasting at least 24 hours.",
 "refs": [
 "30133690"
 ]
 },
 {
-"text": "類固醇可減少回診或再住院（RR 0.52），並縮短住院約 15 小時。",
+"text": "Glucocorticoids reduce return visits or readmissions (RR 0.52) and shorten hospital stay by about 15 hours.",
 "refs": [
 "30133690"
 ]
@@ -1169,10 +1157,10 @@
 ]
 },
 {
-"topic": "糖尿病酮酸中毒",
+"topic": "Diabetic ketoacidosis",
 "items": [
 {
-"text": "PECARN FLUID 試驗：兒童 DKA 的輸液速度（快或慢）與氯化鈉濃度（0.9% 或 0.45%）都不顯著影響神經學結果。",
+"text": "PECARN FLUID trial: in pediatric DKA, neither fluid infusion rate (fast or slow) nor sodium chloride content (0.9% or 0.45%) significantly affected neurologic outcomes.",
 "refs": [
 "29897851"
 ]
@@ -1180,16 +1168,16 @@
 ]
 },
 {
-"topic": "急性腸胃炎",
+"topic": "Acute gastroenteritis",
 "items": [
 {
-"text": "急診兒童腸胃炎口服 ondansetron，嘔吐比例由 35% 降到 14%，需要靜脈補液的比例由 31% 降到 14%。",
+"text": "In children with gastroenteritis in the ED, oral ondansetron reduced vomiting from 35% to 14% and need for IV rehydration from 31% to 14%.",
 "refs": [
 "16625009"
 ]
 },
 {
-"text": "使用 ondansetron 的兒童口服攝取量較多，急診停留時間縮短約 12%。",
+"text": "Children receiving ondansetron had greater oral intake and about 12% shorter ED stays.",
 "refs": [
 "16625009"
 ]
@@ -1197,16 +1185,16 @@
 ]
 },
 {
-"topic": "發燒嬰兒",
+"topic": "Febrile infants",
 "items": [
 {
-"text": "PECARN 規則（≤60 天發燒嬰兒）：尿液分析陰性、ANC ≤4090/µL、procalcitonin ≤1.71 ng/mL 為嚴重細菌感染低風險。",
+"text": "PECARN rule (febrile infants ≤60 days): negative urinalysis, ANC ≤4090/µL, and procalcitonin ≤1.71 ng/mL indicate low risk of serious bacterial infection.",
 "refs": [
 "30776077"
 ]
 },
 {
-"text": "驗證組敏感度 97.7%、陰性預測值 99.6%，沒有漏掉任何細菌性腦膜炎。",
+"text": "In validation, sensitivity was 97.7% and NPV 99.6%, with no bacterial meningitis missed.",
 "refs": [
 "30776077"
 ]
@@ -1214,16 +1202,16 @@
 ]
 },
 {
-"topic": "氣喘急性發作",
+"topic": "Acute asthma exacerbation",
 "items": [
 {
-"text": "統合分析：兒童氣喘急性發作使用 1–2 劑 dexamethasone，與 5 天 prednisone／prednisolone 相比，5 天、10–14 天、30 天的復發率都沒有差異。",
+"text": "Meta-analysis: for pediatric asthma exacerbations, 1–2 doses of dexamethasone vs a 5-day course of prednisone/prednisolone showed no difference in relapse at 5 days, 10–14 days, or 30 days.",
 "refs": [
 "24515516"
 ]
 },
 {
-"text": "Dexamethasone 組在急診（RR 0.29）與回家後（RR 0.32）嘔吐都較少，可作為 5 天口服類固醇的替代選擇。",
+"text": "Dexamethasone caused less vomiting in the ED (RR 0.29) and at home (RR 0.32) and is a viable alternative to a 5-day oral steroid course.",
 "refs": [
 "24515516"
 ]
@@ -1231,16 +1219,16 @@
 ]
 },
 {
-"topic": "細支氣管炎",
+"topic": "Bronchiolitis",
 "items": [
 {
-"text": "CanBEST：6 週–12 個月細支氣管炎嬰兒，噴霧 epinephrine＋口服 dexamethasone 7 天內住院 17.1%，安慰劑 26.4%；但經多重比較校正後不顯著（P=0.07）。",
+"text": "CanBEST: in infants 6 weeks–12 months with bronchiolitis, nebulized epinephrine + oral dexamethasone gave 7-day admission of 17.1% vs 26.4% with placebo, but not significant after adjustment for multiple comparisons (P=0.07).",
 "refs": [
 "19439742"
 ]
 },
 {
-"text": "單用 epinephrine（23.7%）或單用 dexamethasone（25.6%）與安慰劑相比都沒有減少住院；沒有嚴重不良事件。",
+"text": "Epinephrine alone (23.7%) or dexamethasone alone (25.6%) did not reduce admissions vs placebo; there were no serious adverse events.",
 "refs": [
 "19439742"
 ]
@@ -1248,16 +1236,16 @@
 ]
 },
 {
-"topic": "輕度腸胃炎補液",
+"topic": "Oral rehydration in mild gastroenteritis",
 "items": [
 {
-"text": "6–60 個月輕度腸胃炎、輕微脫水，稀釋蘋果汁後改喝孩子喜歡的飲料，治療失敗 16.7%，電解質液 25.0%。",
+"text": "Mild gastroenteritis with minimal dehydration at 6–60 months: dilute apple juice followed by preferred fluids led to 16.7% treatment failure vs 25.0% with electrolyte maintenance solution.",
 "refs": [
 "27131100"
 ]
 },
 {
-"text": "蘋果汁／偏好飲料組靜脈補液較少（2.5% 對 9.0%），住院率與腹瀉嘔吐次數沒有差異。",
+"text": "The apple juice/preferred fluids group needed less IV rehydration (2.5% vs 9.0%); hospitalization and diarrhea/vomiting frequency did not differ.",
 "refs": [
 "27131100"
 ]
@@ -1265,10 +1253,10 @@
 ]
 },
 {
-"topic": "癲癇重積第二線用藥",
+"topic": "Second-line therapy for status epilepticus",
 "items": [
 {
-"text": "ConSEPT：苯二氮平類無效的兒童癲癇重積，levetiracetam 與 phenytoin 輸注後 5 分鐘停止發作分別為 50% 與 60%，差異不顯著，levetiracetam 並未較優。",
+"text": "ConSEPT: in pediatric status epilepticus failing benzodiazepines, seizure cessation 5 minutes after infusion was 50% with levetiracetam vs 60% with phenytoin (not significant); levetiracetam was not superior.",
 "refs": [
 "31005386"
 ]
@@ -1276,10 +1264,10 @@
 ]
 },
 {
-"topic": "頸椎外傷影像",
+"topic": "Cervical spine imaging",
 "items": [
 {
-"text": "PECARN 頸椎規則（22,430 名鈍傷兒童）：意識改變（GCS 3–8）、呼吸道／呼吸／循環異常或局部神經缺損屬高風險，這些兒童頸椎損傷率 12.7%。",
+"text": "PECARN cervical spine rule (22,430 children with blunt trauma): altered mental status (GCS 3–8), abnormal airway/breathing/circulation, or focal neurologic deficit indicate high risk; 12.7% of these children had cervical spine injury.",
 "refs": [
 "38843852"
 ]
@@ -1292,19 +1280,20 @@
 "id": "endocrinology",
 "zh": "小兒內分泌",
 "name": "Pediatric Endocrinology",
+"short": "Endocrinology",
 "topics": [
 {
-"topic": "糖尿病酮酸中毒",
+"topic": "Diabetic ketoacidosis",
 "items": [
 {
-"text": "ISPAD 2022 DKA 診斷：血糖 >11 mmol/L（200 mg/dL）、靜脈 pH <7.3 或碳酸氫根 <18 mmol/L，加上血酮 ≥3 mmol/L 或中重度酮尿。",
+"text": "ISPAD 2022 DKA diagnosis: glucose >11 mmol/L (200 mg/dL), venous pH <7.3 or bicarbonate <18 mmol/L, plus blood ketones ≥3 mmol/L or moderate–large ketonuria.",
 "refs": [
 "36250645"
 ],
 "full": true
 },
 {
-"text": "胰島素靜脈輸注 0.05–0.1 U/kg/h，於開始輸液至少 1 小時後才開始。",
+"text": "IV insulin infusion at 0.05–0.1 U/kg/h, started at least 1 hour after starting fluid replacement.",
 "refs": [
 "36250645"
 ],
@@ -1313,16 +1302,16 @@
 ]
 },
 {
-"topic": "先天性甲狀腺低下",
+"topic": "Congenital hypothyroidism",
 "items": [
 {
-"text": "確診後應立即開始劑量足夠的 levothyroxine，並密集追蹤檢驗，使甲狀腺素維持在目標範圍。",
+"text": "Adequate-dose levothyroxine should start immediately after diagnosis, with frequent laboratory monitoring to keep thyroid hormone in the target range.",
 "refs": [
 "33272083"
 ]
 },
 {
-"text": "追蹤時應適時評估是否需要持續治療、注意神經發展與神經感覺功能，並規劃從兒科到成人照護的轉銜。",
+"text": "Follow-up should reassess the need for continued treatment, monitor neurodevelopment and neurosensory function, and plan transition from pediatric to adult care.",
 "refs": [
 "33272083"
 ]
@@ -1330,17 +1319,17 @@
 ]
 },
 {
-"topic": "先天性腎上腺增生",
+"topic": "Congenital adrenal hyperplasia",
 "items": [
 {
-"text": "21-hydroxylase 缺乏症：生長中的孩子以 hydrocortisone 作為糖皮質素治療，避免使用長效強效製劑（如 dexamethasone）。",
+"text": "21-hydroxylase deficiency: growing children should receive hydrocortisone as glucocorticoid therapy, avoiding long-acting potent agents such as dexamethasone.",
 "refs": [
 "30272171"
 ],
 "full": true
 },
 {
-"text": "Endocrine Society 建議所有新生兒篩檢計畫納入 21-hydroxylase 缺乏症，17-OHP 判讀需依出生體重與週數校正。",
+"text": "The Endocrine Society recommends that all newborn screening programs include 21-hydroxylase deficiency, with 17-OHP interpreted by birth weight and gestational age.",
 "refs": [
 "30272171"
 ],
@@ -1349,17 +1338,17 @@
 ]
 },
 {
-"topic": "肥胖",
+"topic": "Obesity",
 "items": [
 {
-"text": "AAP 2023 指引不建議「觀察等待」，應及早提供強度足夠的健康行為與生活型態治療（IHBLT）。",
+"text": "AAP 2023 guideline recommends against 'watchful waiting'; intensive health behavior and lifestyle treatment (IHBLT) should be offered early.",
 "refs": [
 "36622115"
 ],
 "full": true
 },
 {
-"text": "≥12 歲肥胖青少年可在生活型態治療之外加上藥物治療；≥13 歲重度肥胖者可轉介評估代謝與減重手術。",
+"text": "Adolescents ≥12 years with obesity may receive pharmacotherapy in addition to lifestyle treatment; those ≥13 years with severe obesity may be referred for metabolic and bariatric surgery evaluation.",
 "refs": [
 "36622115"
 ],
@@ -1368,10 +1357,10 @@
 ]
 },
 {
-"topic": "生長激素",
+"topic": "Growth hormone",
 "items": [
 {
-"text": "PES 2016 指引聚焦生長激素缺乏、特發性矮小（ISS）與原發性 IGF-I 缺乏，首度納入 rhIGF-I 治療；ISS 仍屬有爭議的適應症。",
+"text": "PES 2016 guideline addresses GH deficiency, idiopathic short stature (ISS), and primary IGF-I deficiency, including rhIGF-I treatment for the first time; ISS remains a controversial indication.",
 "refs": [
 "27884013"
 ]
@@ -1379,10 +1368,10 @@
 ]
 },
 {
-"topic": "中樞性性早熟",
+"topic": "Central precocious puberty",
 "items": [
 {
-"text": "GnRH analog 增加成年身高的效果只在早發型（女孩 <6 歲）中樞性性早熟無爭議；共識不支持其造成體重增加或長期骨密度下降的疑慮。",
+"text": "GnRH analogs undisputedly increase adult height only in early-onset (girls <6 years) central precocious puberty; consensus does not support concerns about weight gain or long-term reduction in bone mineral density.",
 "refs": [
 "19332438"
 ]
@@ -1390,10 +1379,10 @@
 ]
 },
 {
-"topic": "第一型糖尿病延緩",
+"topic": "Delaying type 1 diabetes",
 "items": [
 {
-"text": "TN-10 試驗：第一型糖尿病高風險親屬接受 teplizumab，診斷的中位時間 48.4 個月，安慰劑 24.4 個月（HR 0.41）；追蹤期間發病比例 43% 對 72%。",
+"text": "TN-10 trial: in high-risk relatives, teplizumab delayed median time to type 1 diabetes diagnosis to 48.4 vs 24.4 months with placebo (HR 0.41); 43% vs 72% were diagnosed during follow-up.",
 "refs": [
 "31180194"
 ]
@@ -1401,16 +1390,16 @@
 ]
 },
 {
-"topic": "糖尿病科技",
+"topic": "Diabetes technology",
 "items": [
 {
-"text": "6–13 歲第一型糖尿病兒童使用閉環胰島素系統（人工胰臟）16 週，血糖 70–180 mg/dL 的時間由 53% 增加到 67%，比對照組多約每天 2.6 小時。",
+"text": "Children aged 6–13 with type 1 diabetes using a closed-loop system (artificial pancreas) for 16 weeks increased time in range 70–180 mg/dL from 53% to 67%, about 2.6 hours more per day than controls.",
 "refs": [
 "32846062"
 ]
 },
 {
-"text": "閉環系統運作時間中位數 93%，兩組低血糖（<70 mg/dL）時間都很低（約 1.6–1.8%）。",
+"text": "Median closed-loop use was 93%; time in hypoglycemia (<70 mg/dL) was low in both groups (about 1.6–1.8%).",
 "refs": [
 "32846062"
 ]
@@ -1418,16 +1407,16 @@
 ]
 },
 {
-"topic": "青少年第二型糖尿病",
+"topic": "Youth-onset type 2 diabetes",
 "items": [
 {
-"text": "TODAY 試驗：10–17 歲新診斷第二型糖尿病，平均追蹤 3.9 年內 45.6% 血糖控制失敗；單用 metformin 失敗率 51.7%、合併 rosiglitazone 38.6%（較佳）、合併生活型態介入 46.6%。",
+"text": "TODAY trial: in youth aged 10–17 with recently diagnosed type 2 diabetes, 45.6% lost glycemic control over a mean 3.9 years; failure was 51.7% with metformin alone, 38.6% with metformin + rosiglitazone (better), and 46.6% with metformin + lifestyle.",
 "refs": [
 "22540912"
 ]
 },
 {
-"text": "單用 metformin 約一半病人無法長期維持血糖控制，且在非西班牙裔黑人效果最差；合併 rosiglitazone 對女孩效果最好。",
+"text": "About half of youth on metformin alone could not maintain durable glycemic control, with the poorest response in non-Hispanic Black youth; metformin + rosiglitazone was most effective in girls.",
 "refs": [
 "22540912"
 ]
@@ -1435,16 +1424,16 @@
 ]
 },
 {
-"topic": "青少年肥胖藥物",
+"topic": "Anti-obesity medication in adolescents",
 "items": [
 {
-"text": "STEP TEENS：12–17 歲肥胖青少年每週注射 semaglutide 2.4 mg 加生活型態介入 68 週，BMI 平均下降 16.1%，安慰劑組上升 0.6%。",
+"text": "STEP TEENS: adolescents aged 12–17 with obesity given weekly semaglutide 2.4 mg plus lifestyle intervention for 68 weeks had a mean BMI change of −16.1% vs +0.6% with placebo.",
 "refs": [
 "36322838"
 ]
 },
 {
-"text": "Semaglutide 組 73% 體重減輕 ≥5%（安慰劑 18%）；腸胃道不良事件較多（62% 對 42%）。",
+"text": "73% on semaglutide lost ≥5% of body weight (placebo 18%); GI adverse events were more common (62% vs 42%).",
 "refs": [
 "36322838"
 ]
@@ -1452,16 +1441,16 @@
 ]
 },
 {
-"topic": "連續血糖監測",
+"topic": "Continuous glucose monitoring",
 "items": [
 {
-"text": "14–24 歲第一型糖尿病、HbA1c 7.5–10.9%，使用 CGM 26 週 HbA1c 從 8.9% 降到 8.5%，傳統指尖血糖組維持 8.9%（差 −0.37%）。",
+"text": "Type 1 diabetes aged 14–24 with HbA1c 7.5–10.9%: 26 weeks of CGM lowered HbA1c from 8.9% to 8.5%, while the fingerstick group stayed at 8.9% (difference −0.37%).",
 "refs": [
 "32543683"
 ]
 },
 {
-"text": "CGM 組在第 6 個月有 68% 每週至少使用 5 天。",
+"text": "At month 6, 68% of the CGM group used it at least 5 days per week.",
 "refs": [
 "32543683"
 ]
@@ -1469,10 +1458,10 @@
 ]
 },
 {
-"topic": "幼兒閉環系統",
+"topic": "Closed-loop in young children",
 "items": [
 {
-"text": "1–7 歲第一型糖尿病交叉試驗，閉環系統使血糖在目標範圍的時間增加 8.7 個百分點，HbA1c 降低 0.4%，低血糖時間沒有增加。",
+"text": "Crossover trial in children aged 1–7 with type 1 diabetes: closed-loop control increased time in target range by 8.7 percentage points and lowered HbA1c by 0.4% without increasing time in hypoglycemia.",
 "refs": [
 "35045227"
 ]
@@ -1485,12 +1474,13 @@
 "id": "gi",
 "zh": "小兒腸胃",
 "name": "Pediatric Gastroenterology",
+"short": "Gastroenterology",
 "topics": [
 {
-"topic": "胃食道逆流",
+"topic": "Gastroesophageal reflux",
 "items": [
 {
-"text": "NASPGHAN／ESPGHAN 2018 依年齡分兩套流程（<12 個月與較大兒童）；不建議用制酸藥治療其他方面健康嬰兒的哭鬧或單純溢奶。",
+"text": "NASPGHAN/ESPGHAN 2018 provides two age-based algorithms (<12 months and older children); acid suppression is not recommended for crying or visible regurgitation in otherwise healthy infants.",
 "refs": [
 "29470322"
 ],
@@ -1499,22 +1489,22 @@
 ]
 },
 {
-"topic": "乳糜瀉",
+"topic": "Celiac disease",
 "items": [
 {
-"text": "懷疑乳糜瀉時先驗總 IgA 與 TGA-IgA；不建議以 DGP 抗體作為初篩，只有總 IgA 低下時才用 IgG 類檢驗。",
+"text": "For suspected celiac disease, test total IgA and TGA-IgA first; DGP antibodies are not recommended for initial screening, and IgG-based tests are used only when total IgA is low.",
 "refs": [
 "31568151"
 ]
 },
 {
-"text": "TGA-IgA ≥10 倍正常上限、第二次抽血 EMA-IgA 陽性且家屬同意者，可不做切片直接診斷；HLA 與症狀不是必要條件。",
+"text": "With TGA-IgA ≥10× ULN, positive EMA-IgA on a second sample, and family agreement, celiac disease can be diagnosed without biopsy; HLA and symptoms are not required.",
 "refs": [
 "31568151"
 ]
 },
 {
-"text": "TGA-IgA 陽性但 <10 倍上限時需內視鏡切片：遠端十二指腸至少 4 片、十二指腸球部至少 1 片。",
+"text": "TGA-IgA positive but <10× ULN requires endoscopic biopsy: at least 4 from the distal duodenum and at least 1 from the duodenal bulb.",
 "refs": [
 "31568151"
 ]
@@ -1522,10 +1512,10 @@
 ]
 },
 {
-"topic": "功能性便秘",
+"topic": "Functional constipation",
 "items": [
 {
-"text": "ESPGHAN／NASPGHAN 2014 指引分 <6 個月與較大兒童兩套流程；維持治療首選 polyethylene glycol。",
+"text": "ESPGHAN/NASPGHAN 2014 guideline has two algorithms (<6 months and older children); polyethylene glycol is the first choice for maintenance therapy.",
 "refs": [
 "24345831"
 ],
@@ -1534,16 +1524,16 @@
 ]
 },
 {
-"topic": "嗜酸性食道炎",
+"topic": "Eosinophilic esophagitis",
 "items": [
 {
-"text": "診斷需有食道功能異常症狀、食道切片 ≥15 eos/HPF（約 60/mm²），並排除其他造成食道嗜酸性球浸潤的原因。",
+"text": "Diagnosis requires symptoms of esophageal dysfunction, ≥15 eos/HPF (~60/mm²) on esophageal biopsy, and exclusion of other causes of esophageal eosinophilia.",
 "refs": [
 "30009819"
 ]
 },
 {
-"text": "2018 共識不再把 PPI 試驗當作診斷條件，PPI 改歸為治療選項之一。",
+"text": "The 2018 consensus no longer requires a PPI trial for diagnosis; PPIs are now considered a treatment option.",
 "refs": [
 "30009819"
 ]
@@ -1551,10 +1541,10 @@
 ]
 },
 {
-"topic": "發炎性腸道疾病",
+"topic": "Inflammatory bowel disease",
 "items": [
 {
-"text": "修訂版 Porto 標準：疑似兒童 IBD 應做上消化道內視鏡加迴腸結腸鏡並多處切片；除典型潰瘍性結腸炎外，都需小腸影像（如 MR enterography）。",
+"text": "Revised Porto criteria: suspected pediatric IBD requires upper endoscopy plus ileocolonoscopy with multiple biopsies; small-bowel imaging (e.g., MR enterography) is needed except in typical ulcerative colitis.",
 "refs": [
 "24231644"
 ],
@@ -1563,16 +1553,16 @@
 ]
 },
 {
-"topic": "幽門螺旋桿菌",
+"topic": "Helicobacter pylori",
 "items": [
 {
-"text": "ESPGHAN／NASPGHAN 2016：只有在陽性就會治療的情況下才做侵入性檢查。",
+"text": "ESPGHAN/NASPGHAN 2016: invasive testing should be done only if a positive result would lead to treatment.",
 "refs": [
 "28541262"
 ]
 },
 {
-"text": "治療目標首次除菌率 90%：依藥物敏感性選擇抗生素、療程 14 天並強調遵從性；clarithromycin 只用於敏感菌株，敏感性未知時用高劑量 PPI＋amoxicillin＋metronidazole 或含鉍四合療法。",
+"text": "Target first-line eradication rate is 90%: choose antibiotics by susceptibility, treat for 14 days, and emphasize adherence; use clarithromycin only for susceptible strains, and when susceptibility is unknown use high-dose PPI + amoxicillin + metronidazole or bismuth quadruple therapy.",
 "refs": [
 "28541262"
 ]
@@ -1580,16 +1570,16 @@
 ]
 },
 {
-"topic": "急性胰臟炎",
+"topic": "Acute pancreatitis",
 "items": [
 {
-"text": "兒童急性胰臟炎依 INSPPIRE 定義：符合吻合的腹痛、澱粉酶和／或脂肪酶 ≥3 倍正常上限、影像符合三項中的兩項。",
+"text": "Pediatric acute pancreatitis per INSPPIRE: 2 of 3 criteria—compatible abdominal pain, amylase and/or lipase ≥3× ULN, and compatible imaging.",
 "refs": [
 "29280782"
 ]
 },
 {
-"text": "前 24 小時給予足夠晶體輸液；前 48 小時密切監測肺、心血管與腎功能；能耐受時盡早開始腸道營養（口服、胃管或空腸管皆可）。",
+"text": "Give adequate crystalloid in the first 24 hours; closely monitor pulmonary, cardiovascular, and renal function for 48 hours; start enteral nutrition (oral, gastric, or jejunal) as soon as tolerated.",
 "refs": [
 "29280782"
 ]
@@ -1597,16 +1587,16 @@
 ]
 },
 {
-"topic": "闌尾炎",
+"topic": "Appendicitis",
 "items": [
 {
-"text": "兒童單純性闌尾炎由家屬選擇非手術治療（抗生素）或腹腔鏡手術：7–17 歲、10 家兒童醫院的非隨機試驗中，非手術組 1 年成功率 67.1%。",
+"text": "Uncomplicated pediatric appendicitis with family choice of nonoperative (antibiotic) management or laparoscopic surgery: in a nonrandomized trial at 10 children's hospitals (ages 7–17), nonoperative success at 1 year was 67.1%.",
 "refs": [
 "32730561"
 ]
 },
 {
-"text": "非手術治療 1 年內的失能天數較少（6.6 對 10.9 天）；16 項次要結果中 10 項兩組無差異。",
+"text": "Nonoperative management had fewer disability days at 1 year (6.6 vs 10.9); 10 of 16 secondary outcomes did not differ.",
 "refs": [
 "32730561"
 ]
@@ -1614,16 +1604,16 @@
 ]
 },
 {
-"topic": "克隆氏症早期治療",
+"topic": "Early treatment of Crohn's disease",
 "items": [
 {
-"text": "RISK 世代（傾向分數配對）：新診斷的發炎型克隆氏症兒童，診斷 3 個月內使用抗 TNF，1 年無類固醇、無手術緩解 85.3%，早期免疫調節劑 60.3%。",
+"text": "RISK cohort (propensity-matched): in newly diagnosed inflammatory Crohn's disease, anti-TNF within 3 months of diagnosis gave 85.3% corticosteroid- and surgery-free remission at 1 year vs 60.3% with early immunomodulator.",
 "refs": [
 "24162032"
 ]
 },
 {
-"text": "早期免疫調節劑與未早期使用免疫治療相比緩解率沒有差異；只有早期抗 TNF 組身高 z 值較基準上升。",
+"text": "Early immunomodulator did not differ from no early immunotherapy; height z score increased from baseline only with early anti-TNF.",
 "refs": [
 "24162032"
 ]
@@ -1631,16 +1621,16 @@
 ]
 },
 {
-"topic": "乳糜瀉免切片診斷",
+"topic": "No-biopsy celiac diagnosis",
 "items": [
 {
-"text": "21 國 707 名兒童的前瞻研究：TGA-IgA ≥10 倍正常上限、EMA 陽性加上任何症狀，診斷乳糜瀉的 PPV 達 99.75%。",
+"text": "Prospective study of 707 children in 21 countries: TGA-IgA ≥10× ULN, positive EMA, and any symptom identified celiac disease with a PPV of 99.75%.",
 "refs": [
 "28624578"
 ]
 },
 {
-"text": "加做 HLA 檢測沒有提高準確度；抗體較低時各實驗室結果差異大。",
+"text": "Adding HLA testing did not increase accuracy; results varied greatly between laboratories at lower antibody levels.",
 "refs": [
 "28624578"
 ]
@@ -1648,16 +1638,16 @@
 ]
 },
 {
-"topic": "嬰兒胃食道逆流",
+"topic": "Infant GERD",
 "items": [
 {
-"text": "1–12 個月疑似 GERD 症狀的嬰兒，lansoprazole 4 週與安慰劑的有效率相同（都是 54%）。",
+"text": "Infants aged 1–12 months with symptoms attributed to GERD: 4 weeks of lansoprazole had the same response rate as placebo (54% each).",
 "refs": [
 "19054529"
 ]
 },
 {
-"text": "Lansoprazole 組嚴重不良事件（特別是下呼吸道感染）較多（10 對 2 例）。",
+"text": "Serious adverse events, particularly lower respiratory tract infections, were more frequent with lansoprazole (10 vs 2).",
 "refs": [
 "19054529"
 ]
@@ -1670,12 +1660,13 @@
 "id": "hemonc",
 "zh": "小兒血液腫瘤",
 "name": "Pediatric Hematology and Oncology",
+"short": "Hematology/Oncology",
 "topics": [
 {
-"topic": "急性淋巴性白血病",
+"topic": "Acute lymphoblastic leukemia",
 "items": [
 {
-"text": "在高所得國家，兒童 ALL 的 5 年存活率已接近 90%。",
+"text": "In high-income countries, 5-year survival for childhood ALL approaches 90%.",
 "refs": [
 "26465987"
 ],
@@ -1684,16 +1675,16 @@
 ]
 },
 {
-"topic": "鐮刀型貧血",
+"topic": "Sickle cell disease",
 "items": [
 {
-"text": "BABY HUG：9–18 個月鐮刀型貧血幼兒使用 hydroxyurea，主要終點（脾臟功能、腎絲球過濾率）無顯著差異，但明顯減少疼痛與指（趾）炎。",
+"text": "BABY HUG: hydroxyurea in children aged 9–18 months with sickle cell anemia did not significantly change the primary end points (spleen function, GFR) but markedly reduced pain and dactylitis.",
 "refs": [
 "21571150"
 ]
 },
 {
-"text": "STOP 試驗：經顱都卜勒流速異常（≥200 cm/s）的鐮刀型貧血兒童定期輸血，可大幅降低第一次中風的風險。",
+"text": "STOP trial: regular transfusion in children with sickle cell anemia and abnormal transcranial Doppler velocity (≥200 cm/s) greatly reduces the risk of first stroke.",
 "refs": [
 "9647873"
 ],
@@ -1702,16 +1693,16 @@
 ]
 },
 {
-"topic": "免疫性血小板低下",
+"topic": "Immune thrombocytopenia",
 "items": [
 {
-"text": "ASH 2019 共 21 項建議，證據都不足以做強建議；整體傾向避免藥物副作用，並重視共同決策，特別是第二線治療。",
+"text": "ASH 2019 has 21 recommendations, none supported by evidence strong enough for a strong recommendation; overall it favors avoiding medication adverse effects and emphasizes shared decision-making, especially for second-line therapy.",
 "refs": [
 "31794604"
 ]
 },
 {
-"text": "新診斷 ITP 兒童若沒有出血或只有皮膚出血，建議觀察而非使用類固醇。",
+"text": "Children with newly diagnosed ITP and no or only skin bleeding should be observed rather than given corticosteroids.",
 "refs": [
 "31794604"
 ],
@@ -1720,16 +1711,16 @@
 ]
 },
 {
-"topic": "缺鐵",
+"topic": "Iron deficiency",
 "items": [
 {
-"text": "嬰幼兒缺鐵（無論是否已貧血）可能對神經發展造成長期不良影響，應積極預防與消除。",
+"text": "Iron deficiency in infants and toddlers, with or without anemia, may have long-term adverse neurodevelopmental effects and should be actively prevented and eliminated.",
 "refs": [
 "20923825"
 ]
 },
 {
-"text": "AAP 2010 建議約 1 歲時普遍篩檢貧血（血紅素）並評估缺鐵危險因子。",
+"text": "AAP 2010 recommends universal anemia screening (hemoglobin) and assessment of iron deficiency risk factors at about 1 year of age.",
 "refs": [
 "20923825"
 ],
@@ -1738,16 +1729,16 @@
 ]
 },
 {
-"topic": "發燒合併嗜中性球低下",
+"topic": "Febrile neutropenia",
 "items": [
 {
-"text": "2023 指引：低風險病人若臨床穩定、已退燒且血液培養 48 小時陰性，即使骨髓尚未恢復也可停止經驗性抗生素。",
+"text": "2023 guideline: in low-risk patients who are clinically well, afebrile, and have negative blood cultures at 48 hours, empiric antibiotics can be stopped even without marrow recovery.",
 "refs": [
 "36689694"
 ]
 },
 {
-"text": "臨床不穩定的發燒病人應儘快開始經驗性抗生素；高風險且未接受抗黴菌預防者，可考慮先發性抗黴菌治療。",
+"text": "Clinically unstable febrile patients should start empiric antibiotics promptly; pre-emptive antifungal therapy may be considered in high-risk patients not on antifungal prophylaxis.",
 "refs": [
 "36689694"
 ]
@@ -1755,10 +1746,10 @@
 ]
 },
 {
-"topic": "靜脈血栓栓塞",
+"topic": "Venous thromboembolism",
 "items": [
 {
-"text": "ASH 2018 兒童 VTE 指引共 30 項建議，涵蓋有症狀與無症狀的深部靜脈栓塞，特別著重中心靜脈導管相關 VTE，也涵蓋腎靜脈、門靜脈、腦靜脈竇血栓與同型合子 protein C 缺乏。",
+"text": "ASH 2018 pediatric VTE guideline has 30 recommendations covering symptomatic and asymptomatic DVT, with emphasis on central venous catheter–related VTE, as well as renal vein, portal vein, and cerebral sinovenous thrombosis and homozygous protein C deficiency.",
 "refs": [
 "30482766"
 ]
@@ -1766,16 +1757,16 @@
 ]
 },
 {
-"topic": "何杰金氏淋巴瘤",
+"topic": "Hodgkin lymphoma",
 "items": [
 {
-"text": "AHOD1331：高風險兒童何杰金氏淋巴瘤化療加上 brentuximab vedotin，3 年無事件存活 92.1%，標準組 82.5%（HR 0.41），毒性相近。",
+"text": "AHOD1331: adding brentuximab vedotin to chemotherapy for high-risk pediatric Hodgkin lymphoma gave 3-year EFS of 92.1% vs 82.5% (HR 0.41) with similar toxicity.",
 "refs": [
 "36322844"
 ]
 },
 {
-"text": "兩組接受局部放射治療的比例相近（53.4% 對 56.8%），3 年整體存活率都接近 99%。",
+"text": "Rates of involved-site radiotherapy were similar (53.4% vs 56.8%), and 3-year overall survival was near 99% in both groups.",
 "refs": [
 "36322844"
 ]
@@ -1783,16 +1774,16 @@
 ]
 },
 {
-"topic": "A 型血友病",
+"topic": "Hemophilia A",
 "items": [
 {
-"text": "HAVEN 3：無抑制因子的 A 型血友病接受 emicizumab 皮下預防（每週或每 2 週），年出血率約 1.3–1.5 次，比不預防（38.2 次）低 96–97%。",
+"text": "HAVEN 3: in hemophilia A without inhibitors, subcutaneous emicizumab prophylaxis (weekly or every 2 weeks) gave annualized bleeding rates of about 1.3–1.5, 96–97% lower than no prophylaxis (38.2).",
 "refs": [
 "30157389"
 ]
 },
 {
-"text": "與先前的第八因子預防相比，emicizumab 使年出血率再降 68%；沒有血栓、血栓性微血管病變或新的第八因子抑制因子。",
+"text": "Compared with prior factor VIII prophylaxis, emicizumab lowered the bleeding rate by a further 68%; there were no thrombotic events, thrombotic microangiopathy, or new factor VIII inhibitors.",
 "refs": [
 "30157389"
 ]
@@ -1800,16 +1791,16 @@
 ]
 },
 {
-"topic": "鐮刀型貧血中風預防",
+"topic": "Stroke prevention in sickle cell disease",
 "items": [
 {
-"text": "TWiTCH：TCD 流速異常（≥200 cm/s）、已輸血至少 1 年且無嚴重血管病變的 4–16 歲鐮刀型貧血兒童，改用 hydroxyurea 維持的 TCD 流速不劣於持續每月輸血。",
+"text": "TWiTCH: in children aged 4–16 with sickle cell anemia, abnormal TCD velocity (≥200 cm/s), ≥1 year of transfusions, and no severe vasculopathy, switching to hydroxyurea maintained TCD velocities non-inferior to continued monthly transfusions.",
 "refs": [
 "26670617"
 ]
 },
 {
-"text": "24 個月內兩組都沒有中風，各有 3 次暫時性腦缺血；MRI 兩組都沒有新的腦梗塞。",
+"text": "Over 24 months there were no strokes in either group and 3 TIAs in each; MRI showed no new cerebral infarcts in either group.",
 "refs": [
 "26670617"
 ]
@@ -1817,16 +1808,16 @@
 ]
 },
 {
-"topic": "兒童 ITP",
+"topic": "Childhood ITP",
 "items": [
 {
-"text": "TIKI：新診斷 ITP、血小板 ≤20×10⁹/L 且輕中度出血的兒童，單次 IVIG 與觀察相比，慢性 ITP 比例 18.6% 對 28.9%，差異不顯著。",
+"text": "TIKI: in children with newly diagnosed ITP, platelets ≤20×10⁹/L, and mild–moderate bleeding, single-dose IVIG vs observation gave chronic ITP in 18.6% vs 28.9% (not significant).",
 "refs": [
 "29945954"
 ]
 },
 {
-"text": "IVIG 組前 3 個月完全反應率較高；4–5 級出血觀察組 9%、IVIG 組 1%。",
+"text": "Complete response in the first 3 months was higher with IVIG; grade 4–5 bleeding occurred in 9% with observation vs 1% with IVIG.",
 "refs": [
 "29945954"
 ]
@@ -1834,16 +1825,16 @@
 ]
 },
 {
-"topic": "高風險神經母細胞瘤",
+"topic": "High-risk neuroblastoma",
 "items": [
 {
-"text": "誘導與幹細胞移植有反應的高風險神經母細胞瘤，isotretinoin 加抗 GD2 抗體（ch14.18）＋GM-CSF＋IL-2，2 年無事件存活 66%，單用 isotretinoin 46%。",
+"text": "High-risk neuroblastoma responding to induction and stem-cell transplant: isotretinoin plus anti-GD2 antibody (ch14.18) + GM-CSF + IL-2 gave 2-year EFS of 66% vs 46% with isotretinoin alone.",
 "refs": [
 "20879881"
 ]
 },
 {
-"text": "免疫治療毒性高：3–5 級疼痛 52%、微血管滲漏 23%、過敏反應 25%。",
+"text": "Immunotherapy toxicity was high: grade 3–5 pain 52%, capillary leak 23%, hypersensitivity reactions 25%.",
 "refs": [
 "20879881"
 ]
@@ -1856,23 +1847,36 @@
 "id": "hospital",
 "zh": "小兒住院醫學",
 "name": "Pediatric Hospital Medicine",
+"short": "Hospital Medicine",
 "topics": [
 {
-"topic": "細支氣管炎",
+"topic": "Bronchiolitis",
 "items": [
 {
-"text": "AAP 2014 指引適用 1–23 個月；診斷與嚴重度評估以病史與身體檢查為主，不需常規胸部 X 光或病毒檢測。",
+"text": "AAP 2014 guideline applies to ages 1–23 months; diagnosis and severity assessment rely on history and examination, without routine chest radiographs or viral testing.",
 "refs": [
 "25349312"
 ],
 "full": true
 },
 {
-"text": "不應使用 albuterol、epinephrine 或全身性類固醇；血氧 ≥90% 時可不給氧。",
+"text": "Albuterol, epinephrine, and systemic corticosteroids should not be used; supplemental oxygen may be withheld if SpO2 ≥90%.",
 "refs": [
 "25349312"
 ],
 "full": true
+},
+{
+"text": "PARIS: in infants with bronchiolitis needing oxygen, early high-flow therapy reduced escalation of care to 12% vs 23% with standard oxygen; length of stay and oxygen duration did not differ.",
+"refs": [
+"29562151"
+]
+},
+{
+"text": "Among infants failing standard oxygen, 61% responded to rescue high-flow therapy.",
+"refs": [
+"29562151"
+]
 }
 ]
 },
@@ -1880,19 +1884,19 @@
 "topic": "BRUE",
 "items": [
 {
-"text": "AAP 2016 以 BRUE 取代 ALTE：<1 歲嬰兒突發、短暫且已緩解的發紺或蒼白、呼吸消失／減少／不規則、張力明顯改變或反應程度改變。",
+"text": "AAP 2016 replaced ALTE with BRUE: in an infant <1 year, a sudden, brief, now-resolved episode of cyanosis or pallor; absent, decreased, or irregular breathing; marked change in tone; or altered responsiveness.",
 "refs": [
 "27244835"
 ]
 },
 {
-"text": "經適當病史與身體檢查仍無法解釋時才診斷 BRUE，並依病史與身體檢查分為低風險與高風險。",
+"text": "BRUE is diagnosed only when unexplained after appropriate history and examination, and is classified as lower or higher risk based on history and examination.",
 "refs": [
 "27244835"
 ]
 },
 {
-"text": "低風險條件：>60 天、出生 ≥32 週且矯正 ≥45 週、第一次發作、持續 <1 分鐘、未經受訓人員 CPR、病史與身體檢查無異常。",
+"text": "Lower-risk criteria: age >60 days, born ≥32 weeks and corrected ≥45 weeks, first event, duration <1 minute, no CPR by trained provider, and no concerning history or examination findings.",
 "refs": [
 "27244835"
 ],
@@ -1901,10 +1905,10 @@
 ]
 },
 {
-"topic": "維持性輸液",
+"topic": "Maintenance IV fluids",
 "items": [
 {
-"text": "AAP 2018：28 天至 18 歲需維持性輸液者，應使用含適量氯化鉀與葡萄糖的等張溶液，可顯著降低低血鈉風險（強建議）。",
+"text": "AAP 2018: patients aged 28 days–18 years needing maintenance IV fluids should receive isotonic solutions with appropriate KCl and dextrose, which significantly reduce hyponatremia risk (strong recommendation).",
 "refs": [
 "30478247"
 ]
@@ -1912,10 +1916,10 @@
 ]
 },
 {
-"topic": "社區型肺炎",
+"topic": "Community-acquired pneumonia",
 "items": [
 {
-"text": "SCOUT-CAP：門診 CAP 對初始治療有反應的兒童，抗生素 5 天策略優於 10 天；臨床反應與副作用相當，抗生素暴露與抗藥性減少。",
+"text": "SCOUT-CAP: in outpatient children with CAP responding to initial treatment, a 5-day antibiotic strategy was superior to 10 days, with similar clinical response and adverse effects and less antibiotic exposure and resistance.",
 "refs": [
 "35040920"
 ]
@@ -1923,27 +1927,10 @@
 ]
 },
 {
-"topic": "細支氣管炎",
+"topic": "Nephrotoxic medications",
 "items": [
 {
-"text": "PARIS 試驗：需要氧氣的細支氣管炎嬰兒早期使用高流量氧療，需升級照護的比例 12%，標準氧療組 23%；住院天數與用氧時間無差異。",
-"refs": [
-"29562151"
-]
-},
-{
-"text": "標準氧療失敗的嬰兒中，61% 對高流量救援治療有反應。",
-"refs": [
-"29562151"
-]
-}
-]
-},
-{
-"topic": "腎毒性藥物",
-"items": [
-{
-"text": "NINJA 品質改善計畫：以電子病歷篩出使用 ≥3 種腎毒性藥物或 aminoglycoside >3 天的住院兒童並每日驗肌酸酐，暴露率下降 38%，急性腎損傷下降 64%。",
+"text": "NINJA quality-improvement program: EHR screening for hospitalized children receiving ≥3 nephrotoxic drugs or aminoglycosides >3 days with daily creatinine monitoring reduced exposure by 38% and AKI by 64%.",
 "refs": [
 "27217196"
 ]
@@ -1951,16 +1938,16 @@
 ]
 },
 {
-"topic": "骨髓炎出院後抗生素",
+"topic": "Post-discharge antibiotics for osteomyelitis",
 "items": [
 {
-"text": "2060 名急性骨髓炎兒童：出院後改口服抗生素與經 PICC 靜脈抗生素相比，治療失敗率沒有差異。",
+"text": "In 2060 children with acute osteomyelitis, post-discharge oral antibiotics vs IV antibiotics via PICC had similar treatment failure rates.",
 "refs": [
 "25506733"
 ]
 },
 {
-"text": "PICC 組的藥物不良反應略多，並另有導管相關併發症，因此出院後口服治療是合理選擇。",
+"text": "The PICC group had slightly more adverse drug reactions plus catheter-related complications, making post-discharge oral therapy a reasonable choice.",
 "refs": [
 "25506733"
 ],
@@ -1969,16 +1956,16 @@
 ]
 },
 {
-"topic": "泌尿道感染療程",
+"topic": "UTI treatment duration",
 "items": [
 {
-"text": "SCOUT：2 個月–10 歲泌尿道感染、抗生素 5 天後已改善的兒童，再給 5 天安慰劑（短療程）的治療失敗率 4.2%，標準 10 天療程 0.6%。",
+"text": "SCOUT: in children aged 2 months–10 years with UTI improving after 5 days of antibiotics, 5 more days of placebo (short course) had 4.2% treatment failure vs 0.6% with a standard 10-day course.",
 "refs": [
 "37358858"
 ]
 },
 {
-"text": "短療程組在第一次回診時較常出現無症狀菌尿或尿液培養陽性；之後的泌尿道感染、不良事件與腸道抗藥菌移生兩組沒有差異。",
+"text": "The short-course group more often had asymptomatic bacteriuria or positive urine culture at the first follow-up; later UTIs, adverse events, and GI colonization with resistant organisms did not differ.",
 "refs": [
 "37358858"
 ]
@@ -1986,16 +1973,16 @@
 ]
 },
 {
-"topic": "細支氣管炎血氧目標",
+"topic": "Oxygen targets in bronchiolitis",
 "items": [
 {
-"text": "BIDS：6 週–12 個月細支氣管炎住院嬰兒，以 SpO2 ≥90% 為給氧目標與 ≥94% 相比，咳嗽緩解時間相同（中位 15 天），兩者等效。",
+"text": "BIDS: in infants 6 weeks–12 months hospitalized with bronchiolitis, an oxygen target of SpO2 ≥90% vs ≥94% gave the same time to cough resolution (median 15 days); the strategies were equivalent.",
 "refs": [
 "26382998"
 ]
 },
 {
-"text": "兩組不良事件沒有顯著差異；作者結論是 90% 目標與 94% 一樣安全有效。",
+"text": "Adverse events did not differ significantly; the authors concluded a 90% target is as safe and clinically effective as 94%.",
 "refs": [
 "26382998"
 ]
@@ -2003,16 +1990,16 @@
 ]
 },
 {
-"topic": "維持輸液鈉濃度",
+"topic": "Sodium content of maintenance fluids",
 "items": [
 {
-"text": "住院兒童維持輸液 ≥6 小時，鈉 140 mmol/L（等張）比 77 mmol/L 低血鈉較少（4% 對 11%），不良事件沒有增加。",
+"text": "In hospitalized children needing maintenance fluids ≥6 hours, sodium 140 mmol/L (isotonic) vs 77 mmol/L caused less hyponatremia (4% vs 11%) without more adverse events.",
 "refs": [
 "25472864"
 ]
 },
 {
-"text": "作者結論：兒童維持輸液應使用等張液。",
+"text": "Authors' conclusion: isotonic fluid should be used for maintenance hydration in children.",
 "refs": [
 "25472864"
 ]
@@ -2020,16 +2007,16 @@
 ]
 },
 {
-"topic": "發燒泌尿道感染口服治療",
+"topic": "Oral therapy for febrile UTI",
 "items": [
 {
-"text": "1–24 個月發燒泌尿道感染，口服 cefixime 與先靜脈治療相比，退燒時間（25 對 24 小時）、再感染與 6 個月腎疤痕都相近。",
+"text": "Febrile UTI aged 1–24 months: oral cefixime vs initial IV therapy gave similar time to defervescence (25 vs 24 hours), reinfection, and renal scarring at 6 months.",
 "refs": [
 "10390264"
 ]
 },
 {
-"text": "口服治療費用不到靜脈治療的一半（1473 對 3577 美元）。",
+"text": "Oral treatment cost less than half of IV treatment ($1473 vs $3577).",
 "refs": [
 "10390264"
 ]
@@ -2042,18 +2029,19 @@
 "id": "infectious",
 "zh": "小兒感染",
 "name": "Pediatric Infectious Diseases",
+"short": "Infectious Diseases",
 "topics": [
 {
-"topic": "發燒嬰兒",
+"topic": "Febrile infants",
 "items": [
 {
-"text": "AAP 2021 指引適用於 8–60 天、外觀良好、足月、體溫 ≥38.0°C 的嬰兒，共 21 項關鍵建議。",
+"text": "AAP 2021 guideline applies to well-appearing term infants 8–60 days old with temperature ≥38.0°C and includes 21 key action statements.",
 "refs": [
 "34281996"
 ]
 },
 {
-"text": "評估流程依年齡分成 8–21 天、22–28 天、29–60 天三套。",
+"text": "Evaluation algorithms are split into three age groups: 8–21, 22–28, and 29–60 days.",
 "refs": [
 "34281996"
 ]
@@ -2061,10 +2049,10 @@
 ]
 },
 {
-"topic": "急性中耳炎",
+"topic": "Acute otitis media",
 "items": [
 {
-"text": "AAP 2013 指引適用於 6 個月至 12 歲無併發症的急性中耳炎，訂有嚴格的診斷定義，並涵蓋止痛、先觀察或立即給抗生素的選擇與預防措施。",
+"text": "AAP 2013 guideline applies to uncomplicated AOM in children 6 months–12 years, with stringent diagnostic definitions and guidance on analgesia, observation vs immediate antibiotics, and prevention.",
 "refs": [
 "23439909"
 ]
@@ -2072,22 +2060,22 @@
 ]
 },
 {
-"topic": "泌尿道感染",
+"topic": "Urinary tract infection",
 "items": [
 {
-"text": "2–24 個月發燒幼兒 UTI 的診斷需同時有膿尿，且適當採檢的尿液培養出單一致病菌 ≥50,000 CFU/mL。",
+"text": "UTI in febrile children 2–24 months requires both pyuria and ≥50,000 CFU/mL of a single uropathogen in an appropriately collected urine specimen.",
 "refs": [
 "21873693"
 ]
 },
 {
-"text": "抗生素治療 7–14 天，並應安排腎臟與膀胱超音波檢查。",
+"text": "Treat with antibiotics for 7–14 days and obtain renal and bladder ultrasonography.",
 "refs": [
 "21873693"
 ]
 },
 {
-"text": "第一次發燒性 UTI 後不常規做 VCUG；超音波顯示水腎、腎臟疤痕或疑似高度逆流、阻塞性尿路病變時才做。",
+"text": "VCUG is not routine after a first febrile UTI; it is indicated if ultrasound shows hydronephrosis, scarring, or findings suggesting high-grade reflux or obstructive uropathy.",
 "refs": [
 "21873693"
 ]
@@ -2095,127 +2083,122 @@
 ]
 },
 {
-"topic": "A 群鏈球菌咽炎",
+"topic": "Group A streptococcal pharyngitis",
 "items": [
 {
-"text": "盤尼西林或 amoxicillin 仍是首選；對盤尼西林過敏者的選項包含 clindamycin。",
+"text": "Penicillin or amoxicillin remains first choice; options for penicillin-allergic patients include clindamycin.",
 "refs": [
 "22965026"
 ]
-}
-]
 },
 {
-"topic": "RSV 預防",
-"items": [
-{
-"text": "MELODY 試驗：≥35 週出生的健康嬰兒在 RSV 季前打一劑 nirsevimab，需就醫的 RSV 下呼吸道感染由 5.0% 降到 1.2%（保護效果 74.5%）。",
-"refs": [
-"35235726"
-]
-},
-{
-"text": "同一試驗中 RSV 住院率為 0.6% 對 1.6%，差異未達統計顯著（P = 0.07）。",
-"refs": [
-"35235726"
-]
-}
-]
-},
-{
-"topic": "先天性 CMV",
-"items": [
-{
-"text": "2017 國際共識：不支持孕婦全面篩檢 CMV，也不建議常規使用 CMV 免疫球蛋白預防或治療；但建議考慮新生兒全面篩檢，以便及早發現感音神經性聽損與發展遲緩。",
-"refs": [
-"28291720"
-]
-},
-{
-"text": "中重度症狀性先天 CMV 新生兒，建議在出生 1 個月內開始口服 valganciclovir，療程 6 個月。",
-"refs": [
-"28291720"
-],
-"full": true
-}
-]
-},
-{
-"topic": "萊姆病",
-"items": [
-{
-"text": "IDSA／AAN／ACR 2020 萊姆病指引涵蓋預防，以及游走性紅斑、神經、心臟、風濕表現與合併其他蜱媒感染的診斷與治療。",
-"refs": [
-"33417672"
-]
-},
-{
-"text": "典型游走性紅斑以臨床診斷，不需抗體檢測；建議 doxycycline 10 天，兒童短期使用 doxycycline 也可接受。",
-"refs": [
-"33417672"
-],
-"full": true
-}
-]
-},
-{
-"topic": "社區型肺炎",
-"items": [
-{
-"text": "CAP-IT：6 個月以上、出院口服 amoxicillin 的 CAP 兒童，低劑量（35–50 mg/kg/d）不劣於高劑量（70–90），3 天療程不劣於 7 天；28 天內需再用抗生素都約 12.5%。",
-"refs": [
-"34726708"
-]
-},
-{
-"text": "3 天療程咳嗽時間略長（中位 12 天對 10 天）；14 項次要結果中只有咳嗽相關兩項有差異。",
-"refs": [
-"34726708"
-]
-}
-]
-},
-{
-"topic": "急性中耳炎療程",
-"items": [
-{
-"text": "6–23 個月急性中耳炎，amoxicillin-clavulanate 5 天的臨床失敗率 34%，10 天為 16%，短療程失敗較多。",
-"refs": [
-"28002709"
-]
-},
-{
-"text": "兩組復發、不良事件與青黴素不敏感菌移生沒有差異；每週與 ≥3 名兒童相處 ≥10 小時者臨床失敗較多。",
-"refs": [
-"28002709"
-]
-}
-]
-},
-{
-"topic": "化膿性關節炎療程",
-"items": [
-{
-"text": "芬蘭 RCT（3 個月–15 歲、培養陽性的化膿性關節炎）：抗生素 10 天（前 2–4 天靜脈）與 30 天療效相同，所有病人都痊癒無後遺症。",
-"refs": [
-"19323633"
-]
-},
-{
-"text": "作者建議：若臨床反應良好且 CRP 很快恢復正常，高劑量吸收良好的抗生素不到 2 週、只做一次關節抽吸即可。",
-"refs": [
-"19323633"
-]
-}
-]
-},
-{
-"topic": "A 群鏈球菌咽炎",
-"items": [
-{
-"text": "3–18 歲 GAS 咽炎，amoxicillin 每天一次與每天兩次（共 10 天）療效不劣，副作用相近。",
+"text": "GAS pharyngitis aged 3–18: once-daily amoxicillin was non-inferior to twice-daily (10 days), with similar adverse effects.",
 "refs": [
 "16940830"
+]
+}
+]
+},
+{
+"topic": "RSV prevention",
+"items": [
+{
+"text": "MELODY: a single nirsevimab dose before RSV season in healthy infants born ≥35 weeks reduced medically attended RSV lower respiratory tract infection from 5.0% to 1.2% (efficacy 74.5%).",
+"refs": [
+"35235726"
+]
+},
+{
+"text": "RSV hospitalization was 0.6% vs 1.6%, not statistically significant (P = 0.07).",
+"refs": [
+"35235726"
+]
+}
+]
+},
+{
+"topic": "Congenital CMV",
+"items": [
+{
+"text": "2017 international consensus: universal maternal CMV screening and routine CMV hyperimmune globulin for prevention or treatment are not recommended; universal neonatal screening should be considered to detect sensorineural hearing loss and developmental delay early.",
+"refs": [
+"28291720"
+]
+},
+{
+"text": "Neonates with moderately to severely symptomatic congenital CMV should start oral valganciclovir within the first month of life for 6 months.",
+"refs": [
+"28291720"
+],
+"full": true
+}
+]
+},
+{
+"topic": "Lyme disease",
+"items": [
+{
+"text": "IDSA/AAN/ACR 2020 Lyme disease guideline covers prevention and the diagnosis and treatment of erythema migrans, neurologic, cardiac, and rheumatologic manifestations, and tick-borne coinfections.",
+"refs": [
+"33417672"
+]
+},
+{
+"text": "Typical erythema migrans is diagnosed clinically without antibody testing; doxycycline for 10 days is recommended, and short-course doxycycline is acceptable in children.",
+"refs": [
+"33417672"
+],
+"full": true
+}
+]
+},
+{
+"topic": "Community-acquired pneumonia",
+"items": [
+{
+"text": "CAP-IT: in children ≥6 months discharged on oral amoxicillin for CAP, lower dose (35–50 mg/kg/d) was non-inferior to higher dose (70–90) and 3 days non-inferior to 7 days; antibiotic re-treatment within 28 days was about 12.5% in each.",
+"refs": [
+"34726708"
+]
+},
+{
+"text": "Cough lasted slightly longer with 3 days (median 12 vs 10 days); only two cough-related outcomes of 14 secondary end points differed.",
+"refs": [
+"34726708"
+]
+}
+]
+},
+{
+"topic": "AOM treatment duration",
+"items": [
+{
+"text": "AOM at 6–23 months: amoxicillin-clavulanate for 5 days had 34% clinical failure vs 16% for 10 days; the short course failed more often.",
+"refs": [
+"28002709"
+]
+},
+{
+"text": "Recurrence, adverse events, and colonization with penicillin-nonsusceptible pathogens did not differ; failure was higher in children exposed to ≥3 children for ≥10 hours per week.",
+"refs": [
+"28002709"
+]
+}
+]
+},
+{
+"topic": "Septic arthritis treatment duration",
+"items": [
+{
+"text": "Finnish RCT (culture-positive septic arthritis, 3 months–15 years): 10 days of antibiotics (IV for the first 2–4 days) was as effective as 30 days; all patients recovered without sequelae.",
+"refs": [
+"19323633"
+]
+},
+{
+"text": "Authors' recommendation: if clinical response is good and CRP normalizes quickly, high-dose well-absorbed antibiotics for <2 weeks with a single joint aspiration suffice.",
+"refs": [
+"19323633"
 ]
 }
 ]
@@ -2226,19 +2209,20 @@
 "id": "neonatology",
 "zh": "新生兒",
 "name": "Neonatal-Perinatal Medicine (Neonatology)",
+"short": "Neonatology",
 "topics": [
 {
-"topic": "新生兒黃疸",
+"topic": "Neonatal hyperbilirubinemia",
 "items": [
 {
-"text": "AAP 2022 指引適用於 ≥35 週新生兒，照光與換血門檻依出生週數、小時齡及是否有神經毒性危險因子而定，整體門檻較 2004 年略為提高。",
+"text": "AAP 2022 guideline applies to newborns ≥35 weeks; phototherapy and exchange thresholds depend on gestational age, hours of age, and neurotoxicity risk factors, and are slightly higher overall than in 2004.",
 "refs": [
 "35927462"
 ],
 "full": true
 },
 {
-"text": "新增「升級照護」門檻：總膽紅素達換血門檻減 2 mg/dL 時，即應啟動加強處置並準備換血。",
+"text": "New 'escalation of care' threshold: when total bilirubin reaches 2 mg/dL below the exchange threshold, intensive treatment and preparation for exchange should begin.",
 "refs": [
 "35927462"
 ],
@@ -2247,17 +2231,17 @@
 ]
 },
 {
-"topic": "新生兒急救",
+"topic": "Neonatal resuscitation",
 "items": [
 {
-"text": "不需急救的足月與早產兒，建議延遲臍帶結紮至少 30 秒。",
+"text": "For term and preterm infants not needing resuscitation, delayed cord clamping for at least 30 seconds is recommended.",
 "refs": [
 "33081528"
 ],
 "full": true
 },
 {
-"text": "有效通氣是新生兒急救的首要重點；經適當通氣後心跳仍 <60 次/分，才開始胸外按壓，按壓與通氣比為 3:1。",
+"text": "Effective ventilation is the priority in neonatal resuscitation; chest compressions start only if heart rate remains <60/min after adequate ventilation, at a 3:1 compression-to-ventilation ratio.",
 "refs": [
 "33081528"
 ],
@@ -2266,16 +2250,16 @@
 ]
 },
 {
-"topic": "早發型敗血症",
+"topic": "Early-onset sepsis",
 "items": [
 {
-"text": "產時抗生素預防使新生兒早發型敗血症發生率大幅下降，但單靠實驗室檢查的敏感度與特異度都不足以決定處置。",
+"text": "Intrapartum antibiotic prophylaxis has greatly reduced early-onset neonatal sepsis, but laboratory tests alone lack the sensitivity and specificity to guide management.",
 "refs": [
 "30455342"
 ]
 },
 {
-"text": "≥35 週新生兒應以母親與新生兒的臨床特徵評估風險，據以決定是否給予經驗性抗生素。",
+"text": "For newborns ≥35 weeks, risk should be assessed from maternal and neonatal clinical features to decide on empiric antibiotics.",
 "refs": [
 "30455342"
 ]
@@ -2283,22 +2267,34 @@
 ]
 },
 {
-"topic": "新生兒低血糖",
+"topic": "Neonatal hypoglycemia",
 "items": [
 {
-"text": "PES 2015 建議：有持續性低血糖風險的新生兒，出生 48 小時內血糖目標 >50 mg/dL，48 小時後 >60 mg/dL。",
+"text": "PES 2015 recommendation: in neonates at risk of persistent hypoglycemia, target glucose >50 mg/dL in the first 48 hours and >60 mg/dL after 48 hours.",
 "refs": [
 "25957977"
 ],
 "full": true
+},
+{
+"text": "Sugar Babies: in at-risk newborns 35–42 weeks with hypoglycemia in the first 48 hours, 40% dextrose gel 200 mg/kg reduced treatment failure (14% vs 24%).",
+"refs": [
+"24075361"
+]
+},
+{
+"text": "There were no serious adverse events; the authors recommend dextrose gel as first-line treatment for hypoglycemia in late-preterm and term babies.",
+"refs": [
+"24075361"
+]
 }
 ]
 },
 {
-"topic": "缺氧缺血性腦病變",
+"topic": "Hypoxic-ischemic encephalopathy",
 "items": [
 {
-"text": "Cochrane 統合 11 篇 RCT（1505 名嬰兒）：中重度 HIE 的足月與晚期早產兒在出生 6 小時內開始低溫治療，可降低死亡率且不增加存活者的重度失能。",
+"text": "Cochrane meta-analysis of 11 RCTs (1505 infants): therapeutic hypothermia started within 6 hours of birth in term and late-preterm infants with moderate–severe HIE reduces mortality without increasing major disability in survivors.",
 "refs": [
 "23440789"
 ]
@@ -2306,67 +2302,28 @@
 ]
 },
 {
-"topic": "支氣管肺發育不全",
+"topic": "Bronchopulmonary dysplasia",
 "items": [
 {
-"text": "Jensen 2019 定義依矯正 36 週時的呼吸支持分級：鼻導管 ≤2 L/min 為第 1 級，>2 L/min 或非侵襲性正壓為第 2 級，侵襲性呼吸器為第 3 級。",
+"text": "Jensen 2019 definition grades BPD by respiratory support at 36 weeks PMA: nasal cannula ≤2 L/min is grade 1, >2 L/min or noninvasive positive pressure is grade 2, and invasive ventilation is grade 3.",
 "refs": [
 "30995069"
 ]
 },
 {
-"text": "此分級可正確預測 81% 嬰兒在矯正 18–26 個月時的死亡或嚴重呼吸道疾病；不良結果比例從無 BPD 的 10% 逐級升到第 3 級的 77%。",
+"text": "This grading correctly predicted death or serious respiratory morbidity at 18–26 months corrected age in 81% of infants; adverse outcomes rose from 10% without BPD to 77% with grade 3.",
 "refs": [
 "30995069"
 ]
-}
-]
 },
 {
-"topic": "早產兒呼吸暫停",
-"items": [
-{
-"text": "CAP 試驗：早產兒使用 caffeine，矯正 36 週仍需氧氣的比例 36%，安慰劑 47%；正壓呼吸支持提早約 1 週停止。",
-"refs": [
-"16707748"
-]
-},
-{
-"text": "Caffeine 只暫時減少體重增加（2 週時差距最大，約 23 g）；死亡、腦部超音波異常與壞死性腸炎的比例沒有差異。",
-"refs": [
-"16707748"
-]
-}
-]
-},
-{
-"topic": "早產兒血氧目標",
-"items": [
-{
-"text": "SUPPORT：極早產兒血氧目標 85–89% 與 91–95% 相比，嚴重視網膜病變或死亡的合併結果沒有差異（28.3% 對 32.1%）。",
-"refs": [
-"20472937"
-]
-},
-{
-"text": "低目標組出院前死亡率較高（19.9% 對 16.2%），但存活者嚴重視網膜病變減少約一半（8.6% 對 17.9%）。",
-"refs": [
-"20472937"
-]
-}
-]
-},
-{
-"topic": "支氣管肺發育不全",
-"items": [
-{
-"text": "<30 週、出生 14–28 天仍插管 ≥7 天的早產兒，hydrocortisone 10 天療程與安慰劑相比，36 週時無中重度 BPD 存活率沒有顯著提高（16.6% 對 13.2%）。",
+"text": "Preterm infants <30 weeks still intubated ≥7 days at 14–28 days: a 10-day hydrocortisone course vs placebo did not significantly increase survival without moderate–severe BPD at 36 weeks (16.6% vs 13.2%).",
 "refs": [
 "35320643"
 ]
 },
 {
-"text": "同一試驗 2 歲時無中重度神經發展障礙存活率兩組相近（36.9% 對 37.3%）；hydrocortisone 組需用藥的高血壓較多（4.3% 對 1.0%）。",
+"text": "Survival without moderate–severe neurodevelopmental impairment at 2 years was similar (36.9% vs 37.3%); hypertension requiring treatment was more common with hydrocortisone (4.3% vs 1.0%).",
 "refs": [
 "35320643"
 ]
@@ -2374,35 +2331,52 @@
 ]
 },
 {
-"topic": "早產兒輸血閾值",
+"topic": "Apnea of prematurity",
 "items": [
 {
-"text": "TOP：≤1000 g、22–28 週早產兒，較高與較低血紅素輸血閾值相比，2 歲時死亡或神經發展障礙相同（50.1% 對 49.8%）。",
+"text": "CAP trial: caffeine in preterm infants reduced oxygen need at 36 weeks PMA to 36% vs 47% with placebo; positive airway pressure was discontinued about 1 week earlier.",
 "refs": [
-"33382931"
+"16707748"
 ]
 },
 {
-"text": "兩組死亡率（16.2% 對 15.0%）與神經發展障礙（39.6% 對 40.3%）都相近。",
+"text": "Caffeine only temporarily reduced weight gain (largest difference about 23 g at 2 weeks); death, abnormal cranial ultrasound, and NEC did not differ.",
 "refs": [
-"33382931"
+"16707748"
 ]
 }
 ]
 },
 {
-"topic": "新生兒低血糖",
+"topic": "Oxygen targets in preterm infants",
 "items": [
 {
-"text": "Sugar Babies：35–42 週、出生 48 小時內低血糖的高風險新生兒，40% 葡萄糖凝膠 200 mg/kg 使治療失敗減少（14% 對 24%）。",
+"text": "SUPPORT: in extremely preterm infants, SpO2 targets of 85–89% vs 91–95% did not change the composite of severe ROP or death (28.3% vs 32.1%).",
 "refs": [
-"24075361"
+"20472937"
 ]
 },
 {
-"text": "沒有嚴重不良事件；作者建議葡萄糖凝膠作為晚期早產與足月兒低血糖的第一線處置。",
+"text": "The lower-target group had higher mortality before discharge (19.9% vs 16.2%) but about half the severe ROP among survivors (8.6% vs 17.9%).",
 "refs": [
-"24075361"
+"20472937"
+]
+}
+]
+},
+{
+"topic": "Transfusion thresholds in preterm infants",
+"items": [
+{
+"text": "TOP: in infants ≤1000 g at 22–28 weeks, higher vs lower hemoglobin transfusion thresholds gave the same death or neurodevelopmental impairment at 2 years (50.1% vs 49.8%).",
+"refs": [
+"33382931"
+]
+},
+{
+"text": "Death (16.2% vs 15.0%) and neurodevelopmental impairment (39.6% vs 40.3%) were also similar.",
+"refs": [
+"33382931"
 ]
 }
 ]
@@ -2413,25 +2387,26 @@
 "id": "nephrology",
 "zh": "小兒腎臟",
 "name": "Pediatric Nephrology",
+"short": "Nephrology",
 "topics": [
 {
-"topic": "高血壓",
+"topic": "Hypertension",
 "items": [
 {
-"text": "AAP 2017 指引以「血壓偏高（elevated BP）」取代「高血壓前期」，並改用正常體重兒童資料建立血壓常模。",
+"text": "AAP 2017 guideline replaces 'prehypertension' with 'elevated BP' and uses normal-weight children to define BP norms.",
 "refs": [
 "28827377"
 ]
 },
 {
-"text": "≥13 歲的血壓分類與成人 AHA／ACC 一致：120–129/<80 為偏高，130–139/80–89 為第 1 期，≥140/90 為第 2 期；篩檢只需在預防保健就診時量測。",
+"text": "BP categories for ≥13 years match adult AHA/ACC: 120–129/<80 elevated, 130–139/80–89 stage 1, ≥140/90 stage 2; screening is needed only at preventive care visits.",
 "refs": [
 "28827377"
 ],
 "full": true
 },
 {
-"text": "擴大 24 小時動態血壓監測的角色；心臟超音波一般只在開始用藥前安排。",
+"text": "The role of 24-hour ambulatory BP monitoring is expanded; echocardiography is generally obtained only before starting medication.",
 "refs": [
 "28827377"
 ]
@@ -2439,22 +2414,22 @@
 ]
 },
 {
-"topic": "腎病症候群",
+"topic": "Nephrotic syndrome",
 "items": [
 {
-"text": "特發性腎病症候群約 85–90% 在類固醇治療 4–6 週內完全緩解（類固醇敏感型）。",
+"text": "About 85–90% of idiopathic nephrotic syndrome achieves complete remission within 4–6 weeks of corticosteroids (steroid-sensitive).",
 "refs": [
 "36269406"
 ]
 },
 {
-"text": "類固醇敏感者中 70–80% 至少復發一次，最多一半會頻繁復發或依賴類固醇。",
+"text": "Of steroid-sensitive patients, 70–80% relapse at least once, and up to half become frequently relapsing or steroid-dependent.",
 "refs": [
 "36269406"
 ]
 },
 {
-"text": "IPNA 2023 初次發作建議 prednisone 60 mg/m²/日（或 2 mg/kg）4 週，再 40 mg/m²（或 1.5 mg/kg）隔日 4 週。",
+"text": "IPNA 2023 for the first episode: prednisone 60 mg/m²/day (or 2 mg/kg) for 4 weeks, then 40 mg/m² (or 1.5 mg/kg) on alternate days for 4 weeks.",
 "refs": [
 "36269406"
 ],
@@ -2463,16 +2438,16 @@
 ]
 },
 {
-"topic": "膀胱輸尿管逆流",
+"topic": "Vesicoureteral reflux",
 "items": [
 {
-"text": "RIVUR：VUR 兒童在 UTI 後使用預防性抗生素可使復發減半（HR 0.50），初次感染為發燒性或合併膀胱腸道功能障礙者特別有效。",
+"text": "RIVUR: antimicrobial prophylaxis after UTI in children with VUR halved recurrence (HR 0.50), especially when the index infection was febrile or with bladder–bowel dysfunction.",
 "refs": [
 "24795142"
 ]
 },
 {
-"text": "同一試驗中腎臟疤痕發生率沒有差異（11.9% 對 10.2%）。",
+"text": "Renal scarring did not differ (11.9% vs 10.2%).",
 "refs": [
 "24795142"
 ]
@@ -2480,10 +2455,10 @@
 ]
 },
 {
-"topic": "急性腎損傷",
+"topic": "Acute kidney injury",
 "items": [
 {
-"text": "腎毒性藥物是住院兒童急性腎損傷最常見的原因之一；系統性篩檢與每日肌酸酐監測可使腎毒性藥物相關 AKI 下降 64%。",
+"text": "Nephrotoxic medications are among the most common causes of AKI in hospitalized children; systematic screening with daily creatinine monitoring reduced nephrotoxic-medication AKI by 64%.",
 "refs": [
 "27217196"
 ]
@@ -2491,10 +2466,10 @@
 ]
 },
 {
-"topic": "溶血尿毒症候群",
+"topic": "Hemolytic uremic syndrome",
 "items": [
 {
-"text": "STEC 感染使用抗生素：合併所有研究 OR 1.33（未達顯著）；只納入低偏差風險且 HUS 定義正確的研究時，OR 2.24，HUS 風險顯著增加。",
+"text": "Antibiotics in STEC infection: pooled OR for HUS 1.33 (not significant); restricted to low-risk-of-bias studies with appropriate HUS definitions, OR 2.24 with significantly increased HUS risk.",
 "refs": [
 "26917812"
 ]
@@ -2502,10 +2477,10 @@
 ]
 },
 {
-"topic": "慢性腎臟病",
+"topic": "Chronic kidney disease",
 "items": [
 {
-"text": "原始 Schwartz 公式因肌酸酐檢驗方法改變而高估 GFR；CKiD 床邊公式為 eGFR = 0.413 × 身高（cm）÷ 血清肌酸酐（mg/dL）。",
+"text": "The original Schwartz formula overestimates GFR because of changes in creatinine assays; the CKiD bedside formula is eGFR = 0.413 × height (cm) ÷ serum creatinine (mg/dL).",
 "refs": [
 "19158356"
 ]
@@ -2513,16 +2488,16 @@
 ]
 },
 {
-"topic": "重症兒童急性腎損傷",
+"topic": "AKI in critically ill children",
 "items": [
 {
-"text": "AWARE：PICU 病人 26.9% 發生 AKI、11.6% 為重度；重度 AKI 使 28 天死亡風險上升（校正 OR 1.77，死亡率 11.0% 對 2.5%）。",
+"text": "AWARE: 26.9% of PICU patients developed AKI and 11.6% severe AKI; severe AKI increased 28-day mortality (adjusted OR 1.77; 11.0% vs 2.5%).",
 "refs": [
 "27959707"
 ]
 },
 {
-"text": "只用血清肌酸酐判斷，會漏掉 67.2% 以尿量減少表現的 AKI。",
+"text": "Using serum creatinine alone missed 67.2% of AKI identified by reduced urine output.",
 "refs": [
 "27959707"
 ]
@@ -2530,16 +2505,16 @@
 ]
 },
 {
-"topic": "慢性腎臟病血壓目標",
+"topic": "Blood pressure target in CKD",
 "items": [
 {
-"text": "ESCAPE：3–18 歲慢性腎臟病兒童在 ramipril 之外，把 24 小時平均動脈壓控制在第 50 百分位以下，5 年內腎功能減半或進展到末期腎病的比例 29.9%，常規控制組 41.7%（HR 0.65）。",
+"text": "ESCAPE: in children aged 3–18 with CKD on ramipril, targeting 24-hour MAP below the 50th percentile gave 29.9% reaching 50% GFR decline or ESRD within 5 years vs 41.7% with conventional control (HR 0.65).",
 "refs": [
 "19846849"
 ]
 },
 {
-"text": "長期使用 ACE 抑制劑時，蛋白尿起初下降約 50%，之後會逐漸回升；達到血壓目標與蛋白尿下降都是腎病延緩進展的獨立預測因子。",
+"text": "With long-term ACE inhibition, proteinuria initially fell about 50% then gradually rebounded; achieving BP targets and reducing proteinuria were independent predictors of slower progression.",
 "refs": [
 "19846849"
 ]
@@ -2547,16 +2522,16 @@
 ]
 },
 {
-"topic": "難治型腎病症候群",
+"topic": "Complicated nephrotic syndrome",
 "items": [
 {
-"text": "日本多中心 RCT：兒童期發病的複雜型頻繁復發或類固醇依賴型腎病症候群，rituximab（375 mg/m² 每週 1 次共 4 次）無復發期中位 267 天，安慰劑 101 天（HR 0.27）。",
+"text": "Japanese multicenter RCT: in childhood-onset complicated frequently relapsing or steroid-dependent nephrotic syndrome, rituximab (375 mg/m² weekly ×4) gave a median relapse-free period of 267 vs 101 days with placebo (HR 0.27).",
 "refs": [
 "24965823"
 ]
 },
 {
-"text": "同一試驗嚴重不良事件 rituximab 組 42%、安慰劑 25%，差異不顯著。",
+"text": "Serious adverse events occurred in 42% with rituximab vs 25% with placebo (not significant).",
 "refs": [
 "24965823"
 ]
@@ -2564,16 +2539,16 @@
 ]
 },
 {
-"topic": "腎病症候群首次發作",
+"topic": "First episode of nephrotic syndrome",
 "items": [
 {
-"text": "PREDNOS：1–14 歲首次類固醇敏感腎病症候群，prednisolone 16 週延長療程與標準 8 週相比，首次復發時間沒有差異。",
+"text": "PREDNOS: in children aged 1–14 with a first episode of steroid-sensitive nephrotic syndrome, an extended 16-week prednisolone course vs the standard 8 weeks did not change time to first relapse.",
 "refs": [
 "31335316"
 ]
 },
 {
-"text": "頻繁復發（53% 對 50%）、類固醇依賴與需其他免疫抑制劑的比例也都相同。",
+"text": "Frequently relapsing disease (53% vs 50%), steroid dependence, and need for other immunosuppression were also similar.",
 "refs": [
 "31335316"
 ]
@@ -2581,10 +2556,10 @@
 ]
 },
 {
-"topic": "非典型 HUS",
+"topic": "Atypical HUS",
 "items": [
 {
-"text": "22 名 5 個月–17 歲非典型 HUS 兒童接受 eculizumab，26 週時 14 名完全 TMA 反應；11 名需透析者中 9 名停止透析。",
+"text": "22 children aged 5 months–17 years with atypical HUS received eculizumab: 14 had complete TMA response at 26 weeks, and 9 of 11 on dialysis discontinued it.",
 "refs": [
 "26880462"
 ]
@@ -2597,25 +2572,26 @@
 "id": "pulmonology",
 "zh": "小兒胸腔",
 "name": "Pediatric Pulmonology",
+"short": "Pulmonology",
 "topics": [
 {
-"topic": "氣喘",
+"topic": "Asthma",
 "items": [
 {
-"text": "NAEPP 2020 以 GRADE 方法更新六大主題，新建議已整合進 EPR-3 的階梯治療圖。",
+"text": "NAEPP 2020 updated six topics using GRADE; the new recommendations are integrated into the EPR-3 stepwise charts.",
 "refs": [
 "33280709"
 ]
 },
 {
-"text": "≥4 歲中度至重度持續性氣喘（第 3–4 階），建議以同一支 ICS-formoterol 同時作為每日控制與需要時緩解（SMART）。",
+"text": "For moderate–severe persistent asthma at ≥4 years (steps 3–4), a single ICS-formoterol inhaler is recommended as both daily controller and reliever (SMART).",
 "refs": [
 "33280709"
 ],
 "full": true
 },
 {
-"text": "0–4 歲只在呼吸道感染時反覆喘鳴、平時無症狀者，可在感染初期短期使用每日 ICS，並視需要使用 SABA。",
+"text": "Ages 0–4 with recurrent wheezing only during respiratory infections and no symptoms between: a short course of daily ICS at onset of infection plus as-needed SABA.",
 "refs": [
 "33280709"
 ],
@@ -2624,22 +2600,22 @@
 ]
 },
 {
-"topic": "囊性纖維化",
+"topic": "Cystic fibrosis",
 "items": [
 {
-"text": "CF 基金會 2017 共識：所有年齡的 CF 診斷都應以汗液氯離子檢測評估 CFTR 功能。",
+"text": "CF Foundation 2017 consensus: CF diagnosis at all ages should assess CFTR function with sweat chloride testing.",
 "refs": [
 "28129811"
 ]
 },
 {
-"text": "新生兒篩檢 IRT 偏高、但 CFTR 功能與基因檢測無法確定者，稱 CRMS／CFSPID，兩個名詞已合併、意義相同。",
+"text": "Infants with elevated IRT on newborn screening but inconclusive CFTR function and genetic testing are termed CRMS/CFSPID; the two terms are now merged with the same meaning.",
 "refs": [
 "28129811"
 ]
 },
 {
-"text": "只帶一個 F508del 加上一個最小功能突變的病人，elexacaftor-tezacaftor-ivacaftor 使 FEV1 預測值提高約 14 個百分點、急性惡化減少 63%、汗液氯離子降低約 42 mmol/L。",
+"text": "In patients with one F508del and one minimal-function mutation, elexacaftor-tezacaftor-ivacaftor increased FEV1 by about 14 percentage points, reduced exacerbations by 63%, and lowered sweat chloride by about 42 mmol/L.",
 "refs": [
 "31697873"
 ]
@@ -2647,16 +2623,16 @@
 ]
 },
 {
-"topic": "原發性纖毛運動障礙",
+"topic": "Primary ciliary dyskinesia",
 "items": [
 {
-"text": "ATS 2018 指引以穿透式電子顯微鏡和／或基因檢測作為 PCD 診斷的參考標準，並評估其他診斷檢查的角色。",
+"text": "ATS 2018 guideline uses transmission electron microscopy and/or genetic testing as the reference standard for PCD diagnosis and evaluates other diagnostic tests.",
 "refs": [
 "29905515"
 ]
 },
 {
-"text": "臨床上至少具備四項關鍵表現中的兩項才高度懷疑 PCD：足月新生兒原因不明的呼吸窘迫、6 個月前開始的全年濕咳、6 個月前開始的全年鼻塞、器官位置異常。",
+"text": "PCD is strongly suspected with at least 2 of 4 key features: unexplained neonatal respiratory distress in a term infant, year-round wet cough from before 6 months, year-round nasal congestion from before 6 months, and organ laterality defect.",
 "refs": [
 "29905515"
 ],
@@ -2665,16 +2641,16 @@
 ]
 },
 {
-"topic": "支氣管擴張症",
+"topic": "Bronchiectasis",
 "items": [
 {
-"text": "ERS 2021 兒童與青少年支氣管擴張症指引，涵蓋定義、診斷、急性惡化的抗生素治療、病原菌根除、長期抗生素、吸入類固醇與支氣管擴張劑、化痰藥與呼吸道清除。",
+"text": "ERS 2021 guideline for bronchiectasis in children and adolescents covers definition, diagnosis, antibiotics for exacerbations, pathogen eradication, long-term antibiotics, ICS and bronchodilators, mucoactive drugs, and airway clearance.",
 "refs": [
 "33542057"
 ]
 },
 {
-"text": "急性惡化建議使用抗生素 14 天，並由受訓人員教導呼吸道清除技巧；沒有氣喘的病人不建議常規使用吸入類固醇。",
+"text": "Exacerbations should be treated with 14 days of antibiotics, with airway clearance taught by trained staff; routine ICS is not recommended in those without asthma.",
 "refs": [
 "33542057"
 ],
@@ -2683,16 +2659,16 @@
 ]
 },
 {
-"topic": "吸入類固醇與身高",
+"topic": "Inhaled corticosteroids and height",
 "items": [
 {
-"text": "CAMP 追蹤：兒童期使用 budesonide 的成人身高比安慰劑組矮 1.2 cm，差距在治療頭 2 年就已出現且不會追回。",
+"text": "CAMP follow-up: adults who used budesonide in childhood were 1.2 cm shorter than placebo recipients; the deficit appeared in the first 2 years of treatment and persisted.",
 "refs": [
 "22938716"
 ]
 },
 {
-"text": "頭 2 年每日劑量越高，成人身高越矮（每 µg/kg 約少 0.1 cm）；生長速率下降主要發生在青春期前。",
+"text": "Higher daily doses in the first 2 years were associated with shorter adult height (about 0.1 cm per µg/kg); reduced growth velocity occurred mainly in prepubertal children.",
 "refs": [
 "22938716"
 ]
@@ -2700,16 +2676,16 @@
 ]
 },
 {
-"topic": "學齡前反覆喘鳴",
+"topic": "Recurrent preschool wheeze",
 "items": [
 {
-"text": "有反覆嚴重下呼吸道感染病史的幼兒，在呼吸道感染初期使用 azithromycin，進展成嚴重下呼吸道感染的風險降低（HR 0.64）。",
+"text": "Young children with a history of recurrent severe lower respiratory tract illness: azithromycin at the start of a respiratory illness reduced progression to severe LRTI (HR 0.64).",
 "refs": [
 "26575060"
 ]
 },
 {
-"text": "同一試驗中抗藥菌產生與不良事件少見，但作者指出此策略對抗藥性的影響仍需更多資料。",
+"text": "Antibiotic-resistant organisms and adverse events were infrequent, but the authors noted more data are needed on resistance with this strategy.",
 "refs": [
 "26575060"
 ]
@@ -2717,16 +2693,16 @@
 ]
 },
 {
-"topic": "氣喘升階治療",
+"topic": "Asthma step-up therapy",
 "items": [
 {
-"text": "BADGER：6–17 歲、低劑量 fluticasone 控制不佳的氣喘兒童，加 LABA 最常是最佳反應，優於加倍 ICS（相對機率 1.7）或加 LTRA（1.6）。",
+"text": "BADGER: in children aged 6–17 uncontrolled on low-dose fluticasone, LABA step-up was most likely to give the best response, vs ICS step-up (relative probability 1.7) or LTRA step-up (1.6).",
 "refs": [
 "20197425"
 ]
 },
 {
-"text": "幾乎所有兒童（161/165）對三種升階方式反應不同，不少人的最佳反應是加倍 ICS 或 LTRA，需定期監測並個別調整。",
+"text": "Almost all children (161/165) responded differently to the three step-ups, and many had their best response to ICS or LTRA step-up, so therapy should be monitored and individualized.",
 "refs": [
 "20197425"
 ]
@@ -2734,16 +2710,16 @@
 ]
 },
 {
-"topic": "囊性纖維化 CFTR 調節劑",
+"topic": "CFTR modulators",
 "items": [
 {
-"text": "12 歲以上帶 G551D 突變的囊性纖維化，ivacaftor 使 FEV1 預測值增加 10.6 個百分點，肺部急性惡化減少 55%。",
+"text": "CF aged ≥12 with a G551D mutation: ivacaftor increased FEV1 by 10.6 percentage points and reduced pulmonary exacerbations by 55%.",
 "refs": [
 "22047557"
 ]
 },
 {
-"text": "48 週時體重多增加 2.7 kg，汗液氯離子下降 48.1 mmol/L。",
+"text": "At 48 weeks, weight increased by 2.7 kg more and sweat chloride fell by 48.1 mmol/L.",
 "refs": [
 "22047557"
 ]
@@ -2751,16 +2727,16 @@
 ]
 },
 {
-"topic": "氣喘與維生素 D",
+"topic": "Asthma and vitamin D",
 "items": [
 {
-"text": "VDKA：6–16 歲持續性氣喘、維生素 D 偏低的兒童補充維生素 D3，沒有延後嚴重氣喘發作的時間。",
+"text": "VDKA: in children aged 6–16 with persistent asthma and low vitamin D, vitamin D3 supplementation did not prolong time to a severe exacerbation.",
 "refs": [
 "32840597"
 ]
 },
 {
-"text": "補充維生素 D3 也沒有減少病毒誘發的嚴重發作或吸入型類固醇用量；嚴重不良事件兩組相近。",
+"text": "Vitamin D3 also did not reduce viral-induced severe exacerbations or inhaled corticosteroid use; serious adverse events were similar.",
 "refs": [
 "32840597"
 ]
@@ -2773,18 +2749,19 @@
 "id": "rheumatology",
 "zh": "小兒風濕",
 "name": "Pediatric Rheumatology",
+"short": "Rheumatology",
 "topics": [
 {
 "topic": "MIS-C",
 "items": [
 {
-"text": "ACR 的 MIS-C 指引（2020 年訂定、2021 年第三版）共 41 項聲明，附診斷流程與初始免疫調節治療建議。",
+"text": "ACR MIS-C guidance (2020, third version 2021) has 41 statements with a diagnostic algorithm and recommendations for initial immunomodulatory treatment.",
 "refs": [
 "35118829"
 ]
 },
 {
-"text": "第一線治療為 IVIG 合併低至中劑量類固醇，若無禁忌另加低劑量 aspirin。",
+"text": "First-line therapy is IVIG with low-to-moderate-dose glucocorticoids, plus low-dose aspirin if not contraindicated.",
 "refs": [
 "35118829"
 ],
@@ -2793,16 +2770,16 @@
 ]
 },
 {
-"topic": "IgA 血管炎",
+"topic": "IgA vasculitis",
 "items": [
 {
-"text": "SHARE 共識共 7 項診斷與 19 項治療建議，包含皮膚與腎臟切片的適當使用與腎臟評估。",
+"text": "SHARE consensus has 7 diagnostic and 19 treatment recommendations, including appropriate use of skin and kidney biopsy and renal assessment.",
 "refs": [
 "30879080"
 ]
 },
 {
-"text": "治療重點包括適當止痛、ACE 抑制劑、類固醇的非腎臟適應症，以及依輕中重度分級治療 IgAV 腎炎。",
+"text": "Treatment priorities include adequate analgesia, ACE inhibitors, non-renal indications for corticosteroids, and severity-based (mild, moderate, severe) treatment of IgAV nephritis.",
 "refs": [
 "30879080"
 ]
@@ -2810,17 +2787,17 @@
 ]
 },
 {
-"topic": "巨噬細胞活化症候群",
+"topic": "Macrophage activation syndrome",
 "items": [
 {
-"text": "2016 sJIA-MAS 分類標準：發燒的 sJIA 病人 ferritin >684 ng/mL，加上血小板 ≤181×10⁹/L、AST >48 U/L、三酸甘油酯 >156 mg/dL、纖維蛋白原 ≤360 mg/dL 中任兩項。",
+"text": "2016 sJIA-MAS classification criteria: a febrile sJIA patient with ferritin >684 ng/mL plus any 2 of platelets ≤181×10⁹/L, AST >48 U/L, triglycerides >156 mg/dL, or fibrinogen ≤360 mg/dL.",
 "refs": [
 "26865703"
 ],
 "full": true
 },
 {
-"text": "此標準在驗證中的敏感度 0.73、特異度 0.99。",
+"text": "In validation the criteria had sensitivity 0.73 and specificity 0.99.",
 "refs": [
 "26865703"
 ]
@@ -2828,22 +2805,22 @@
 ]
 },
 {
-"topic": "JIA 葡萄膜炎",
+"topic": "JIA uveitis",
 "items": [
 {
-"text": "ACR／AF 2019：JIA 兒童應定期接受眼科篩檢，篩檢頻率依個人危險因子決定。",
+"text": "ACR/AF 2019: children with JIA need regular ophthalmologic screening, with frequency based on individual risk factors.",
 "refs": [
 "31021540"
 ]
 },
 {
-"text": "初始以局部類固醇控制發炎；需要全身治療時建議 methotrexate 或 TNF 抑制劑 adalimumab、infliximab。",
+"text": "Topical glucocorticoids are used initially; when systemic therapy is needed, methotrexate or the TNF inhibitors adalimumab or infliximab are recommended.",
 "refs": [
 "31021540"
 ]
 },
 {
-"text": "持續有視力喪失風險者應及時加上非生物或生物製劑，以維持葡萄膜炎控制。",
+"text": "Patients with persistent risk of vision loss should promptly add a nonbiologic or biologic agent to maintain uveitis control.",
 "refs": [
 "31021540"
 ]
@@ -2851,16 +2828,16 @@
 ]
 },
 {
-"topic": "JIA 治療",
+"topic": "JIA treatment",
 "items": [
 {
-"text": "ACR 2021 JIA 指引（寡關節炎、顳顎關節炎、全身型）證據品質皆為低或極低，超過一半是條件式建議。",
+"text": "ACR 2021 JIA guideline (oligoarthritis, TMJ arthritis, systemic JIA): evidence quality was low or very low, and more than half of recommendations are conditional.",
 "refs": [
 "35233986"
 ]
 },
 {
-"text": "寡關節炎建議關節內注射類固醇（優先 triamcinolone hexacetonide）；全身型 JIA 可用 IL-1 或 IL-6 抑制劑作為初始治療。",
+"text": "Intra-articular glucocorticoid injection (triamcinolone hexacetonide preferred) is recommended for oligoarthritis; IL-1 or IL-6 inhibitors may be initial therapy for systemic JIA.",
 "refs": [
 "35233986"
 ],
@@ -2869,16 +2846,16 @@
 ]
 },
 {
-"topic": "兒童紅斑性狼瘡",
+"topic": "Childhood-onset SLE",
 "items": [
 {
-"text": "SHARE 2017 兒童 SLE 建議共 25 項（診斷 11、監測 9、治療 5），涵蓋分類標準、疾病活動度與損傷指數、自體抗體評估與次發性巨噬細胞活化症候群。",
+"text": "SHARE 2017 childhood SLE recommendations (25 total: 11 diagnosis, 9 monitoring, 5 treatment) cover classification criteria, disease activity and damage indices, autoantibody assessment, and secondary macrophage activation syndrome.",
 "refs": [
 "28630236"
 ]
 },
 {
-"text": "治療重點包括使用 hydroxychloroquine、採用減少類固醇的方案，並重視服藥遵從性不佳的問題。",
+"text": "Treatment priorities include hydroxychloroquine, steroid-sparing regimens, and attention to poor medication adherence.",
 "refs": [
 "28630236"
 ]
@@ -2886,16 +2863,16 @@
 ]
 },
 {
-"topic": "全身型 JIA",
+"topic": "Systemic JIA",
 "items": [
 {
-"text": "TENDER：對 NSAID 與類固醇反應不佳的全身型 JIA，tocilizumab（IL-6 受體抗體）12 週達主要療效指標 85%，安慰劑 24%；52 週時 52% 已停用口服類固醇。",
+"text": "TENDER: in systemic JIA with inadequate response to NSAIDs and glucocorticoids, tocilizumab (IL-6 receptor antibody) met the primary end point at 12 weeks in 85% vs 24% with placebo; at 52 weeks 52% had stopped oral glucocorticoids.",
 "refs": [
 "23252525"
 ]
 },
 {
-"text": "Tocilizumab 常見不良事件包括感染、嗜中性球低下（19 人）與轉胺酶上升（21 人超過正常上限 2.5 倍）。",
+"text": "Common tocilizumab adverse events included infection, neutropenia (19 patients), and aminotransferase elevation >2.5× ULN (21 patients).",
 "refs": [
 "23252525"
 ]
@@ -2903,16 +2880,16 @@
 ]
 },
 {
-"topic": "重症川崎病",
+"topic": "Severe Kawasaki disease",
 "items": [
 {
-"text": "RAISE：日本重症川崎病患者，IVIG 加 prednisolone 冠狀動脈異常 3%，單用 IVIG 23%。",
+"text": "RAISE: in Japanese patients with severe Kawasaki disease, IVIG plus prednisolone gave coronary artery abnormalities in 3% vs 23% with IVIG alone.",
 "refs": [
 "22405251"
 ]
 },
 {
-"text": "兩組嚴重不良事件相近；這是開放標籤試驗，終點評估採盲法。",
+"text": "Serious adverse events were similar; the trial was open-label with blinded end-point assessment.",
 "refs": [
 "22405251"
 ]
@@ -2920,16 +2897,16 @@
 ]
 },
 {
-"topic": "全身型 JIA 抗 IL-1",
+"topic": "Anti-IL-1 for systemic JIA",
 "items": [
 {
-"text": "Canakinumab 單劑後第 15 天 JIA ACR30 反應 84%，安慰劑 10%；撤藥試驗中持續用藥者 74% 無復發，改安慰劑者 25%。",
+"text": "Canakinumab: a single dose gave adapted JIA ACR30 response at day 15 in 84% vs 10% with placebo; in the withdrawal trial, 74% continuing canakinumab had no flare vs 25% switched to placebo.",
 "refs": [
 "23252526"
 ]
 },
 {
-"text": "類固醇平均劑量從 0.34 降到 0.05 mg/kg/天，33% 停用類固醇；7 人發生巨噬細胞活化症候群，感染較多。",
+"text": "Mean glucocorticoid dose fell from 0.34 to 0.05 mg/kg/day and 33% stopped glucocorticoids; macrophage activation syndrome occurred in 7, and infections were more frequent.",
 "refs": [
 "23252526"
 ]
@@ -2937,10 +2914,10 @@
 ]
 },
 {
-"topic": "幼年型皮肌炎",
+"topic": "Juvenile dermatomyositis",
 "items": [
 {
-"text": "PRINTO RCT：新診斷幼年型皮肌炎，prednisone 加 methotrexate 或 ciclosporin 的 6 個月改善率（72%、70%）高於單用 prednisone（51%），作者認為安全性與減少類固醇的效果以加 methotrexate 較佳。",
+"text": "PRINTO RCT: in new-onset juvenile dermatomyositis, prednisone plus methotrexate or ciclosporin gave higher 6-month improvement (72%, 70%) than prednisone alone (51%); the authors judged safety and steroid-sparing effect to favor methotrexate.",
 "refs": [
 "26645190"
 ]
@@ -2953,24 +2930,25 @@
 "id": "neurology",
 "zh": "小兒神經",
 "name": "Pediatric Neurology",
+"short": "Neurology",
 "topics": [
 {
-"topic": "熱性痙攣",
+"topic": "Febrile seizures",
 "items": [
 {
-"text": "AAP 2011：6–60 個月簡單熱性痙攣的評估重點是找出發燒原因；有臨床疑慮徵象時才做腰椎穿刺。",
+"text": "AAP 2011: evaluation of simple febrile seizures at 6–60 months focuses on finding the cause of fever; lumbar puncture only with clinical signs of concern.",
 "refs": [
 "21285335"
 ]
 },
 {
-"text": "6–12 個月嬰兒若 Hib 或肺炎鏈球菌疫苗未按時接種或狀態不明，腰椎穿刺是可考慮的選項。",
+"text": "In infants 6–12 months who are unimmunized or have unknown Hib or pneumococcal immunization status, lumbar puncture is an option.",
 "refs": [
 "21285335"
 ]
 },
 {
-"text": "簡單熱性痙攣不需常規做腦波、腦部影像或血液檢查。",
+"text": "Routine EEG, neuroimaging, or blood tests are not needed for simple febrile seizures.",
 "refs": [
 "21285335"
 ],
@@ -2979,16 +2957,16 @@
 ]
 },
 {
-"topic": "癲癇分類",
+"topic": "Seizure classification",
 "items": [
 {
-"text": "ILAE 2017：「partial」改稱「focal」，以意識（awareness）區分局部發作，並淘汰 complex partial 等舊名詞。",
+"text": "ILAE 2017: 'partial' becomes 'focal', focal seizures are classified by awareness, and terms such as complex partial are retired.",
 "refs": [
 "28276060"
 ]
 },
 {
-"text": "「focal to bilateral tonic-clonic」取代 secondarily generalized；atonic、clonic、epileptic spasms、myoclonic、tonic 發作可為局部或全面起始。",
+"text": "'Focal to bilateral tonic-clonic' replaces secondarily generalized; atonic, clonic, epileptic spasms, myoclonic, and tonic seizures may have focal or generalized onset.",
 "refs": [
 "28276060"
 ]
@@ -2996,16 +2974,16 @@
 ]
 },
 {
-"topic": "偏頭痛",
+"topic": "Migraine",
 "items": [
 {
-"text": "AAN／AHS 2019：ibuprofen、acetaminophen（兒童與青少年）與 triptans（主要為青少年）可緩解偏頭痛；青少年口服 sumatriptan/naproxen 或 zolmitriptan 鼻噴劑，2 小時無頭痛的比例高於安慰劑。",
+"text": "AAN/AHS 2019: ibuprofen, acetaminophen (children and adolescents), and triptans (mainly adolescents) relieve migraine; in adolescents, oral sumatriptan/naproxen or zolmitriptan nasal spray gave higher 2-hour pain freedom than placebo.",
 "refs": [
 "31413171"
 ]
 },
 {
-"text": "沒有急性藥物能有效緩解偏頭痛相關的噁心嘔吐；指引強調及早治療。",
+"text": "No acute medication effectively relieves migraine-associated nausea and vomiting; the guideline emphasizes early treatment.",
 "refs": [
 "31413171"
 ]
@@ -3013,10 +2991,10 @@
 ]
 },
 {
-"topic": "脊髓性肌肉萎縮症",
+"topic": "Spinal muscular atrophy",
 "items": [
 {
-"text": "ENDEAR：嬰兒型 SMA 使用 nusinersen，運動里程碑反應 51% 對 0%，死亡或需永久呼吸器的風險降低（HR 0.53）；及早治療可能才能得到最大效益。",
+"text": "ENDEAR: in infantile-onset SMA, nusinersen gave motor-milestone response in 51% vs 0% and reduced death or permanent ventilation (HR 0.53); early treatment may be needed for maximal benefit.",
 "refs": [
 "29091570"
 ]
@@ -3024,10 +3002,10 @@
 ]
 },
 {
-"topic": "兒童中風",
+"topic": "Childhood stroke",
 "items": [
 {
-"text": "已開發國家兒童中風年發生率每 10 萬人 3–25 例，新生兒風險最高（約每 4000 活產 1 例）；周產期與兒童期中風常延誤診斷。",
+"text": "In developed countries, annual incidence of childhood stroke is 3–25 per 100,000, highest in neonates (about 1 per 4000 live births); perinatal and childhood stroke are often diagnosed late.",
 "refs": [
 "30686119"
 ]
@@ -3035,10 +3013,10 @@
 ]
 },
 {
-"topic": "嬰兒點頭痙攣",
+"topic": "Infantile spasms",
 "items": [
 {
-"text": "ICISS：荷爾蒙治療（prednisolone 或 tetracosactide）加上 vigabatrin，第 14–42 天無痙攣的比例 72%，單用荷爾蒙 57%。",
+"text": "ICISS: hormonal therapy (prednisolone or tetracosactide) plus vigabatrin gave cessation of spasms on days 14–42 in 72% vs 57% with hormonal therapy alone.",
 "refs": [
 "27838190"
 ],
@@ -3047,16 +3025,16 @@
 ]
 },
 {
-"topic": "兒童失神癲癇",
+"topic": "Childhood absence epilepsy",
 "items": [
 {
-"text": "兒童失神癲癇治療 16 週，ethosuximide（53%）與 valproic acid（58%）的無失敗率相近，都優於 lamotrigine（29%）。",
+"text": "Childhood absence epilepsy treated for 16 weeks: freedom from failure was similar with ethosuximide (53%) and valproic acid (58%), both superior to lamotrigine (29%).",
 "refs": [
 "20200383"
 ]
 },
 {
-"text": "Valproic acid 較常造成注意力障礙（49% 對 ethosuximide 33%）；研究結論認為 ethosuximide 療效與 valproic acid 相當且注意力副作用較少。",
+"text": "Valproic acid caused attentional dysfunction more often (49% vs 33% with ethosuximide); the study concluded ethosuximide is as effective as valproic acid with fewer attentional adverse effects.",
 "refs": [
 "20200383"
 ]
@@ -3064,16 +3042,16 @@
 ]
 },
 {
-"topic": "熱性癲癇重積",
+"topic": "Febrile status epilepticus",
 "items": [
 {
-"text": "FEBSTAT：熱性癲癇重積後，226 名兒童中 22 名急性期海馬迴出現 T2 高訊號；追蹤 MRI 的 14 名中 10 名演變為海馬迴硬化。",
+"text": "FEBSTAT: after febrile status epilepticus, 22 of 226 children had acute hippocampal T2 hyperintensity; of 14 with follow-up MRI, 10 developed hippocampal sclerosis.",
 "refs": [
 "24318290"
 ]
 },
 {
-"text": "急性期 MRI 正常者，海馬迴體積仍較小且生長較慢，顯示熱性癲癇重積即使沒有影像異常也可能造成細微損傷。",
+"text": "Children with normal acute MRI still had smaller hippocampi and reduced hippocampal growth, suggesting subtle injury even without imaging abnormalities.",
 "refs": [
 "24318290"
 ]
@@ -3081,16 +3059,16 @@
 ]
 },
 {
-"topic": "兒童偏頭痛預防",
+"topic": "Pediatric migraine prevention",
 "items": [
 {
-"text": "CHAMP：8–17 歲偏頭痛，amitriptyline、topiramate 與安慰劑 24 週後頭痛天數減半的比例分別為 52%、55%、61%，無顯著差異，試驗因無效提前終止。",
+"text": "CHAMP: in migraine aged 8–17, ≥50% reduction in headache days at 24 weeks occurred in 52% with amitriptyline, 55% with topiramate, and 61% with placebo (no significant difference); the trial was stopped for futility.",
 "refs": [
 "27788026"
 ]
 },
 {
-"text": "藥物組副作用較多：amitriptyline 疲倦（30% 對 14%）、口乾；topiramate 感覺異常（31% 對 8%）、體重減輕。",
+"text": "Drugs caused more adverse events: amitriptyline fatigue (30% vs 14%) and dry mouth; topiramate paresthesia (31% vs 8%) and weight loss.",
 "refs": [
 "27788026"
 ]
@@ -3098,16 +3076,16 @@
 ]
 },
 {
-"topic": "Dravet 症候群",
+"topic": "Dravet syndrome",
 "items": [
 {
-"text": "Cannabidiol 20 mg/kg/天加在原有抗癲癇藥上，Dravet 症候群每月抽搐發作中位數從 12.4 降到 5.9，安慰劑從 14.9 降到 14.1。",
+"text": "Adjunctive cannabidiol 20 mg/kg/day in Dravet syndrome reduced median monthly convulsive seizures from 12.4 to 5.9 vs 14.9 to 14.1 with placebo.",
 "refs": [
 "28538134"
 ]
 },
 {
-"text": "發作減少 ≥50% 的比例 43% 對 27%（差異不顯著）；cannabidiol 組腹瀉、嘔吐等副作用較多。",
+"text": "≥50% seizure reduction occurred in 43% vs 27% (not significant); diarrhea, vomiting, and other adverse events were more common with cannabidiol.",
 "refs": [
 "28538134"
 ]
@@ -3115,16 +3093,16 @@
 ]
 },
 {
-"topic": "癲癇重積第二線用藥",
+"topic": "Second-line therapy for status epilepticus",
 "items": [
 {
-"text": "EcLiPSE：英國 30 家急診，6 個月–18 歲癲癇重積，levetiracetam 與 phenytoin 停止發作比例 70% 對 64%，時間 35 對 45 分鐘，差異不顯著。",
+"text": "EcLiPSE: at 30 UK EDs, in status epilepticus aged 6 months–18 years, seizure cessation was 70% with levetiracetam vs 64% with phenytoin and time to cessation 35 vs 45 minutes (not significant).",
 "refs": [
 "31005385"
 ]
 },
 {
-"text": "兩個大型試驗（EcLiPSE、ConSEPT）都顯示 levetiracetam 作為第二線用藥並未優於 phenytoin。",
+"text": "Two large trials (EcLiPSE, ConSEPT) both showed levetiracetam was not superior to phenytoin as second-line therapy.",
 "refs": [
 "31005385",
 "31005386"
@@ -3138,69 +3116,31 @@
 "id": "dermatology",
 "zh": "小兒皮膚",
 "name": "Pediatric Dermatology",
+"short": "Dermatology",
 "topics": [
 {
-"topic": "嬰兒血管瘤",
+"topic": "Infantile hemangioma",
 "items": [
 {
-"text": "嬰兒血管瘤見於最多 5% 的嬰兒，是嬰兒期最常見的良性腫瘤；多數小、無害且會自行消退。",
+"text": "Infantile hemangiomas occur in up to 5% of infants and are the most common benign tumor of infancy; most are small, harmless, and involute spontaneously.",
 "refs": [
 "30584062"
 ]
 },
 {
-"text": "最快速生長在 1–3 個月，多數在 5 個月前停止生長；有潛在問題者應及早介入或轉介（理想上 1 個月大前）。",
+"text": "Most rapid growth occurs at 1–3 months, and most stop growing by 5 months; potentially problematic lesions need early intervention or referral (ideally by 1 month of age).",
 "refs": [
 "30584062"
 ]
 },
 {
-"text": "需全身治療時首選 propranolol 2–3 mg/kg/日，通常至少 6 個月、常持續到 12 個月大；小而薄的表淺病灶可用局部 timolol。",
+"text": "When systemic therapy is needed, propranolol 2–3 mg/kg/day is first-line, usually for at least 6 months and often until 12 months of age; topical timolol may be used for small, thin superficial lesions.",
 "refs": [
 "30584062"
 ]
-}
-]
 },
 {
-"topic": "異位性皮膚炎",
-"items": [
-{
-"text": "6–11 歲重度異位性皮膚炎使用 dupilumab 加局部類固醇，EASI-75 達成率約 67–70%（安慰劑 26.8%）。",
-"refs": [
-"32574587"
-]
-},
-{
-"text": "Dupilumab 劑量依體重：<30 kg 每 4 週 300 mg，≥30 kg 每 2 週 200 mg。",
-"refs": [
-"32574587"
-]
-}
-]
-},
-{
-"topic": "青春痘",
-"items": [
-{
-"text": "AAD 2024 強建議 benzoyl peroxide、局部 retinoid、局部抗生素與口服 doxycycline。",
-"refs": [
-"38300170"
-]
-},
-{
-"text": "嚴重、造成心理負擔或疤痕，或標準治療無效的痤瘡，強烈建議口服 isotretinoin；並應限制全身性抗生素的使用。",
-"refs": [
-"38300170"
-]
-}
-]
-},
-{
-"topic": "嬰兒血管瘤",
-"items": [
-{
-"text": "隨機試驗：propranolol 3 mg/kg/日、6 個月，治療成功 60%（安慰劑 4%），88% 在第 5 週就有改善；成功者約 10% 停藥後需要再治療。",
+"text": "RCT: propranolol 3 mg/kg/day for 6 months gave treatment success in 60% (placebo 4%), with improvement by week 5 in 88%; about 10% of successes needed retreatment after stopping.",
 "refs": [
 "25693013"
 ]
@@ -3208,16 +3148,50 @@
 ]
 },
 {
-"topic": "異位性皮膚炎預防",
+"topic": "Atopic dermatitis",
 "items": [
 {
-"text": "BEEP 試驗：高風險嬰兒在第一年每天擦保濕劑，2 歲時濕疹比例 23%，對照組 25%，無法預防濕疹。",
+"text": "Severe atopic dermatitis aged 6–11: dupilumab plus topical corticosteroids achieved EASI-75 in about 67–70% (placebo 26.8%).",
+"refs": [
+"32574587"
+]
+},
+{
+"text": "Dupilumab dosing by weight: <30 kg 300 mg every 4 weeks; ≥30 kg 200 mg every 2 weeks.",
+"refs": [
+"32574587"
+]
+}
+]
+},
+{
+"topic": "Acne",
+"items": [
+{
+"text": "AAD 2024 strongly recommends benzoyl peroxide, topical retinoids, topical antibiotics, and oral doxycycline.",
+"refs": [
+"38300170"
+]
+},
+{
+"text": "Oral isotretinoin is strongly recommended for acne that is severe, causes psychosocial burden or scarring, or fails standard therapy; systemic antibiotic use should be limited.",
+"refs": [
+"38300170"
+]
+}
+]
+},
+{
+"topic": "Atopic dermatitis prevention",
+"items": [
+{
+"text": "BEEP: daily emollient in the first year in high-risk infants gave eczema at 2 years in 23% vs 25% of controls; it did not prevent eczema.",
 "refs": [
 "32087126"
 ]
 },
 {
-"text": "同一試驗中每日保濕組的皮膚感染略多，不建議以常規保濕預防濕疹。",
+"text": "Skin infections were slightly more frequent with daily emollients; routine emollients are not recommended for eczema prevention.",
 "refs": [
 "32087126"
 ],
@@ -3226,10 +3200,10 @@
 ]
 },
 {
-"topic": "乾癬",
+"topic": "Psoriasis",
 "items": [
 {
-"text": "AAD／NPF 2020：乾癬影響約 1% 的兒童，最常在青春期發病；兒童指引考量其生理、藥物動力學與親子醫病互動的特殊性。",
+"text": "AAD/NPF 2020: psoriasis affects about 1% of children, most often starting in adolescence; the pediatric guideline addresses differences in physiology, pharmacokinetics, and the family–clinician relationship.",
 "refs": [
 "31703821"
 ]
@@ -3237,16 +3211,16 @@
 ]
 },
 {
-"topic": "異位性皮膚炎與金黃色葡萄球菌",
+"topic": "Atopic dermatitis and S. aureus",
 "items": [
 {
-"text": "中重度異位性皮膚炎合併繼發感染的兒童，稀釋漂白水浴加間歇鼻內 mupirocin，1 個月與 3 個月時 EASI 下降顯著多於安慰劑。",
+"text": "Moderate–severe atopic dermatitis with secondary infection: dilute bleach baths plus intermittent intranasal mupirocin reduced EASI significantly more than placebo at 1 and 3 months.",
 "refs": [
 "19403473"
 ]
 },
 {
-"text": "改善只出現在泡入漂白水浴的身體部位，頭頸部沒有改善。",
+"text": "Improvement was seen only on body areas submerged in the bleach bath, not on the head and neck.",
 "refs": [
 "19403473"
 ]
@@ -3254,16 +3228,16 @@
 ]
 },
 {
-"topic": "頭癬",
+"topic": "Tinea capitis",
 "items": [
 {
-"text": "Cochrane 2016：terbinafine、itraconazole、fluconazole 治療毛癬菌（Trichophyton）頭癬的效果至少與 griseofulvin 相當；T. tonsurans 感染時 terbinafine 優於 griseofulvin。",
+"text": "Cochrane 2016: terbinafine, itraconazole, and fluconazole are at least as effective as griseofulvin for Trichophyton tinea capitis; terbinafine is superior to griseofulvin for T. tonsurans.",
 "refs": [
 "27169520"
 ]
 },
 {
-"text": "小芽孢菌（Microsporum）頭癬則以 griseofulvin 效果較好；terbinafine 4 週與 griseofulvin 8 週的服藥遵從性沒有差異。",
+"text": "Griseofulvin is more effective for Microsporum tinea capitis; adherence did not differ between 4 weeks of terbinafine and 8 weeks of griseofulvin.",
 "refs": [
 "27169520"
 ]
@@ -3271,16 +3245,16 @@
 ]
 },
 {
-"topic": "難治頭蝨",
+"topic": "Difficult-to-treat head lice",
 "items": [
 {
-"text": "局部殺蟲劑失敗的頭蝨，口服 ivermectin 400 µg/kg（第 1、8 天）第 15 天無頭蝨 95.2%，malathion 洗劑 85.0%。",
+"text": "Head lice not eradicated by topical insecticide: oral ivermectin 400 µg/kg (days 1 and 8) left 95.2% lice-free on day 15 vs 85.0% with malathion lotion.",
 "refs": [
 "20220184"
 ]
 },
 {
-"text": "兩組不良事件頻率沒有差異。",
+"text": "Adverse event frequency did not differ between groups.",
 "refs": [
 "20220184"
 ]
@@ -3288,16 +3262,16 @@
 ]
 },
 {
-"topic": "疥瘡集體治療",
+"topic": "Mass treatment of scabies",
 "items": [
 {
-"text": "斐濟島嶼社區試驗：全面投予 ivermectin 12 個月後疥瘡盛行率從 32.1% 降到 1.9%（減少 94%），優於全面投予 permethrin（62%）與標準照護（49%）。",
+"text": "Fijian island community trial: mass ivermectin administration reduced scabies prevalence from 32.1% to 1.9% at 12 months (94% reduction), more than mass permethrin (62%) or standard care (49%).",
 "refs": [
 "26650152"
 ]
 },
 {
-"text": "膿痂疹盛行率也隨之下降，以 ivermectin 組降幅最大（67%）。",
+"text": "Impetigo prevalence also fell, most with ivermectin (67%).",
 "refs": [
 "26650152"
 ]
@@ -3305,10 +3279,10 @@
 ]
 },
 {
-"topic": "青少年異位性皮膚炎生物製劑",
+"topic": "Biologics for adolescent atopic dermatitis",
 "items": [
 {
-"text": "ECZTRA 6：12–17 歲中重度異位性皮膚炎，tralokinumab 16 週 IGA 0/1 為 17.5–21.4%，安慰劑 4.3%；EASI-75 約 28%（安慰劑 6.4%）。",
+"text": "ECZTRA 6: moderate–severe atopic dermatitis aged 12–17, tralokinumab gave IGA 0/1 at 16 weeks in 17.5–21.4% vs 4.3% with placebo; EASI-75 about 28% (placebo 6.4%).",
 "refs": [
 "37074705"
 ]
@@ -3321,12 +3295,13 @@
 "id": "genetics",
 "zh": "遺傳與代謝",
 "name": "Pediatric Genetics and Metabolism",
+"short": "Genetics/Metabolism",
 "topics": [
 {
-"topic": "基因檢測",
+"topic": "Genetic testing",
 "items": [
 {
-"text": "ACMG 2021：先天異常、發展遲緩或智能障礙的兒童，強烈建議考慮以外顯子或全基因體定序作為第一或第二線檢查。",
+"text": "ACMG 2021: exome or genome sequencing is strongly recommended as a first- or second-tier test for children with congenital anomalies, developmental delay, or intellectual disability.",
 "refs": [
 "34211152"
 ]
@@ -3334,17 +3309,17 @@
 ]
 },
 {
-"topic": "唐氏症",
+"topic": "Down syndrome",
 "items": [
 {
-"text": "AAP 2022 健康監督指引：所有唐氏症新生兒都應做心臟超音波。",
+"text": "AAP 2022 health supervision guideline: all newborns with Down syndrome should have an echocardiogram.",
 "refs": [
 "35490285"
 ],
 "full": true
 },
 {
-"text": "甲狀腺功能（TSH）在出生、6 個月、12 個月檢查，之後每年追蹤。",
+"text": "Thyroid function (TSH) at birth, 6 months, and 12 months, then annually.",
 "refs": [
 "35490285"
 ],
@@ -3353,16 +3328,16 @@
 ]
 },
 {
-"topic": "苯酮尿症",
+"topic": "Phenylketonuria",
 "items": [
 {
-"text": "PAH 缺乏症（苯酮尿症）是第一個以族群篩檢發現的先天代謝異常；早期治療可預防最嚴重的後遺症，但從出生即治療者仍可能出現神經發展與心理問題。",
+"text": "PAH deficiency (phenylketonuria) was the first inborn error of metabolism detected by population screening; early treatment prevents the most severe sequelae, but neurodevelopmental and psychological problems can occur even when treated from birth.",
 "refs": [
 "24385074"
 ]
 },
 {
-"text": "ACMG 2014 建議終生治療，各年齡血中 Phe 目標 120–360 µmol/L；母親血中 Phe 過高對胎兒有毒性。",
+"text": "ACMG 2014 recommends lifelong treatment with blood Phe 120–360 µmol/L at all ages; high maternal Phe is toxic to the fetus.",
 "refs": [
 "24385074"
 ],
@@ -3371,16 +3346,16 @@
 ]
 },
 {
-"topic": "染色體微陣列",
+"topic": "Chromosomal microarray",
 "items": [
 {
-"text": "不明原因發展遲緩／智能障礙、自閉症或多重先天異常，染色體微陣列的診斷率 15–20%，傳統染色體核型約 3%（不含唐氏症等可辨識症候群）。",
+"text": "Unexplained DD/ID, autism, or multiple congenital anomalies: chromosomal microarray has a diagnostic yield of 15–20% vs about 3% for karyotype (excluding recognizable syndromes such as Down syndrome).",
 "refs": [
 "20466091"
 ]
 },
 {
-"text": "ISCA 共識建議以染色體微陣列取代核型作為第一線檢查；平衡轉位與低比例嵌合無法偵測，但在此族群中占比 <1%。",
+"text": "ISCA consensus recommends chromosomal microarray instead of karyotype as the first-tier test; balanced rearrangements and low-level mosaicism are missed but account for <1% in this population.",
 "refs": [
 "20466091"
 ]
@@ -3388,16 +3363,16 @@
 ]
 },
 {
-"topic": "22q11.2 缺失症候群",
+"topic": "22q11.2 deletion syndrome",
 "items": [
 {
-"text": "22q11.2 Society 2023 更新兒童與青少年照護建議，由 9 國、24 個次專科專家依文獻與共識撰寫，涵蓋身體、認知、行為與精神共病的評估、追蹤及遺傳諮詢。",
+"text": "22q11.2 Society 2023 updated recommendations for children and adolescents, written by experts from 9 countries and 24 subspecialties based on literature and consensus, covering assessment and surveillance of physical, cognitive, behavioral, and psychiatric comorbidities and genetic counseling.",
 "refs": [
 "36729053"
 ]
 },
 {
-"text": "低血鈣在發燒、手術、青春期等壓力時期容易出現，需定期監測血鈣，並評估免疫與心臟問題。",
+"text": "Hypocalcemia tends to occur during stress such as fever, surgery, and puberty; calcium should be monitored regularly and immune and cardiac issues assessed.",
 "refs": [
 "36729053"
 ],
@@ -3406,10 +3381,10 @@
 ]
 },
 {
-"topic": "Turner 症候群",
+"topic": "Turner syndrome",
 "items": [
 {
-"text": "Turner 症候群發生率每 10 萬女性 25–50 人，可影響多重器官，需跨專科照護；2016 年國際共識涵蓋診斷與遺傳、生長發育、心血管、轉銜與成人照護、共病與神經認知五大面向。",
+"text": "Turner syndrome affects 25–50 per 100,000 females and involves multiple organs requiring multidisciplinary care; the 2016 international consensus covers diagnosis and genetics, growth and development, cardiovascular health, transition and adult care, and comorbidities and neurocognition.",
 "refs": [
 "28705803"
 ]
@@ -3417,16 +3392,16 @@
 ]
 },
 {
-"topic": "尿素循環異常",
+"topic": "Urea cycle disorders",
 "items": [
 {
-"text": "尿素循環異常發生率約 1/8000，約半數在出生後不久以高血氨表現，其餘可在任何年齡發病，常造成死亡或嚴重神經後遺症。",
+"text": "Urea cycle disorders occur in about 1 in 8000; about half present with hyperammonemia shortly after birth and the rest at any age, often causing death or severe neurologic sequelae.",
 "refs": [
 "22642880"
 ]
 },
 {
-"text": "雖有替代途徑藥物與肝臟移植，預後仍差，可能與表現不具特異性、醫療人員警覺不足造成延誤診斷有關。",
+"text": "Despite alternative-pathway drugs and liver transplantation, outcomes remain poor, possibly because nonspecific presentation and low clinician awareness delay diagnosis.",
 "refs": [
 "22642880"
 ]
@@ -3434,16 +3409,16 @@
 ]
 },
 {
-"topic": "脊髓性肌萎縮症",
+"topic": "Spinal muscular atrophy",
 "items": [
 {
-"text": "ENDEAR：嬰兒型 SMA 接受 nusinersen 鞘內注射，運動里程碑有反應者 51%，假治療組 0%；死亡或需永久呼吸器的風險下降（HR 0.53）。",
+"text": "ENDEAR: in infantile-onset SMA, intrathecal nusinersen gave motor-milestone response in 51% vs 0% with sham; risk of death or permanent ventilation fell (HR 0.53).",
 "refs": [
 "29091570"
 ]
 },
 {
-"text": "Nusinersen 也提高整體存活（死亡 HR 0.37）；篩檢時病程越短的嬰兒越可能有效。",
+"text": "Nusinersen also improved overall survival (HR for death 0.37); infants with shorter disease duration at screening were more likely to benefit.",
 "refs": [
 "29091570"
 ]
@@ -3451,16 +3426,16 @@
 ]
 },
 {
-"topic": "SMA 基因治療",
+"topic": "SMA gene therapy",
 "items": [
 {
-"text": "STR1VE：6 個月以下、1–2 套 SMN2 的 SMA 第一型嬰兒單次靜脈注射 onasemnogene abeparvovec，18 個月時 59% 能獨坐 ≥30 秒（未治療歷史對照 0%）。",
+"text": "STR1VE: in SMA type 1 infants <6 months with 1–2 SMN2 copies, a single IV infusion of onasemnogene abeparvovec enabled independent sitting ≥30 s at 18 months in 59% (untreated historical cohort 0%).",
 "refs": [
 "33743238"
 ]
 },
 {
-"text": "14 個月時 91% 存活且不需永久呼吸器（歷史對照 26%）；治療相關嚴重不良事件包括轉胺酶上升（2 人）與水腦（1 人）。",
+"text": "At 14 months, 91% survived without permanent ventilation (historical cohort 26%); treatment-related serious adverse events included elevated aminotransferases (2) and hydrocephalus (1).",
 "refs": [
 "33743238"
 ]
@@ -3468,16 +3443,16 @@
 ]
 },
 {
-"topic": "SMA 口服藥",
+"topic": "Oral therapy for SMA",
 "items": [
 {
-"text": "FIREFISH：1–7 個月第一型 SMA 嬰兒口服 risdiplam 12 個月，29% 能不靠支撐坐 ≥5 秒（此病自然病程不會達到）。",
+"text": "FIREFISH: in SMA type 1 infants aged 1–7 months, 12 months of oral risdiplam enabled sitting without support ≥5 s in 29% (a milestone not attained in the natural history).",
 "refs": [
 "34320287"
 ]
 },
 {
-"text": "與歷史對照相比，無永久呼吸器存活 85% 對 42%；這是開放標籤、無同期對照的研究。",
+"text": "Survival without permanent ventilation was 85% vs 42% in historical controls; this was an open-label study without concurrent controls.",
 "refs": [
 "34320287"
 ]
@@ -3485,16 +3460,16 @@
 ]
 },
 {
-"topic": "軟骨發育不全",
+"topic": "Achondroplasia",
 "items": [
 {
-"text": "Vosoritide 每天皮下注射 52 週，軟骨發育不全兒童年生長速度比安慰劑多 1.57 cm。",
+"text": "Daily subcutaneous vosoritide for 52 weeks increased annualized growth velocity by 1.57 cm vs placebo in children with achondroplasia.",
 "refs": [
 "32891212"
 ]
 },
 {
-"text": "作者指出尚不清楚是否能增加成人身高，以及長期治療的風險。",
+"text": "The authors note it is unknown whether final adult height will increase or what the harms of long-term therapy might be.",
 "refs": [
 "32891212"
 ]
@@ -3507,24 +3482,25 @@
 "id": "rehab",
 "zh": "小兒復健",
 "name": "Pediatric Rehabilitation Medicine",
+"short": "Rehabilitation",
 "topics": [
 {
-"topic": "腦性麻痺早期診斷",
+"topic": "Early diagnosis of cerebral palsy",
 "items": [
 {
-"text": "腦性麻痺的臨床徵象在 2 歲前浮現並演變，應結合病史與標準化工具評估風險。",
+"text": "Clinical signs of cerebral palsy emerge and evolve before age 2; risk should be assessed by combining history with standardized tools.",
 "refs": [
 "28715518"
 ]
 },
 {
-"text": "矯正 5 個月前最具預測力的工具：足月 MRI（敏感度 86–89%）、Prechtl 全身動作評估（98%）、Hammersmith 嬰兒神經學檢查（90%）。",
+"text": "Most predictive tools before 5 months corrected age: term-age MRI (sensitivity 86–89%), Prechtl General Movements Assessment (98%), and Hammersmith Infant Neurological Examination (90%).",
 "refs": [
 "28715518"
 ]
 },
 {
-"text": "應及時轉介針對腦性麻痺的早期介入，把握動作與認知的可塑性、預防次發性併發症並支持照顧者。",
+"text": "Timely referral to CP-specific early intervention is needed to harness motor and cognitive plasticity, prevent secondary complications, and support caregivers.",
 "refs": [
 "28715518"
 ]
@@ -3532,16 +3508,16 @@
 ]
 },
 {
-"topic": "腦性麻痺介入",
+"topic": "Cerebral palsy interventions",
 "items": [
 {
-"text": "有效的預防策略包括產前類固醇、硫酸鎂、咖啡因與新生兒低溫治療。",
+"text": "Effective preventive strategies include antenatal corticosteroids, magnesium sulfate, caffeine, and neonatal hypothermia.",
 "refs": [
 "32086598"
 ]
 },
 {
-"text": "證據支持的復健介入包括限制誘發動作治療、雙手訓練、目標導向訓練、石膏矯正、跑步機訓練與居家計畫等。",
+"text": "Evidence-supported rehabilitation includes constraint-induced movement therapy, bimanual training, goal-directed training, casting, treadmill training, and home programs.",
 "refs": [
 "32086598"
 ]
@@ -3549,17 +3525,17 @@
 ]
 },
 {
-"topic": "輕度腦外傷",
+"topic": "Mild traumatic brain injury",
 "items": [
 {
-"text": "CDC 2018 兒童輕度 TBI 指引共 19 組建議，涵蓋診斷、預後與治療；不建議為了診斷而常規做頭部 CT。",
+"text": "CDC 2018 pediatric mild TBI guideline has 19 sets of recommendations on diagnosis, prognosis, and management; routine head CT for diagnosis is not recommended.",
 "refs": [
 "30193284"
 ],
 "full": true
 },
 {
-"text": "治療面包括病人與家屬衛教、休息、支持、返校安排與症狀處理。",
+"text": "Management includes patient and family education, rest, support, return-to-school planning, and symptom management.",
 "refs": [
 "30193284"
 ]
@@ -3567,16 +3543,16 @@
 ]
 },
 {
-"topic": "粗動作功能分級",
+"topic": "Gross Motor Function Classification System",
 "items": [
 {
-"text": "GMFCS 將腦性麻痺兒童的粗動作功能分為五級，由 48 位專家以共識法建立。",
+"text": "GMFCS classifies gross motor function in children with CP into five levels, developed by 48 experts using consensus methods.",
 "refs": [
 "9183258"
 ]
 },
 {
-"text": "評分者間信度：<2 歲 kappa 0.55，2–12 歲 0.75。",
+"text": "Interrater reliability: kappa 0.55 for <2 years and 0.75 for 2–12 years.",
 "refs": [
 "9183258"
 ]
@@ -3584,16 +3560,16 @@
 ]
 },
 {
-"topic": "裘馨氏肌肉失養症",
+"topic": "Duchenne muscular dystrophy",
 "items": [
 {
-"text": "2018 年 DMD 照護考量更新：隨存活延長，照護轉向預期性的診斷與治療，並更重視生活品質。",
+"text": "2018 DMD care considerations update: with longer survival, care shifts to anticipatory diagnosis and treatment with greater emphasis on quality of life.",
 "refs": [
 "29395989"
 ]
 },
 {
-"text": "建議在明顯身體功能退化前就開始類固醇治療，並由跨專業團隊持續評估動作功能。",
+"text": "Glucocorticoids should start before substantial physical decline, with ongoing multidisciplinary assessment of motor function.",
 "refs": [
 "29395989"
 ],
@@ -3602,16 +3578,16 @@
 ]
 },
 {
-"topic": "痙攣的藥物治療",
+"topic": "Pharmacologic treatment of spasticity",
 "items": [
 {
-"text": "AAN 2010：需要治療的局部或節段性痙攣，應提供 A 型肉毒桿菌素，為有效且大致安全的治療（Level A）；但對功能改善的證據不一致。",
+"text": "AAN 2010: botulinum toxin type A should be offered for localized or segmental spasticity requiring treatment and is effective and generally safe (Level A), but evidence for functional improvement is inconsistent.",
 "refs": [
 "20101040"
 ]
 },
 {
-"text": "全身性痙攣可考慮 diazepam（可能有效），tizanidine 可能有效；口服或鞘內 baclofen、dantrolene 的證據不足，且常有毒性報告。",
+"text": "For generalized spasticity, diazepam (probably effective) and tizanidine (possibly effective) may be considered; evidence for oral or intrathecal baclofen and dantrolene is insufficient, and toxicity is frequently reported.",
 "refs": [
 "20101040"
 ]
@@ -3619,16 +3595,16 @@
 ]
 },
 {
-"topic": "單側腦性麻痺上肢治療",
+"topic": "Upper-limb therapy in unilateral CP",
 "items": [
 {
-"text": "Cochrane 2019（36 篇試驗）：限制誘導動作治療（CIMT）比低劑量治療（如一般職能治療）更能改善雙手表現與患側單手能力，但證據品質低。",
+"text": "Cochrane 2019 (36 trials): constraint-induced movement therapy (CIMT) improved bimanual performance and unimanual capacity more than low-dose comparisons (e.g., usual occupational therapy), but evidence quality was low.",
 "refs": [
 "30932166"
 ]
 },
 {
-"text": "與高劑量或相同劑量的其他治療（如雙手密集訓練）相比，CIMT 在雙手表現上沒有較好；少數研究報告挫折、拒絕配戴與石膏造成的可逆皮膚刺激。",
+"text": "Versus high-dose or dose-matched therapies (e.g., intensive bimanual training), CIMT did not improve bimanual performance more; a few studies reported frustration, constraint refusal, and reversible skin irritation from casting.",
 "refs": [
 "30932166"
 ]
@@ -3636,16 +3612,16 @@
 ]
 },
 {
-"topic": "腦震盪後休息",
+"topic": "Rest after concussion",
 "items": [
 {
-"text": "11–22 歲急診腦震盪患者，嚴格休息 5 天與一般照護（休息 1–2 天後逐步恢復活動）相比，神經認知與平衡結果沒有臨床差異。",
+"text": "Concussion aged 11–22 in the ED: 5 days of strict rest vs usual care (1–2 days of rest, then stepwise return) gave no clinically significant difference in neurocognitive or balance outcomes.",
 "refs": [
 "25560444"
 ]
 },
 {
-"text": "嚴格休息組 10 天內腦震盪後症狀反而較多、緩解較慢。",
+"text": "The strict-rest group reported more post-concussive symptoms over 10 days and slower resolution.",
 "refs": [
 "25560444"
 ]
@@ -3653,16 +3629,16 @@
 ]
 },
 {
-"topic": "裘馨氏肌肉失養症新類固醇",
+"topic": "Novel steroid for DMD",
 "items": [
 {
-"text": "4–7 歲 DMD 男童，vamorolone 6 mg/kg/天 24 週改善站起速度與 6 分鐘行走，優於安慰劑。",
+"text": "Boys aged 4–7 with DMD: vamorolone 6 mg/kg/day for 24 weeks improved time-to-stand velocity and 6-minute walk vs placebo.",
 "refs": [
 "36036925"
 ]
 },
 {
-"text": "Prednisone 組身高百分位下降、骨轉換指標降低，vamorolone 組則沒有。",
+"text": "Height percentile and bone turnover markers declined with prednisone but not with vamorolone.",
 "refs": [
 "36036925"
 ]
@@ -3670,10 +3646,10 @@
 ]
 },
 {
-"topic": "下肢痙攣肉毒桿菌素",
+"topic": "Botulinum toxin for lower-limb spasticity",
 "items": [
 {
-"text": "Cochrane 2019（31 篇 RCT）：腦性麻痺下肢注射 A 型肉毒桿菌素，步態、踝關節活動度與痙攣有改善（中度證據），但對功能的改善有限。",
+"text": "Cochrane 2019 (31 RCTs): lower-limb botulinum toxin A in cerebral palsy improves gait, ankle range of motion, and spasticity (moderate-quality evidence), with limited functional benefit.",
 "refs": [
 "31591703"
 ]
@@ -3686,41 +3662,54 @@
 "id": "sleep",
 "zh": "小兒睡眠",
 "name": "Pediatric Sleep Medicine",
+"short": "Sleep",
 "topics": [
 {
-"topic": "阻塞性睡眠呼吸中止",
+"topic": "Obstructive sleep apnea",
 "items": [
 {
-"text": "AAP 2012：所有兒童與青少年都應篩檢打鼾；打鼾合併 OSAS 症狀或徵象者應做多導睡眠檢查。",
+"text": "AAP 2012: all children and adolescents should be screened for snoring; polysomnography is recommended for snoring with symptoms or signs of OSAS.",
 "refs": [
 "22926173"
 ]
 },
 {
-"text": "腺樣體扁桃腺肥大者，扁桃腺與腺樣體切除為第一線治療；高風險病人術後應住院監測。",
+"text": "Adenotonsillectomy is first-line for adenotonsillar hypertrophy; high-risk patients should be monitored as inpatients after surgery.",
 "refs": [
 "22926173"
 ]
 },
 {
-"text": "未手術或術後仍有 OSAS 時建議 CPAP；過重或肥胖者建議減重。",
+"text": "CPAP is recommended if surgery is not performed or OSAS persists; weight loss is recommended for overweight or obese patients.",
 "refs": [
 "22926173"
 ]
 },
 {
-"text": "CHAT：學齡兒童 OSAS 早期手術相較觀察等待，注意力與執行功能測驗無顯著差異，但行為、生活品質、睡眠檢查結果與症狀都有改善。",
+"text": "CHAT: in school-age children with OSAS, early adenotonsillectomy vs watchful waiting did not significantly change attention and executive function, but improved behavior, quality of life, polysomnographic findings, and symptoms.",
 "refs": [
 "23692173"
+]
+},
+{
+"text": "Nonsevere OSA in children: daily oral montelukast for 12 weeks (small RCT, n=46) improved the obstructive apnea index, symptoms, and adenoid size vs placebo.",
+"refs": [
+"22869829"
+]
+},
+{
+"text": "The obstructive apnea index decreased by >50% in 65.2% of treated children, with no attrition or side effects.",
+"refs": [
+"22869829"
 ]
 }
 ]
 },
 {
-"topic": "睡眠時數",
+"topic": "Sleep duration",
 "items": [
 {
-"text": "AASM 建議每日睡眠（含小睡）：4–12 個月 12–16 小時、1–2 歲 11–14 小時、3–5 歲 10–13 小時、6–12 歲 9–12 小時、13–18 歲 8–10 小時。",
+"text": "AASM recommended daily sleep (including naps): 12–16 h at 4–12 months, 11–14 h at 1–2 years, 10–13 h at 3–5 years, 9–12 h at 6–12 years, and 8–10 h at 13–18 years.",
 "refs": [
 "27250809"
 ],
@@ -3729,22 +3718,22 @@
 ]
 },
 {
-"topic": "嬰兒安全睡眠",
+"topic": "Safe infant sleep",
 "items": [
 {
-"text": "美國每年約 3,500 名嬰兒死於睡眠相關死亡，2000 年後下降停滯。",
+"text": "About 3,500 US infants die each year of sleep-related deaths, with declines stalled since 2000.",
 "refs": [
 "35726558"
 ]
 },
 {
-"text": "AAP 2022 建議仰睡、使用堅固且不傾斜的床面、同房不同床，並避免柔軟寢具與過熱。",
+"text": "AAP 2022 recommends supine sleep, a firm non-inclined surface, room-sharing without bed-sharing, and avoidance of soft bedding and overheating.",
 "refs": [
 "35726558"
 ]
 },
 {
-"text": "其他降低 SIDS 的措施：哺餵母乳、避免接觸尼古丁、酒精、大麻、鴉片類與毒品、按時接種疫苗、使用奶嘴。",
+"text": "Other measures to reduce SIDS: breastfeeding; avoiding exposure to nicotine, alcohol, marijuana, opioids, and illicit drugs; routine immunization; and pacifier use.",
 "refs": [
 "35726558"
 ]
@@ -3752,16 +3741,16 @@
 ]
 },
 {
-"topic": "兒童失眠",
+"topic": "Pediatric insomnia",
 "items": [
 {
-"text": "自閉症兒童使用兒童長效型 melatonin 13 週，總睡眠時間或入睡時間達臨床意義改善的比例 68.9%，安慰劑 39.3%。",
+"text": "Children with autism given pediatric prolonged-release melatonin for 13 weeks: 68.9% had clinically meaningful improvement in total sleep time or sleep latency vs 39.3% with placebo.",
 "refs": [
 "29096777"
 ]
 },
 {
-"text": "Melatonin 縮短入睡時間約 40 分鐘（安慰劑約 13 分鐘），且未造成提早醒來。",
+"text": "Melatonin shortened sleep latency by about 40 minutes (placebo about 13 minutes) without causing earlier waking.",
 "refs": [
 "29096777"
 ]
@@ -3769,16 +3758,16 @@
 ]
 },
 {
-"topic": "嬰兒行為睡眠訓練",
+"topic": "Infant behavioral sleep training",
 "items": [
 {
-"text": "嬰兒期接受行為睡眠介入的家庭追蹤 5 年，兒童情緒與行為、睡眠、親子關係、依附與家長憂鬱焦慮都與對照組無差異。",
+"text": "Five-year follow-up of families receiving infant behavioral sleep intervention: child emotional and behavioral problems, sleep, parent–child relationship, attachment, and parental depression and anxiety did not differ from controls.",
 "refs": [
 "22966034"
 ]
 },
 {
-"text": "研究結論：行為睡眠技巧沒有長期的正面或負面影響，家長與醫療人員可以安心用於改善嬰兒睡眠問題。",
+"text": "Conclusion: behavioral sleep techniques have no long-lasting positive or negative effects, and parents and clinicians can use them with confidence for infant sleep problems.",
 "refs": [
 "22966034"
 ]
@@ -3786,33 +3775,16 @@
 ]
 },
 {
-"topic": "阻塞型睡眠呼吸中止",
+"topic": "Snoring and mild sleep apnea",
 "items": [
 {
-"text": "非重度阻塞型睡眠呼吸中止兒童每天口服 montelukast 12 週（46 人小型 RCT），阻塞性呼吸中止指數、症狀與腺樣體大小都比安慰劑改善。",
-"refs": [
-"22869829"
-]
-},
-{
-"text": "同一試驗中 65.2% 的治療組兒童阻塞性呼吸中止指數下降超過一半，沒有退出或副作用。",
-"refs": [
-"22869829"
-]
-}
-]
-},
-{
-"topic": "打鼾與輕度睡眠呼吸中止",
-"items": [
-{
-"text": "PATS：3–12.9 歲打鼾且 AHI <3 的兒童，早期扁桃腺腺樣體切除與觀察等待相比，12 個月後執行功能與注意力沒有差異。",
+"text": "PATS: in children aged 3–12.9 with snoring and AHI <3, early adenotonsillectomy vs watchful waiting did not change executive function or attention at 12 months.",
 "refs": [
 "38051326"
 ]
 },
 {
-"text": "手術組在行為問題、嗜睡、症狀與生活品質改善較多，血壓百分位下降也較多。",
+"text": "The surgery group improved more in behavioral problems, sleepiness, symptoms, and quality of life, with greater decreases in BP percentiles.",
 "refs": [
 "38051326"
 ]
@@ -3820,16 +3792,16 @@
 ]
 },
 {
-"topic": "嬰兒睡眠行為介入",
+"topic": "Infant behavioral sleep intervention",
 "items": [
 {
-"text": "6–12 個月嚴重睡眠問題的嬰兒，行為介入 2 個月時睡眠問題解決較多（53/76 對 36/76），4 個月時兩組相近。",
+"text": "Infants aged 6–12 months with severe sleep problems: a behavioral intervention resolved more sleep problems at 2 months (53/76 vs 36/76), but not at 4 months.",
 "refs": [
 "11991909"
 ]
 },
 {
-"text": "憂鬱分數 ≥10 的母親，介入組 2 個月與 4 個月的憂鬱分數下降都較多。",
+"text": "In mothers with depression scores ≥10, depression scores fell more in the intervention group at 2 and 4 months.",
 "refs": [
 "11991909"
 ]
@@ -3837,16 +3809,16 @@
 ]
 },
 {
-"topic": "兒童猝睡症",
+"topic": "Pediatric narcolepsy",
 "items": [
 {
-"text": "7–16 歲合併猝倒的猝睡症，sodium oxybate 隨機撤藥：改安慰劑者每週猝倒增加中位 12.7 次，持續用藥者 0.3 次。",
+"text": "Narcolepsy with cataplexy aged 7–16: in a randomized withdrawal, switching sodium oxybate to placebo increased weekly cataplexy attacks by a median of 12.7 vs 0.3 with continued treatment.",
 "refs": [
 "30169321"
 ]
 },
 {
-"text": "常見副作用為遺尿等，試驗因療效明確提前停止安慰劑組。",
+"text": "Common adverse events included enuresis; the placebo arm was stopped early because of clear efficacy.",
 "refs": [
 "30169321"
 ]
@@ -3859,29 +3831,19 @@
 "id": "palliative",
 "zh": "兒童緩和醫療",
 "name": "Pediatric Palliative Care",
+"short": "Palliative Care",
 "topics": [
 {
-"topic": "核心原則",
+"topic": "Core principles",
 "items": [
 {
-"text": "AAP 2013：兒童安寧緩和照護旨在減輕痛苦、改善生活品質、協助知情決策，並協調不同臨床人員與照護場所。",
+"text": "AAP 2013: pediatric palliative and hospice care aims to relieve suffering, improve quality of life, facilitate informed decision-making, and coordinate care among clinicians and settings.",
 "refs": [
 "28448256"
 ]
 },
 {
-"text": "所有臨床人員都應能提供基本緩和照護並及時會診專科；服務生命威脅疾病兒童的大型醫療機構應設置跨專業緩和團隊。",
-"refs": [
-"28448256"
-]
-}
-]
-},
-{
-"topic": "溝通",
-"items": [
-{
-"text": "緩和團隊應促成清楚、體貼且坦誠的病情討論。",
+"text": "All clinicians should provide basic palliative care and consult specialists promptly; large institutions caring for children with life-threatening conditions should have interdisciplinary palliative care teams.",
 "refs": [
 "28448256"
 ]
@@ -3889,16 +3851,27 @@
 ]
 },
 {
-"topic": "癌症末期症狀",
+"topic": "Communication",
 "items": [
 {
-"text": "Wolfe 2000：死於癌症的兒童中，89% 在最後一個月至少有一項症狀讓孩子「很」或「非常」痛苦，最常見為疼痛、疲倦與呼吸困難。",
+"text": "Palliative care teams should facilitate clear, compassionate, and forthright discussions.",
+"refs": [
+"28448256"
+]
+}
+]
+},
+{
+"topic": "End-of-life symptoms in cancer",
+"items": [
+{
+"text": "Wolfe 2000: among children who died of cancer, 89% suffered 'a lot' or 'a great deal' from at least one symptom in the last month, most commonly pain, fatigue, and dyspnea.",
 "refs": [
 "10655532"
 ]
 },
 {
-"text": "症狀控制常不成功：疼痛治療成功率 27%、呼吸困難 16%；49% 在醫院過世，其中近半在加護病房。",
+"text": "Symptom control was often unsuccessful: pain treatment succeeded in 27% and dyspnea in 16%; 49% died in the hospital, nearly half of them in the ICU.",
 "refs": [
 "10655532"
 ]
@@ -3906,16 +3879,16 @@
 ]
 },
 {
-"topic": "照護趨勢",
+"topic": "Trends in end-of-life care",
 "items": [
 {
-"text": "Wolfe 2008：與早期世代相比，安寧討論更常見（76% 對 54%）且更早（死亡前約 52 天對 28 天），在加護病房或其他醫院過世的比例下降。",
+"text": "Wolfe 2008: compared with an earlier cohort, hospice discussions were more common (76% vs 54%) and earlier (about 52 vs 28 days before death), and fewer children died in the ICU or another hospital.",
 "refs": [
 "18375901"
 ]
 },
 {
-"text": "家長回報孩子因疼痛與呼吸困難受苦的比例下降，家長在孩子最後一個月與死亡時也覺得更有準備。",
+"text": "Fewer parents reported suffering from pain and dyspnea, and parents felt more prepared during the last month and at the time of death.",
 "refs": [
 "18375901"
 ]
@@ -3923,16 +3896,16 @@
 ]
 },
 {
-"topic": "預後溝通",
+"topic": "Prognostic communication",
 "items": [
 {
-"text": "癌症兒童的家長中，接收較多預後資訊者更常覺得醫師的溝通帶來希望（每多一項 OR 1.77），即使治癒機率 <25% 也一樣。",
+"text": "Among parents of children with cancer, those receiving more prognostic information more often felt physician communication made them hopeful (OR 1.77 per additional element), even when the chance of cure was <25%.",
 "refs": [
 "18065734"
 ]
 },
 {
-"text": "坦誠的預後說明不會削弱家長的希望，反而與「溝通讓我有希望」相關。",
+"text": "Forthright prognostic disclosure did not diminish parental hope and was associated with communication that made parents feel hopeful.",
 "refs": [
 "18065734"
 ]
@@ -3940,16 +3913,16 @@
 ]
 },
 {
-"topic": "預立醫療照護計畫",
+"topic": "Advance care planning",
 "items": [
 {
-"text": "FACE-TC 隨機試驗：罹癌青少年與家人接受以家庭為中心的預立醫療照護計畫，在 6 種情境中有 4 種的雙方意願一致性顯著較高。",
+"text": "FACE-TC RCT: adolescents with cancer and their families receiving family-centered advance care planning had significantly higher congruence in 4 of 6 scenarios.",
 "refs": [
 "23479062"
 ]
 },
 {
-"text": "介入組青少年全部（100%）願意讓家人在當下做最好的決定（對照組 62%），對臨終決策的了解也顯著較多。",
+"text": "All intervention adolescents (100%) wanted their family to make the best decision at the time (controls 62%), and they understood end-of-life decisions significantly better.",
 "refs": [
 "23479062"
 ]
@@ -3957,16 +3930,16 @@
 ]
 },
 {
-"topic": "與孩子談論死亡",
+"topic": "Talking with children about death",
 "items": [
 {
-"text": "罹癌過世兒童的家長調查：147 位曾和罹癌孩子談論死亡的家長，沒有人後悔；沒談的 258 位家長中，27% 事後後悔。",
+"text": "Survey of bereaved parents: none of 147 who talked with their child about death regretted it; 27% of 258 who did not talk later regretted it.",
 "refs": [
 "15371575"
 ]
 },
 {
-"text": "家長若察覺孩子意識到自己即將死亡，更可能事後後悔沒談（47% 對 13%）。",
+"text": "Parents who sensed their child was aware of imminent death were more likely to regret not talking (47% vs 13%).",
 "refs": [
 "15371575"
 ]
@@ -3974,16 +3947,16 @@
 ]
 },
 {
-"topic": "接受緩和照護的兒童",
+"topic": "Children receiving palliative care",
 "items": [
 {
-"text": "6 個北美醫院緩和團隊的前瞻世代（515 人）：主要疾病為遺傳／先天（40.8%）、神經肌肉（39.2%）與癌症（19.8%）；近半數有胃造口，47.2% 有認知障礙。",
+"text": "Prospective cohort of 6 North American hospital palliative care teams (515 patients): main conditions were genetic/congenital (40.8%), neuromuscular (39.2%), and cancer (19.8%); nearly half had gastrostomy tubes and 47.2% had cognitive impairment.",
 "refs": [
 "21555495"
 ]
 },
 {
-"text": "追蹤 12 個月死亡 30.3%，會診到死亡中位 107 天；與成人緩和不同，多數兒童在開始緩和照護後存活超過一年。",
+"text": "30.3% died within 12 months, with a median of 107 days from consult to death; unlike adult palliative care, most children lived more than a year after starting palliative care.",
 "refs": [
 "21555495"
 ]
@@ -3991,16 +3964,16 @@
 ]
 },
 {
-"topic": "臨終高強度醫療",
+"topic": "High-intensity end-of-life care",
 "items": [
 {
-"text": "加拿大安大略 815 名癌症死亡兒童：40.6% 臨終時接受高強度醫療，血液腫瘤風險最高（OR 2.5）。",
+"text": "815 children who died of cancer in Ontario, Canada: 40.6% received high-intensity end-of-life care, with the highest risk in hematologic malignancies (OR 2.5).",
 "refs": [
 "28056201"
 ]
 },
 {
-"text": "儘管緩和照護可近性增加，2004 年後加護病房、呼吸器等醫療強度反而上升。",
+"text": "Despite increased palliative care access, ICU and mechanical ventilation use at end of life increased after 2004.",
 "refs": [
 "28056201"
 ]
@@ -4008,16 +3981,16 @@
 ]
 },
 {
-"topic": "傳承介入",
+"topic": "Legacy intervention",
 "items": [
 {
-"text": "7–17 歲復發／難治癌症兒童的網路傳承介入（數位故事板）RCT，生活品質改善未達統計顯著，僅程序焦慮與外觀感受有小效果。",
+"text": "RCT of a web-based legacy intervention (digital storyboards) in children aged 7–17 with relapsed/refractory cancer: quality-of-life improvements were not statistically significant, with only small effects on procedural anxiety and perceived appearance.",
 "refs": [
 "32996842"
 ]
 },
 {
-"text": "150 對親子隨機分組，97 對納入分析。",
+"text": "150 child–parent dyads were randomized and 97 analyzed.",
 "refs": [
 "32996842"
 ]
@@ -4025,10 +3998,10 @@
 ]
 },
 {
-"topic": "新生兒緩和照護",
+"topic": "Neonatal palliative care",
 "items": [
 {
-"text": "系統性回顧：新生兒緩和照護研究僅 8 篇、結果定義不一無法統合；專業緩和照護可能對家庭支持、溝通、症狀處理與哀傷照護有幫助。",
+"text": "Systematic review: only 8 studies of neonatal palliative care, with heterogeneous outcomes precluding meta-analysis; specialized palliative care may help family support, communication, symptom management, and bereavement care.",
 "refs": [
 "32330969"
 ]

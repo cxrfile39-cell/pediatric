@@ -80,7 +80,7 @@
   <div class="bar">
     <label class="search">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#12355B" stroke-width="2.8"/><path d="M15.5 15.5l5 5" stroke="#E4572E" stroke-width="3.2" stroke-linecap="round"/></svg>
-      <input type="search" id="q" placeholder="搜尋重點（中英文皆可，例如 Kawasaki、川崎、IVIG）" aria-label="搜尋重點">
+      <input type="search" id="q" placeholder="Search notes (e.g., Kawasaki, IVIG, bronchiolitis)" aria-label="搜尋重點">
     </label>
     <div class="chips" id="chips" role="tablist" aria-label="次專科"></div>
   </div>
@@ -88,7 +88,7 @@
   <div id="list"></div>
 
   <div class="note" id="about">
-    <b>關於這份筆記</b>：主題依 ABP 各次專科 Content Outline 挑選，每條重點只寫來源直接支持的內容，並附上 PubMed（PMID）或官方指引連結；
+    <b>關於這份筆記</b>：筆記內容以英文撰寫（不另做中文翻譯）。主題依 ABP 各次專科 Content Outline 挑選，每條重點只寫來源直接支持的內容，並附上 PubMed（PMID）或官方指引連結；
     多數主題只收錄核心重點，會分批擴充。每條都已核對來源：一般條目與 PubMed 摘要內容一致；標 <b>†</b> 者因摘要未載明細節（或 PubMed 無摘要），是依指引或文章全文的建議撰寫，建議點開原文確認。
     各科上方的「🆕 近期新指引」由網站每週一抓到的新指引自動列出（近 12 週），只附標題與連結、尚未整理成重點；確認後才會改寫為正式條目。
     內容為學習整理，臨床決策請以原文與最新指引為準。
@@ -145,15 +145,15 @@ function render() {
     if (!topics && !recent) return "";
     const refList = local.map(id => { const r = DATA.refs[id] || {};
       return `<li><a href="${esc(refURL(r))}" target="_blank" rel="noopener">${esc(r.cite || id)}</a>${r.pmid ? ` PMID ${esc(r.pmid)}` : ""}</li>`; }).join("");
-    return `<section class="spec" id="${s.id}"><h2>${esc(s.zh)} <small>${esc(s.name)}</small></h2>${recent}${topics}
+    return `<section class="spec" id="${s.id}"><h2>${esc(s.name)}</h2>${recent}${topics}
       ${local.length ? `<details class="refs"><summary>參考文獻（${local.length}）</summary><ol>${refList}</ol></details>` : ""}</section>`;
   }).join("");
   $("list").innerHTML = html || `<div class="empty">沒有符合「${esc(q)}」的重點</div>`;
   $("info").innerHTML = `顯示 <b>${nItems}</b> 條重點、${nRefs.size} 筆來源` + (cur === "all" ? `（共 ${DATA.specialties.length} 科）` : "");
 }
 function chips() {
-  const all = [{id: "all", zh: "全部"}].concat(DATA.specialties);
-  $("chips").innerHTML = all.map(s => `<button data-id="${s.id}" class="${s.id === cur ? "on" : ""}">${esc(s.zh)}</button>`).join("");
+  const all = [{id: "all", short: "All"}].concat(DATA.specialties);
+  $("chips").innerHTML = all.map(s => `<button data-id="${s.id}" class="${s.id === cur ? "on" : ""}">${esc(s.short || s.zh)}</button>`).join("");
 }
 $("chips").addEventListener("click", e => {
   const b = e.target.closest("button[data-id]"); if (!b) return;
