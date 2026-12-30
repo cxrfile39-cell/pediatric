@@ -246,18 +246,18 @@
 ]
 },
 {
-"topic": "花生過敏預防",
+"topic": "多重食物過敏",
 "items": [
 {
-"text": "LEAP：4–11 個月大、有嚴重濕疹或蛋過敏的高風險嬰兒，皮膚測試陰性者持續吃花生到 5 歲，花生過敏率 1.9%，避免組 13.7%。",
+"text": "OUtMATCH：1–17 歲、對花生及至少另兩種食物過敏者，omalizumab 皮下注射 16–20 週後，67% 能吃下 ≥600 mg 花生蛋白而無限制性症狀，安慰劑組 7%。",
 "refs": [
-"25705822"
+"38407394"
 ]
 },
 {
-"text": "皮膚測試已呈陽性的嬰兒，食用組花生過敏率仍較低（10.6% 對 35.3%）；兩組嚴重不良事件沒有差異。",
+"text": "其他食物結果一致：腰果 41% 對 3%、牛奶 66% 對 10%、蛋 67% 對 0%；兩組安全性指標沒有差異。",
 "refs": [
-"25705822"
+"38407394"
 ]
 }
 ]
@@ -1466,18 +1466,18 @@
 ]
 },
 {
-"topic": "發燒小嬰兒",
+"topic": "泌尿道感染療程",
 "items": [
 {
-"text": "PECARN 規則（≤60 天、先前健康的發燒嬰兒）：尿液分析陰性、ANC ≤4090/µL、procalcitonin ≤1.71 ng/mL 即判為嚴重細菌感染低風險。",
+"text": "SCOUT：2 個月–10 歲泌尿道感染、抗生素 5 天後已改善的兒童，再給 5 天安慰劑（短療程）的治療失敗率 4.2%，標準 10 天療程 0.6%。",
 "refs": [
-"30776077"
+"37358858"
 ]
 },
 {
-"text": "驗證組中此規則敏感度 97.7%、陰性預測值 99.6%、特異度 60.0%；全體嚴重細菌感染率 9.3%，以泌尿道感染為主（8.3%）。",
+"text": "短療程組在第一次回診時較常出現無症狀菌尿或尿液培養陽性；之後的泌尿道感染、不良事件與腸道抗藥菌移生兩組沒有差異。",
 "refs": [
-"30776077"
+"37358858"
 ]
 }
 ]
@@ -2737,15 +2737,15 @@
 "topic": "阻塞型睡眠呼吸中止",
 "items": [
 {
-"text": "CHAT：5–9 歲阻塞型睡眠呼吸中止兒童，早期扁桃腺腺樣體切除與觀察等待相比，7 個月後注意力與執行功能分數沒有差異。",
+"text": "非重度阻塞型睡眠呼吸中止兒童每天口服 montelukast 12 週（46 人小型 RCT），阻塞性呼吸中止指數、症狀與腺樣體大小都比安慰劑改善。",
 "refs": [
-"23692173"
+"22869829"
 ]
 },
 {
-"text": "手術組在行為、生活品質、症狀與睡眠多項生理檢查都有較大改善，睡眠檢查恢復正常的比例也較高。",
+"text": "同一試驗中 65.2% 的治療組兒童阻塞性呼吸中止指數下降超過一半，沒有退出或副作用。",
 "refs": [
-"23692173"
+"22869829"
 ]
 }
 ]
@@ -2948,6 +2948,11 @@
 "pmid": "30794314",
 "cite": "Fleischer DM, et al. Effect of Epicutaneous Immunotherapy vs Placebo on Reaction to Peanut Protein Ingestion Among Children With Peanut Allergy: The PEPITES Randomized Clinical Trial. JAMA. 2019;321:946-955.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/30794314/"
+},
+"38407394": {
+"pmid": "38407394",
+"cite": "Wood RA, et al. Omalizumab for the Treatment of Multiple Food Allergies. N Engl J Med. 2024;390:889-899.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/38407394/"
 },
 "28356445": {
 "pmid": "28356445",
@@ -3309,6 +3314,11 @@
 "cite": "Keren R, et al. Comparative effectiveness of intravenous vs oral antibiotics for postdischarge treatment of acute osteomyelitis in children. JAMA Pediatr. 2015;169:120-8.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/25506733/"
 },
+"37358858": {
+"pmid": "37358858",
+"cite": "Zaoutis T, et al. Short-Course Therapy for Urinary Tract Infections in Children: The SCOUT Randomized Clinical Trial. JAMA Pediatr. 2023;177:782-789.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/37358858/"
+},
 "34281996": {
 "pmid": "34281996",
 "cite": "Pantell RH, et al. Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old. Pediatrics. 2021;148.",
@@ -3648,6 +3658,11 @@
 "pmid": "22966034",
 "cite": "Price AM, et al. Five-year follow-up of harms and benefits of behavioral infant sleep intervention: randomized trial. Pediatrics. 2012;130:643-51.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/22966034/"
+},
+"22869829": {
+"pmid": "22869829",
+"cite": "Goldbart AD, et al. Montelukast for children with obstructive sleep apnea: a double-blind, placebo-controlled study. Pediatrics. 2012;130:e575-80.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/22869829/"
 },
 "28448256": {
 "pmid": "28448256",
