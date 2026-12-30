@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30（第二批）",
+"updated": "2026-12-30（第三批）",
 "basis": "ABP 各次專科 Content Outline；來源為 PubMed 收錄之指引、共識與重要試驗",
 "specialties": [
 {
@@ -282,6 +282,29 @@
 "text": "初次結果既未通過也未失敗者，只需重測 1 次（原為 2 次）。",
 "refs": [
 "32499387"
+]
+}
+]
+},
+{
+"topic": "Fontan 循環",
+"items": [
+{
+"text": "AHA 2019：Fontan 手術病人預估 30 年存活率 >80%，全球約 7 萬人，20 年內預計倍增。",
+"refs": [
+"31256636"
+]
+},
+{
+"text": "缺乏肺下心室造成體靜脈壓慢性升高與心輸出量下降；併發症包括循環衰竭、心室功能不全、房室瓣逆流、心律不整、蛋白流失性腸病與塑型性支氣管炎。",
+"refs": [
+"31256636"
+]
+},
+{
+"text": "肝纖維化與腎功能異常常見且可能隨時間惡化；認知、神經心理與行為問題的盛行率也很高。",
+"refs": [
+"31256636"
 ]
 }
 ]
@@ -679,6 +702,23 @@
 ]
 }
 ]
+},
+{
+"topic": "發燒嬰兒",
+"items": [
+{
+"text": "PECARN 規則（≤60 天發燒嬰兒）：尿液分析陰性、ANC ≤4090/µL、procalcitonin ≤1.71 ng/mL 為嚴重細菌感染低風險。",
+"refs": [
+"30776077"
+]
+},
+{
+"text": "驗證組敏感度 97.7%、陰性預測值 99.6%，沒有漏掉任何細菌性腦膜炎。",
+"refs": [
+"30776077"
+]
+}
+]
 }
 ]
 },
@@ -782,6 +822,17 @@
 ]
 }
 ]
+},
+{
+"topic": "第一型糖尿病延緩",
+"items": [
+{
+"text": "TN-10 試驗：第一型糖尿病高風險親屬接受 teplizumab，診斷的中位時間 48.4 個月，安慰劑 24.4 個月（HR 0.41）；追蹤期間發病比例 43% 對 72%。",
+"refs": [
+"31180194"
+]
+}
+]
 }
 ]
 },
@@ -879,6 +930,23 @@
 "text": "治療目標首次除菌率 90%：依藥物敏感性選擇抗生素、療程 14 天並強調遵從性；clarithromycin 只用於敏感菌株，敏感性未知時用高劑量 PPI＋amoxicillin＋metronidazole 或含鉍四合療法。",
 "refs": [
 "28541262"
+]
+}
+]
+},
+{
+"topic": "急性胰臟炎",
+"items": [
+{
+"text": "兒童急性胰臟炎依 INSPPIRE 定義：符合吻合的腹痛、澱粉酶和／或脂肪酶 ≥3 倍正常上限、影像符合三項中的兩項。",
+"refs": [
+"29280782"
+]
+},
+{
+"text": "前 24 小時給予足夠晶體輸液；前 48 小時密切監測肺、心血管與腎功能；能耐受時盡早開始腸道營養（口服、胃管或空腸管皆可）。",
+"refs": [
+"29280782"
 ]
 }
 ]
@@ -980,6 +1048,23 @@
 "text": "ASH 2018 兒童 VTE 指引共 30 項建議，涵蓋有症狀與無症狀的深部靜脈栓塞，特別著重中心靜脈導管相關 VTE，也涵蓋腎靜脈、門靜脈、腦靜脈竇血栓與同型合子 protein C 缺乏。",
 "refs": [
 "30482766"
+]
+}
+]
+},
+{
+"topic": "何杰金氏淋巴瘤",
+"items": [
+{
+"text": "AHOD1331：高風險兒童何杰金氏淋巴瘤化療加上 brentuximab vedotin，3 年無事件存活 92.1%，標準組 82.5%（HR 0.41），毒性相近。",
+"refs": [
+"36322844"
+]
+},
+{
+"text": "兩組接受局部放射治療的比例相近（53.4% 對 56.8%），3 年整體存活率都接近 99%。",
+"refs": [
+"36322844"
 ]
 }
 ]
@@ -1187,6 +1272,24 @@
 "full": true
 }
 ]
+},
+{
+"topic": "萊姆病",
+"items": [
+{
+"text": "IDSA／AAN／ACR 2020 萊姆病指引涵蓋預防，以及游走性紅斑、神經、心臟、風濕表現與合併其他蜱媒感染的診斷與治療。",
+"refs": [
+"33417672"
+]
+},
+{
+"text": "典型游走性紅斑以臨床診斷，不需抗體檢測；建議 doxycycline 10 天，兒童短期使用 doxycycline 也可接受。",
+"refs": [
+"33417672"
+],
+"full": true
+}
+]
 }
 ]
 },
@@ -1289,6 +1392,23 @@
 ]
 }
 ]
+},
+{
+"topic": "早產兒呼吸暫停",
+"items": [
+{
+"text": "CAP 試驗：早產兒使用 caffeine，矯正 36 週仍需氧氣的比例 36%，安慰劑 47%；正壓呼吸支持提早約 1 週停止。",
+"refs": [
+"16707748"
+]
+},
+{
+"text": "Caffeine 只暫時減少體重增加（2 週時差距最大，約 23 g）；死亡、腦部超音波異常與壞死性腸炎的比例沒有差異。",
+"refs": [
+"16707748"
+]
+}
+]
 }
 ]
 },
@@ -1369,6 +1489,28 @@
 "text": "腎毒性藥物是住院兒童急性腎損傷最常見的原因之一；系統性篩檢與每日肌酸酐監測可使腎毒性藥物相關 AKI 下降 64%。",
 "refs": [
 "27217196"
+]
+}
+]
+},
+{
+"topic": "溶血尿毒症候群",
+"items": [
+{
+"text": "STEC 感染使用抗生素：合併所有研究 OR 1.33（未達顯著）；只納入低偏差風險且 HUS 定義正確的研究時，OR 2.24，HUS 風險顯著增加。",
+"refs": [
+"26917812"
+]
+}
+]
+},
+{
+"topic": "慢性腎臟病",
+"items": [
+{
+"text": "原始 Schwartz 公式因肌酸酐檢驗方法改變而高估 GFR；CKiD 床邊公式為 eGFR = 0.413 × 身高（cm）÷ 血清肌酸酐（mg/dL）。",
+"refs": [
+"19158356"
 ]
 }
 ]
@@ -1846,6 +1988,34 @@
 "full": true
 }
 ]
+},
+{
+"topic": "Turner 症候群",
+"items": [
+{
+"text": "Turner 症候群發生率每 10 萬女性 25–50 人，可影響多重器官，需跨專科照護；2016 年國際共識涵蓋診斷與遺傳、生長發育、心血管、轉銜與成人照護、共病與神經認知五大面向。",
+"refs": [
+"28705803"
+]
+}
+]
+},
+{
+"topic": "尿素循環異常",
+"items": [
+{
+"text": "尿素循環異常發生率約 1/8000，約半數在出生後不久以高血氨表現，其餘可在任何年齡發病，常造成死亡或嚴重神經後遺症。",
+"refs": [
+"22642880"
+]
+},
+{
+"text": "雖有替代途徑藥物與肝臟移植，預後仍差，可能與表現不具特異性、醫療人員警覺不足造成延誤診斷有關。",
+"refs": [
+"22642880"
+]
+}
+]
 }
 ]
 },
@@ -1926,6 +2096,24 @@
 "refs": [
 "9183258"
 ]
+}
+]
+},
+{
+"topic": "裘馨氏肌肉失養症",
+"items": [
+{
+"text": "2018 年 DMD 照護考量更新：隨存活延長，照護轉向預期性的診斷與治療，並更重視生活品質。",
+"refs": [
+"29395989"
+]
+},
+{
+"text": "建議在明顯身體功能退化前就開始類固醇治療，並由跨專業團隊持續評估動作功能。",
+"refs": [
+"29395989"
+],
+"full": true
 }
 ]
 }
@@ -2192,6 +2380,11 @@
 "cite": "Martin GR, et al. Updated Strategies for Pulse Oximetry Screening for Critical Congenital Heart Disease. Pediatrics. 2020;146.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/32499387/"
 },
+"31256636": {
+"pmid": "31256636",
+"cite": "Rychik J, et al. Evaluation and Management of the Child and Adult With Fontan Circulation: A Scientific Statement From the American Heart Association. Circulation. 2019;140:e234-e284.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/31256636/"
+},
 "25917988": {
 "pmid": "25917988",
 "cite": "Christian CW, et al. The evaluation of suspected child physical abuse. Pediatrics. 2015;135:e1337-54.",
@@ -2307,6 +2500,11 @@
 "cite": "Freedman SB, et al. Oral ondansetron for gastroenteritis in a pediatric emergency department. N Engl J Med. 2006;354:1698-705.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/16625009/"
 },
+"30776077": {
+"pmid": "30776077",
+"cite": "Kuppermann N, et al. A Clinical Prediction Rule to Identify Febrile Infants 60 Days and Younger at Low Risk for Serious Bacterial Infections. JAMA Pediatr. 2019;173:342-351.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30776077/"
+},
 "36250645": {
 "pmid": "36250645",
 "cite": "Glaser N, et al. ISPAD clinical practice consensus guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state. Pediatr Diabetes. 2022;23:835-856.",
@@ -2337,6 +2535,11 @@
 "cite": "Carel JC, et al. Consensus statement on the use of gonadotropin-releasing hormone analogs in children. Pediatrics. 2009;123:e752-62.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/19332438/"
 },
+"31180194": {
+"pmid": "31180194",
+"cite": "Herold KC, et al. An Anti-CD3 Antibody, Teplizumab, in Relatives at Risk for Type 1 Diabetes. N Engl J Med. 2019;381:603-613.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/31180194/"
+},
 "29470322": {
 "pmid": "29470322",
 "cite": "Rosen R, et al. Pediatric Gastroesophageal Reflux Clinical Practice Guidelines: Joint Recommendations of the North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition and the European Society for Pediatric Gastroenterology, Hepatology, and Nutrition. J Pediatr Gastroenterol Nutr. 2018;66:516-554.",
@@ -2366,6 +2569,11 @@
 "pmid": "28541262",
 "cite": "Jones NL, et al. Joint ESPGHAN/NASPGHAN Guidelines for the Management of Helicobacter pylori in Children and Adolescents (Update 2016). J Pediatr Gastroenterol Nutr. 2017;64:991-1003.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/28541262/"
+},
+"29280782": {
+"pmid": "29280782",
+"cite": "Abu-El-Haija M, et al. Management of Acute Pancreatitis in the Pediatric Population: A Clinical Report From the North American Society for Pediatric Gastroenterology, Hepatology and Nutrition Pancreas Committee. J Pediatr Gastroenterol Nutr. 2018;66:159-176.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/29280782/"
 },
 "26465987": {
 "pmid": "26465987",
@@ -2401,6 +2609,11 @@
 "pmid": "30482766",
 "cite": "Monagle P, et al. American Society of Hematology 2018 Guidelines for management of venous thromboembolism: treatment of pediatric venous thromboembolism. Blood Adv. 2018;2:3292-3316.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/30482766/"
+},
+"36322844": {
+"pmid": "36322844",
+"cite": "Castellino SM, et al. Brentuximab Vedotin with Chemotherapy in Pediatric High-Risk Hodgkin's Lymphoma. N Engl J Med. 2022;387:1649-1660.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/36322844/"
 },
 "25349312": {
 "pmid": "25349312",
@@ -2462,6 +2675,11 @@
 "cite": "Rawlinson WD, et al. Congenital cytomegalovirus infection in pregnancy and the neonate: consensus recommendations for prevention, diagnosis, and therapy. Lancet Infect Dis. 2017;17:e177-e188.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/28291720/"
 },
+"33417672": {
+"pmid": "33417672",
+"cite": "Lantos PM, et al. Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA), American Academy of Neurology (AAN), and American College of Rheumatology (ACR): 2020 Guidelines for the Prevention, Diagnosis and Treatment of Lyme Disease. Clin Infect Dis. 2021;72:e1-e48.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/33417672/"
+},
 "35927462": {
 "pmid": "35927462",
 "cite": "Kemper AR, et al. Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation. Pediatrics. 2022;150.",
@@ -2492,6 +2710,11 @@
 "cite": "Jensen EA, et al. The Diagnosis of Bronchopulmonary Dysplasia in Very Preterm Infants. An Evidence-based Approach. Am J Respir Crit Care Med. 2019;200:751-759.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/30995069/"
 },
+"16707748": {
+"pmid": "16707748",
+"cite": "Schmidt B, et al. Caffeine therapy for apnea of prematurity. N Engl J Med. 2006;354:2112-21.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/16707748/"
+},
 "28827377": {
 "pmid": "28827377",
 "cite": "Flynn JT, et al. Clinical Practice Guideline for Screening and Management of High Blood Pressure in Children and Adolescents. Pediatrics. 2017;140.",
@@ -2506,6 +2729,16 @@
 "pmid": "24795142",
 "cite": "RIVUR Trial Investigators, et al. Antimicrobial prophylaxis for children with vesicoureteral reflux. N Engl J Med. 2014;370:2367-76.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/24795142/"
+},
+"26917812": {
+"pmid": "26917812",
+"cite": "Freedman SB, et al. Shiga Toxin-Producing Escherichia coli Infection, Antibiotics, and Risk of Developing Hemolytic Uremic Syndrome: A Meta-analysis. Clin Infect Dis. 2016;62:1251-1258.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/26917812/"
+},
+"19158356": {
+"pmid": "19158356",
+"cite": "Schwartz GJ, et al. New equations to estimate GFR in children with CKD. J Am Soc Nephrol. 2009;20:629-37.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/19158356/"
 },
 "33280709": {
 "pmid": "33280709",
@@ -2637,6 +2870,16 @@
 "cite": "Óskarsdóttir S, et al. Updated clinical practice recommendations for managing children with 22q11.2 deletion syndrome. Genet Med. 2023;25:100338.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/36729053/"
 },
+"28705803": {
+"pmid": "28705803",
+"cite": "Gravholt CH, et al. Clinical practice guidelines for the care of girls and women with Turner syndrome: proceedings from the 2016 Cincinnati International Turner Syndrome Meeting. Eur J Endocrinol. 2017;177:G1-G70.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/28705803/"
+},
+"22642880": {
+"pmid": "22642880",
+"cite": "Häberle J, et al. Suggested guidelines for the diagnosis and management of urea cycle disorders. Orphanet J Rare Dis. 2012;7:32.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/22642880/"
+},
 "28715518": {
 "pmid": "28715518",
 "cite": "Novak I, et al. Early, Accurate Diagnosis and Early Intervention in Cerebral Palsy: Advances in Diagnosis and Treatment. JAMA Pediatr. 2017;171:897-907.",
@@ -2656,6 +2899,11 @@
 "pmid": "9183258",
 "cite": "Palisano R, et al. Development and reliability of a system to classify gross motor function in children with cerebral palsy. Dev Med Child Neurol. 1997;39:214-23.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/9183258/"
+},
+"29395989": {
+"pmid": "29395989",
+"cite": "Birnkrant DJ, et al. Diagnosis and management of Duchenne muscular dystrophy, part 1: diagnosis, and neuromuscular, rehabilitation, endocrine, and gastrointestinal and nutritional management. Lancet Neurol. 2018;17:251-267.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/29395989/"
 },
 "22926173": {
 "pmid": "22926173",
