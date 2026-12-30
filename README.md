@@ -1,6 +1,6 @@
 # 兒科次專科最新文獻週報 (Pediatric Literature Weekly)
 
-製作者：**JH CHIU MD** × Claude 5.5
+製作者：**JHC** × Claude 5.5
 
 自動從 PubMed 收錄 22 個兒科次專科最新的 Journal Article / Review / Guideline，
 每週一 08:00（台灣時間）自動更新，並發布到 GitHub Pages。

@@ -1,7 +1,7 @@
 {
   "name": "兒科次專科最新文獻週報",
   "short_name": "兒科文獻",
-  "description": "依兒科次專科分類，每週更新 PubMed 最新 Journal Article、Review 與 Guideline。製作者 JH CHIU MD × Claude 5.5",
+  "description": "依兒科次專科分類，每週更新 PubMed 最新 Journal Article、Review 與 Guideline。製作者 JHC × Claude 5.5",
   "lang": "zh-Hant",
   "start_url": "./",
   "scope": "./",
