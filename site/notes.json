@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30（第六批）",
+"updated": "2026-12-30（第七批）",
 "basis": "ABP 各次專科 Content Outline；來源為 PubMed 收錄之指引、共識與重要試驗",
 "specialties": [
 {
@@ -861,6 +861,23 @@
 ]
 }
 ]
+},
+{
+"topic": "氣喘急性發作",
+"items": [
+{
+"text": "統合分析：兒童氣喘急性發作使用 1–2 劑 dexamethasone，與 5 天 prednisone／prednisolone 相比，5 天、10–14 天、30 天的復發率都沒有差異。",
+"refs": [
+"24515516"
+]
+},
+{
+"text": "Dexamethasone 組在急診（RR 0.29）與回家後（RR 0.32）嘔吐都較少，可作為 5 天口服類固醇的替代選擇。",
+"refs": [
+"24515516"
+]
+}
+]
 }
 ]
 },
@@ -1126,6 +1143,23 @@
 ]
 }
 ]
+},
+{
+"topic": "闌尾炎",
+"items": [
+{
+"text": "兒童單純性闌尾炎由家屬選擇非手術治療（抗生素）或腹腔鏡手術：7–17 歲、10 家兒童醫院的非隨機試驗中，非手術組 1 年成功率 67.1%。",
+"refs": [
+"32730561"
+]
+},
+{
+"text": "非手術治療 1 年內的失能天數較少（6.6 對 10.9 天）；16 項次要結果中 10 項兩組無差異。",
+"refs": [
+"32730561"
+]
+}
+]
 }
 ]
 },
@@ -1241,6 +1275,23 @@
 "text": "兩組接受局部放射治療的比例相近（53.4% 對 56.8%），3 年整體存活率都接近 99%。",
 "refs": [
 "36322844"
+]
+}
+]
+},
+{
+"topic": "A 型血友病",
+"items": [
+{
+"text": "HAVEN 3：無抑制因子的 A 型血友病接受 emicizumab 皮下預防（每週或每 2 週），年出血率約 1.3–1.5 次，比不預防（38.2 次）低 96–97%。",
+"refs": [
+"30157389"
+]
+},
+{
+"text": "與先前的第八因子預防相比，emicizumab 使年出血率再降 68%；沒有血栓、血栓性微血管病變或新的第八因子抑制因子。",
+"refs": [
+"30157389"
 ]
 }
 ]
@@ -1603,6 +1654,23 @@
 ]
 }
 ]
+},
+{
+"topic": "早產兒血氧目標",
+"items": [
+{
+"text": "SUPPORT：極早產兒血氧目標 85–89% 與 91–95% 相比，嚴重視網膜病變或死亡的合併結果沒有差異（28.3% 對 32.1%）。",
+"refs": [
+"20472937"
+]
+},
+{
+"text": "低目標組出院前死亡率較高（19.9% 對 16.2%），但存活者嚴重視網膜病變減少約一半（8.6% 對 17.9%）。",
+"refs": [
+"20472937"
+]
+}
+]
 }
 ]
 },
@@ -1830,6 +1898,23 @@
 "text": "頭 2 年每日劑量越高，成人身高越矮（每 µg/kg 約少 0.1 cm）；生長速率下降主要發生在青春期前。",
 "refs": [
 "22938716"
+]
+}
+]
+},
+{
+"topic": "學齡前反覆喘鳴",
+"items": [
+{
+"text": "有反覆嚴重下呼吸道感染病史的幼兒，在呼吸道感染初期使用 azithromycin，進展成嚴重下呼吸道感染的風險降低（HR 0.64）。",
+"refs": [
+"26575060"
+]
+},
+{
+"text": "同一試驗中抗藥菌產生與不良事件少見，但作者指出此策略對抗藥性的影響仍需更多資料。",
+"refs": [
+"26575060"
 ]
 }
 ]
@@ -2064,6 +2149,23 @@
 "text": "Valproic acid 較常造成注意力障礙（49% 對 ethosuximide 33%）；研究結論認為 ethosuximide 療效與 valproic acid 相當且注意力副作用較少。",
 "refs": [
 "20200383"
+]
+}
+]
+},
+{
+"topic": "熱性癲癇重積",
+"items": [
+{
+"text": "FEBSTAT：熱性癲癇重積後，226 名兒童中 22 名急性期海馬迴出現 T2 高訊號；追蹤 MRI 的 14 名中 10 名演變為海馬迴硬化。",
+"refs": [
+"24318290"
+]
+},
+{
+"text": "急性期 MRI 正常者，海馬迴體積仍較小且生長較慢，顯示熱性癲癇重積即使沒有影像異常也可能造成細微損傷。",
+"refs": [
+"24318290"
 ]
 }
 ]
@@ -2925,6 +3027,11 @@
 "cite": "Kuppermann N, et al. A Clinical Prediction Rule to Identify Febrile Infants 60 Days and Younger at Low Risk for Serious Bacterial Infections. JAMA Pediatr. 2019;173:342-351.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/30776077/"
 },
+"24515516": {
+"pmid": "24515516",
+"cite": "Keeney GE, et al. Dexamethasone for acute asthma exacerbations in children: a meta-analysis. Pediatrics. 2014;133:493-9.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/24515516/"
+},
 "36250645": {
 "pmid": "36250645",
 "cite": "Glaser N, et al. ISPAD clinical practice consensus guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state. Pediatr Diabetes. 2022;23:835-856.",
@@ -3005,6 +3112,11 @@
 "cite": "Abu-El-Haija M, et al. Management of Acute Pancreatitis in the Pediatric Population: A Clinical Report From the North American Society for Pediatric Gastroenterology, Hepatology and Nutrition Pancreas Committee. J Pediatr Gastroenterol Nutr. 2018;66:159-176.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/29280782/"
 },
+"32730561": {
+"pmid": "32730561",
+"cite": "Minneci PC, et al. Association of Nonoperative Management Using Antibiotic Therapy vs Laparoscopic Appendectomy With Treatment Success and Disability Days in Children With Uncomplicated Appendicitis. JAMA. 2020;324:581-593.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/32730561/"
+},
 "26465987": {
 "pmid": "26465987",
 "cite": "Hunger SP, et al. Acute Lymphoblastic Leukemia in Children. N Engl J Med. 2015;373:1541-52.",
@@ -3044,6 +3156,11 @@
 "pmid": "36322844",
 "cite": "Castellino SM, et al. Brentuximab Vedotin with Chemotherapy in Pediatric High-Risk Hodgkin's Lymphoma. N Engl J Med. 2022;387:1649-1660.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/36322844/"
+},
+"30157389": {
+"pmid": "30157389",
+"cite": "Mahlangu J, et al. Emicizumab Prophylaxis in Patients Who Have Hemophilia A without Inhibitors. N Engl J Med. 2018;379:811-822.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30157389/"
 },
 "25349312": {
 "pmid": "25349312",
@@ -3150,6 +3267,11 @@
 "cite": "Schmidt B, et al. Caffeine therapy for apnea of prematurity. N Engl J Med. 2006;354:2112-21.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/16707748/"
 },
+"20472937": {
+"pmid": "20472937",
+"cite": "SUPPORT Study Group of the Eunice Kennedy Shriver NICHD Neonatal Research Network, et al. Target ranges of oxygen saturation in extremely preterm infants. N Engl J Med. 2010;362:1959-69.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/20472937/"
+},
 "28827377": {
 "pmid": "28827377",
 "cite": "Flynn JT, et al. Clinical Practice Guideline for Screening and Management of High Blood Pressure in Children and Adolescents. Pediatrics. 2017;140.",
@@ -3209,6 +3331,11 @@
 "pmid": "22938716",
 "cite": "Kelly HW, et al. Effect of inhaled glucocorticoids in childhood on adult height. N Engl J Med. 2012;367:904-12.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/22938716/"
+},
+"26575060": {
+"pmid": "26575060",
+"cite": "Bacharier LB, et al. Early Administration of Azithromycin and Prevention of Severe Lower Respiratory Tract Illnesses in Preschool Children With a History of Such Illnesses: A Randomized Clinical Trial. JAMA. 2015;314:2034-2044.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/26575060/"
 },
 "35118829": {
 "pmid": "35118829",
@@ -3274,6 +3401,11 @@
 "pmid": "20200383",
 "cite": "Glauser TA, et al. Ethosuximide, valproic acid, and lamotrigine in childhood absence epilepsy. N Engl J Med. 2010;362:790-9.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/20200383/"
+},
+"24318290": {
+"pmid": "24318290",
+"cite": "Lewis DV, et al. Hippocampal sclerosis after febrile status epilepticus: the FEBSTAT study. Ann Neurol. 2014;75:178-85.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/24318290/"
 },
 "30584062": {
 "pmid": "30584062",
