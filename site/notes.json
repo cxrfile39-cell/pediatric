@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30（第五批）",
+"updated": "2026-12-30（第六批）",
 "basis": "ABP 各次專科 Content Outline；來源為 PubMed 收錄之指引、共識與重要試驗",
 "specialties": [
 {
@@ -608,6 +608,34 @@
 "full": true
 }
 ]
+},
+{
+"topic": "鎮靜",
+"items": [
+{
+"text": "RESTORE：急性呼吸衰竭插管兒童採護理師執行的目標導向鎮靜流程，呼吸器使用天數與常規照護相同（中位數皆 6.5 天）。",
+"refs": [
+"25602358"
+]
+},
+{
+"text": "流程組鴉片類使用天數較少、使用的鎮靜藥類別較少，插管期間較常清醒平靜；但拔管後喘鳴略多（7% 對 4%）。",
+"refs": [
+"25602358"
+]
+}
+]
+},
+{
+"topic": "心跳停止後照護",
+"items": [
+{
+"text": "THAPCA 院內心跳停止試驗：昏迷兒童治療性低溫與常溫相比，12 個月良好神經行為存活（36% 對 39%）與 1 年存活（49% 對 46%）都沒有差異，試驗因無效而提前終止。",
+"refs": [
+"28118559"
+]
+}
+]
 }
 ]
 },
@@ -944,6 +972,40 @@
 "text": "TN-10 試驗：第一型糖尿病高風險親屬接受 teplizumab，診斷的中位時間 48.4 個月，安慰劑 24.4 個月（HR 0.41）；追蹤期間發病比例 43% 對 72%。",
 "refs": [
 "31180194"
+]
+}
+]
+},
+{
+"topic": "糖尿病科技",
+"items": [
+{
+"text": "6–13 歲第一型糖尿病兒童使用閉環胰島素系統（人工胰臟）16 週，血糖 70–180 mg/dL 的時間由 53% 增加到 67%，比對照組多約每天 2.6 小時。",
+"refs": [
+"32846062"
+]
+},
+{
+"text": "閉環系統運作時間中位數 93%，兩組低血糖（<70 mg/dL）時間都很低（約 1.6–1.8%）。",
+"refs": [
+"32846062"
+]
+}
+]
+},
+{
+"topic": "青少年第二型糖尿病",
+"items": [
+{
+"text": "TODAY 試驗：10–17 歲新診斷第二型糖尿病，平均追蹤 3.9 年內 45.6% 血糖控制失敗；單用 metformin 失敗率 51.7%、合併 rosiglitazone 38.6%（較佳）、合併生活型態介入 46.6%。",
+"refs": [
+"22540912"
+]
+},
+{
+"text": "單用 metformin 約一半病人無法長期維持血糖控制，且在非西班牙裔黑人效果最差；合併 rosiglitazone 對女孩效果最好。",
+"refs": [
+"22540912"
 ]
 }
 ]
@@ -2109,6 +2171,40 @@
 ]
 }
 ]
+},
+{
+"topic": "異位性皮膚炎與金黃色葡萄球菌",
+"items": [
+{
+"text": "中重度異位性皮膚炎合併繼發感染的兒童，稀釋漂白水浴加間歇鼻內 mupirocin，1 個月與 3 個月時 EASI 下降顯著多於安慰劑。",
+"refs": [
+"19403473"
+]
+},
+{
+"text": "改善只出現在泡入漂白水浴的身體部位，頭頸部沒有改善。",
+"refs": [
+"19403473"
+]
+}
+]
+},
+{
+"topic": "頭癬",
+"items": [
+{
+"text": "Cochrane 2016：terbinafine、itraconazole、fluconazole 治療毛癬菌（Trichophyton）頭癬的效果至少與 griseofulvin 相當；T. tonsurans 感染時 terbinafine 優於 griseofulvin。",
+"refs": [
+"27169520"
+]
+},
+{
+"text": "小芽孢菌（Microsporum）頭癬則以 griseofulvin 效果較好；terbinafine 4 週與 griseofulvin 8 週的服藥遵從性沒有差異。",
+"refs": [
+"27169520"
+]
+}
+]
 }
 ]
 },
@@ -2754,6 +2850,16 @@
 "cite": "Peters MJ, et al. Conservative versus liberal oxygenation targets in critically ill children (Oxy-PICU): a UK multicentre, open, parallel-group, randomised clinical trial. Lancet. 2024;403:355-364.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/38048787/"
 },
+"25602358": {
+"pmid": "25602358",
+"cite": "Curley MA, et al. Protocolized sedation vs usual care in pediatric patients mechanically ventilated for acute respiratory failure: a randomized clinical trial. JAMA. 2015;313:379-89.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/25602358/"
+},
+"28118559": {
+"pmid": "28118559",
+"cite": "Moler FW, et al. Therapeutic Hypothermia after In-Hospital Cardiac Arrest in Children. N Engl J Med. 2017;376:318-329.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/28118559/"
+},
 "31570648": {
 "pmid": "31570648",
 "cite": "Wolraich ML, et al. Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents. Pediatrics. 2019;144.",
@@ -2853,6 +2959,16 @@
 "pmid": "31180194",
 "cite": "Herold KC, et al. An Anti-CD3 Antibody, Teplizumab, in Relatives at Risk for Type 1 Diabetes. N Engl J Med. 2019;381:603-613.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/31180194/"
+},
+"32846062": {
+"pmid": "32846062",
+"cite": "Breton MD, et al. A Randomized Trial of Closed-Loop Control in Children with Type 1 Diabetes. N Engl J Med. 2020;383:836-845.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/32846062/"
+},
+"22540912": {
+"pmid": "22540912",
+"cite": "TODAY Study Group, et al. A clinical trial to maintain glycemic control in youth with type 2 diabetes. N Engl J Med. 2012;366:2247-56.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/22540912/"
 },
 "29470322": {
 "pmid": "29470322",
@@ -3188,6 +3304,16 @@
 "pmid": "31703821",
 "cite": "Menter A, et al. Joint American Academy of Dermatology-National Psoriasis Foundation guidelines of care for the management and treatment of psoriasis in pediatric patients. J Am Acad Dermatol. 2020;82:161-201.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/31703821/"
+},
+"19403473": {
+"pmid": "19403473",
+"cite": "Huang JT, et al. Treatment of Staphylococcus aureus colonization in atopic dermatitis decreases disease severity. Pediatrics. 2009;123:e808-14.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/19403473/"
+},
+"27169520": {
+"pmid": "27169520",
+"cite": "Chen X, et al. Systemic antifungal therapy for tinea capitis in children. Cochrane Database Syst Rev. 2016;2016:CD004685.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/27169520/"
 },
 "34211152": {
 "pmid": "34211152",
