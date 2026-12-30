@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30（第十二批）",
+"updated": "2026-12-30（第十三批）",
 "basis": "ABP 各次專科 Content Outline；來源為 PubMed 收錄之指引、共識與重要試驗",
 "specialties": [
 {
@@ -144,6 +144,40 @@
 "text": "收案時 29% 有臨床顯著自殺意念，四組都改善，合併治療降幅最大；439 人中 7 人（1.6%）自殺未遂，無自殺死亡。",
 "refs": [
 "15315995"
+]
+}
+]
+},
+{
+"topic": "HPV 疫苗",
+"items": [
+{
+"text": "瑞典全國登記（167 萬名 10–30 歲女性）：接種四價 HPV 疫苗者子宮頸侵襲癌累積發生率每 10 萬人 47 例，未接種 94 例；校正後發生率比 0.37。",
+"refs": [
+"32997908"
+]
+},
+{
+"text": "17 歲前接種者校正發生率比 0.12，17–30 歲接種者 0.47，越早接種保護越明顯。",
+"refs": [
+"32997908"
+]
+}
+]
+},
+{
+"topic": "神經性厭食症",
+"items": [
+{
+"text": "12–18 歲神經性厭食症，家庭治療（FBT）與青少年個別治療在治療結束時完全緩解率相近。",
+"refs": [
+"20921118"
+]
+},
+{
+"text": "追蹤 6 個月與 12 個月時，FBT 的完全緩解率顯著較高。",
+"refs": [
+"20921118"
 ]
 }
 ]
@@ -292,6 +326,40 @@
 "text": "貼片組嚴重不良事件 8.6%（安慰劑 2.5%），過敏性休克 7.8%（3.4%）；與治療相關的過敏性休克 1.6%。",
 "refs": [
 "37163622"
+]
+}
+]
+},
+{
+"topic": "嗜酸性食道炎",
+"items": [
+{
+"text": "12 歲以上嗜酸性食道炎，dupilumab 300 mg 每週皮下注射 24 週，組織學緩解約 60%，安慰劑 5–6%。",
+"refs": [
+"36546624"
+]
+},
+{
+"text": "每週給藥可改善吞嚥困難症狀分數；每 2 週給藥組織學緩解相近，但症狀未改善。",
+"refs": [
+"36546624"
+]
+}
+]
+},
+{
+"topic": "蛋過敏口服免疫治療",
+"items": [
+{
+"text": "5–11 歲蛋過敏兒童口服免疫治療 22 個月後 75% 達到減敏（安慰劑 10 個月時 0%）。",
+"refs": [
+"22808958"
+]
+},
+{
+"text": "停藥後再挑戰，24 個月時 28% 達到持續無反應，這些孩子到 30、36 個月都能正常吃蛋。",
+"refs": [
+"22808958"
 ]
 }
 ]
@@ -444,6 +512,40 @@
 ]
 }
 ]
+},
+{
+"topic": "馬凡症候群",
+"items": [
+{
+"text": "6 個月–25 歲、主動脈根部 z 值 >3 的馬凡症候群，losartan 與 atenolol 3 年內主動脈根部擴張速率沒有顯著差異，兩組 z 值都下降。",
+"refs": [
+"25405392"
+]
+},
+{
+"text": "兩組 3 年內主動脈根部手術、剝離、死亡的比例也沒有差異。",
+"refs": [
+"25405392"
+]
+}
+]
+},
+{
+"topic": "單心室 Norwood 手術",
+"items": [
+{
+"text": "SVR 試驗：Norwood 手術使用右心室–肺動脈分流（RVPA），12 個月無移植存活 74%，改良 BT 分流 64%。",
+"refs": [
+"20505177"
+]
+},
+{
+"text": "RVPA 分流的非預期介入與併發症較多；12 個月之後兩組無移植存活沒有顯著差異。",
+"refs": [
+"20505177"
+]
+}
+]
 }
 ]
 },
@@ -591,6 +693,34 @@
 "text": "驗證研究中此規則敏感度 0.96、特異度 0.46、陰性預測值 0.93，屬於篩檢工具。",
 "refs": [
 "25404722"
+]
+}
+]
+},
+{
+"topic": "骨折型態與虐待",
+"items": [
+{
+"text": "系統性回顧：排除重大外傷後，肋骨骨折是虐待機率最高的骨折（0.71）；肱骨骨折約 0.48–0.54，股骨 0.28–0.43，顱骨 0.30。",
+"refs": [
+"18832412"
+]
+},
+{
+"text": "虐待造成的骨折多見於 3 歲以下，多發性骨折較常見；肱骨髁上骨折較不像虐待，股骨骨折需考慮孩子的發展階段。",
+"refs": [
+"18832412"
+]
+}
+]
+},
+{
+"topic": "虐待性腦傷的臨床特徵",
+"items": [
+{
+"text": "系統性回顧（14 篇、1655 名兒童）：有顱內傷害的兒童，呼吸暫停（PPV 93%）與視網膜出血（PPV 71%）最能預測虐待性腦傷；癲癇與長骨骨折沒有鑑別力。",
+"refs": [
+"19531526"
 ]
 }
 ]
@@ -755,6 +885,40 @@
 ]
 }
 ]
+},
+{
+"topic": "兒童急性肺損傷俯臥",
+"items": [
+{
+"text": "7 家 PICU、102 名急性肺損傷兒童，俯臥與仰臥相比無呼吸器天數沒有差異（15.6 對 15.8 天），試驗因無效提前終止。",
+"refs": [
+"16014597"
+]
+},
+{
+"text": "死亡率、肺損傷恢復時間、無器官衰竭天數與出院時認知功能也都沒有差異。",
+"refs": [
+"16014597"
+]
+}
+]
+},
+{
+"topic": "DKA 腦水腫",
+"items": [
+{
+"text": "DKA 兒童腦水腫的危險因子：初始 PaCO2 較低、BUN 較高；治療因素中只有使用 bicarbonate 與腦水腫相關（RR 4.2）。",
+"refs": [
+"11172153"
+]
+},
+{
+"text": "此研究為多中心病例對照：61 名發生腦水腫的 DKA 兒童，與隨機選取及配對的無腦水腫 DKA 兒童比較，兩種對照組結果一致。",
+"refs": [
+"11172153"
+]
+}
+]
 }
 ]
 },
@@ -897,6 +1061,40 @@
 "text": "PACT 組家長對孩子的同步回應、孩子主動與家長互動有明顯改善；作者認為不能推薦用來減輕症狀，但對親子社交溝通有好處。",
 "refs": [
 "20494434"
+]
+}
+]
+},
+{
+"topic": "自閉症篩檢",
+"items": [
+{
+"text": "M-CHAT-R/F（18 與 24 個月健兒門診篩檢 16,071 名幼兒）：初篩 ≥3 分且追問後 ≥2 分者，47.5% 確診自閉症類群障礙，94.6% 有任何發展遲緩或疑慮。",
+"refs": [
+"24366990"
+]
+},
+{
+"text": "使用兩階段篩檢的兒童，診斷年齡比美國全國中位數早約 2 年。",
+"refs": [
+"24366990"
+]
+}
+]
+},
+{
+"topic": "學齡前 ADHD",
+"items": [
+{
+"text": "PATS：3–5.5 歲 ADHD，速效 methylphenidate 2.5、5、7.5 mg 每天 3 次都比安慰劑減少症狀；平均最佳劑量 14.2 mg/天（0.7 mg/kg/天）。",
+"refs": [
+"17023867"
+]
+},
+{
+"text": "學齡前兒童的效果量（0.4–0.8）小於學齡兒童，以最佳劑量治療也只有 21% 達到緩解。",
+"refs": [
+"17023867"
 ]
 }
 ]
@@ -1045,6 +1243,45 @@
 "text": "單用 epinephrine（23.7%）或單用 dexamethasone（25.6%）與安慰劑相比都沒有減少住院；沒有嚴重不良事件。",
 "refs": [
 "19439742"
+]
+}
+]
+},
+{
+"topic": "輕度腸胃炎補液",
+"items": [
+{
+"text": "6–60 個月輕度腸胃炎、輕微脫水，稀釋蘋果汁後改喝孩子喜歡的飲料，治療失敗 16.7%，電解質液 25.0%。",
+"refs": [
+"27131100"
+]
+},
+{
+"text": "蘋果汁／偏好飲料組靜脈補液較少（2.5% 對 9.0%），住院率與腹瀉嘔吐次數沒有差異。",
+"refs": [
+"27131100"
+]
+}
+]
+},
+{
+"topic": "癲癇重積第二線用藥",
+"items": [
+{
+"text": "ConSEPT：苯二氮平類無效的兒童癲癇重積，levetiracetam 與 phenytoin 輸注後 5 分鐘停止發作分別為 50% 與 60%，差異不顯著，levetiracetam 並未較優。",
+"refs": [
+"31005386"
+]
+}
+]
+},
+{
+"topic": "頸椎外傷影像",
+"items": [
+{
+"text": "PECARN 頸椎規則（22,430 名鈍傷兒童）：意識改變（GCS 3–8）、呼吸道／呼吸／循環異常或局部神經缺損屬高風險，這些兒童頸椎損傷率 12.7%。",
+"refs": [
+"38843852"
 ]
 }
 ]
@@ -1213,6 +1450,34 @@
 ]
 }
 ]
+},
+{
+"topic": "連續血糖監測",
+"items": [
+{
+"text": "14–24 歲第一型糖尿病、HbA1c 7.5–10.9%，使用 CGM 26 週 HbA1c 從 8.9% 降到 8.5%，傳統指尖血糖組維持 8.9%（差 −0.37%）。",
+"refs": [
+"32543683"
+]
+},
+{
+"text": "CGM 組在第 6 個月有 68% 每週至少使用 5 天。",
+"refs": [
+"32543683"
+]
+}
+]
+},
+{
+"topic": "幼兒閉環系統",
+"items": [
+{
+"text": "1–7 歲第一型糖尿病交叉試驗，閉環系統使血糖在目標範圍的時間增加 8.7 個百分點，HbA1c 降低 0.4%，低血糖時間沒有增加。",
+"refs": [
+"35045227"
+]
+}
+]
 }
 ]
 },
@@ -1364,6 +1629,40 @@
 ]
 }
 ]
+},
+{
+"topic": "乳糜瀉免切片診斷",
+"items": [
+{
+"text": "21 國 707 名兒童的前瞻研究：TGA-IgA ≥10 倍正常上限、EMA 陽性加上任何症狀，診斷乳糜瀉的 PPV 達 99.75%。",
+"refs": [
+"28624578"
+]
+},
+{
+"text": "加做 HLA 檢測沒有提高準確度；抗體較低時各實驗室結果差異大。",
+"refs": [
+"28624578"
+]
+}
+]
+},
+{
+"topic": "嬰兒胃食道逆流",
+"items": [
+{
+"text": "1–12 個月疑似 GERD 症狀的嬰兒，lansoprazole 4 週與安慰劑的有效率相同（都是 54%）。",
+"refs": [
+"19054529"
+]
+},
+{
+"text": "Lansoprazole 組嚴重不良事件（特別是下呼吸道感染）較多（10 對 2 例）。",
+"refs": [
+"19054529"
+]
+}
+]
 }
 ]
 },
@@ -1507,13 +1806,46 @@
 "text": "TWiTCH：TCD 流速異常（≥200 cm/s）、已輸血至少 1 年且無嚴重血管病變的 4–16 歲鐮刀型貧血兒童，改用 hydroxyurea 維持的 TCD 流速不劣於持續每月輸血。",
 "refs": [
 "26670617"
-],
-"full": true
+]
 },
 {
 "text": "24 個月內兩組都沒有中風，各有 3 次暫時性腦缺血；MRI 兩組都沒有新的腦梗塞。",
 "refs": [
 "26670617"
+]
+}
+]
+},
+{
+"topic": "兒童 ITP",
+"items": [
+{
+"text": "TIKI：新診斷 ITP、血小板 ≤20×10⁹/L 且輕中度出血的兒童，單次 IVIG 與觀察相比，慢性 ITP 比例 18.6% 對 28.9%，差異不顯著。",
+"refs": [
+"29945954"
+]
+},
+{
+"text": "IVIG 組前 3 個月完全反應率較高；4–5 級出血觀察組 9%、IVIG 組 1%。",
+"refs": [
+"29945954"
+]
+}
+]
+},
+{
+"topic": "高風險神經母細胞瘤",
+"items": [
+{
+"text": "誘導與幹細胞移植有反應的高風險神經母細胞瘤，isotretinoin 加抗 GD2 抗體（ch14.18）＋GM-CSF＋IL-2，2 年無事件存活 66%，單用 isotretinoin 46%。",
+"refs": [
+"20879881"
+]
+},
+{
+"text": "免疫治療毒性高：3–5 級疼痛 52%、微血管滲漏 23%、過敏反應 25%。",
+"refs": [
+"20879881"
 ]
 }
 ]
@@ -1666,6 +1998,40 @@
 "text": "兩組不良事件沒有顯著差異；作者結論是 90% 目標與 94% 一樣安全有效。",
 "refs": [
 "26382998"
+]
+}
+]
+},
+{
+"topic": "維持輸液鈉濃度",
+"items": [
+{
+"text": "住院兒童維持輸液 ≥6 小時，鈉 140 mmol/L（等張）比 77 mmol/L 低血鈉較少（4% 對 11%），不良事件沒有增加。",
+"refs": [
+"25472864"
+]
+},
+{
+"text": "作者結論：兒童維持輸液應使用等張液。",
+"refs": [
+"25472864"
+]
+}
+]
+},
+{
+"topic": "發燒泌尿道感染口服治療",
+"items": [
+{
+"text": "1–24 個月發燒泌尿道感染，口服 cefixime 與先靜脈治療相比，退燒時間（25 對 24 小時）、再感染與 6 個月腎疤痕都相近。",
+"refs": [
+"10390264"
+]
+},
+{
+"text": "口服治療費用不到靜脈治療的一半（1473 對 3577 美元）。",
+"refs": [
+"10390264"
 ]
 }
 ]
@@ -1825,6 +2191,34 @@
 ]
 }
 ]
+},
+{
+"topic": "化膿性關節炎療程",
+"items": [
+{
+"text": "芬蘭 RCT（3 個月–15 歲、培養陽性的化膿性關節炎）：抗生素 10 天（前 2–4 天靜脈）與 30 天療效相同，所有病人都痊癒無後遺症。",
+"refs": [
+"19323633"
+]
+},
+{
+"text": "作者建議：若臨床反應良好且 CRP 很快恢復正常，高劑量吸收良好的抗生素不到 2 週、只做一次關節抽吸即可。",
+"refs": [
+"19323633"
+]
+}
+]
+},
+{
+"topic": "A 群鏈球菌咽炎",
+"items": [
+{
+"text": "3–18 歲 GAS 咽炎，amoxicillin 每天一次與每天兩次（共 10 天）療效不劣，副作用相近。",
+"refs": [
+"16940830"
+]
+}
+]
 }
 ]
 },
@@ -1975,6 +2369,40 @@
 "text": "同一試驗 2 歲時無中重度神經發展障礙存活率兩組相近（36.9% 對 37.3%）；hydrocortisone 組需用藥的高血壓較多（4.3% 對 1.0%）。",
 "refs": [
 "35320643"
+]
+}
+]
+},
+{
+"topic": "早產兒輸血閾值",
+"items": [
+{
+"text": "TOP：≤1000 g、22–28 週早產兒，較高與較低血紅素輸血閾值相比，2 歲時死亡或神經發展障礙相同（50.1% 對 49.8%）。",
+"refs": [
+"33382931"
+]
+},
+{
+"text": "兩組死亡率（16.2% 對 15.0%）與神經發展障礙（39.6% 對 40.3%）都相近。",
+"refs": [
+"33382931"
+]
+}
+]
+},
+{
+"topic": "新生兒低血糖",
+"items": [
+{
+"text": "Sugar Babies：35–42 週、出生 48 小時內低血糖的高風險新生兒，40% 葡萄糖凝膠 200 mg/kg 使治療失敗減少（14% 對 24%）。",
+"refs": [
+"24075361"
+]
+},
+{
+"text": "沒有嚴重不良事件；作者建議葡萄糖凝膠作為晚期早產與足月兒低血糖的第一線處置。",
+"refs": [
+"24075361"
 ]
 }
 ]
@@ -2134,6 +2562,34 @@
 ]
 }
 ]
+},
+{
+"topic": "腎病症候群首次發作",
+"items": [
+{
+"text": "PREDNOS：1–14 歲首次類固醇敏感腎病症候群，prednisolone 16 週延長療程與標準 8 週相比，首次復發時間沒有差異。",
+"refs": [
+"31335316"
+]
+},
+{
+"text": "頻繁復發（53% 對 50%）、類固醇依賴與需其他免疫抑制劑的比例也都相同。",
+"refs": [
+"31335316"
+]
+}
+]
+},
+{
+"topic": "非典型 HUS",
+"items": [
+{
+"text": "22 名 5 個月–17 歲非典型 HUS 兒童接受 eculizumab，26 週時 14 名完全 TMA 反應；11 名需透析者中 9 名停止透析。",
+"refs": [
+"26880462"
+]
+}
+]
 }
 ]
 },
@@ -2273,6 +2729,40 @@
 "text": "幾乎所有兒童（161/165）對三種升階方式反應不同，不少人的最佳反應是加倍 ICS 或 LTRA，需定期監測並個別調整。",
 "refs": [
 "20197425"
+]
+}
+]
+},
+{
+"topic": "囊性纖維化 CFTR 調節劑",
+"items": [
+{
+"text": "12 歲以上帶 G551D 突變的囊性纖維化，ivacaftor 使 FEV1 預測值增加 10.6 個百分點，肺部急性惡化減少 55%。",
+"refs": [
+"22047557"
+]
+},
+{
+"text": "48 週時體重多增加 2.7 kg，汗液氯離子下降 48.1 mmol/L。",
+"refs": [
+"22047557"
+]
+}
+]
+},
+{
+"topic": "氣喘與維生素 D",
+"items": [
+{
+"text": "VDKA：6–16 歲持續性氣喘、維生素 D 偏低的兒童補充維生素 D3，沒有延後嚴重氣喘發作的時間。",
+"refs": [
+"32840597"
+]
+},
+{
+"text": "補充維生素 D3 也沒有減少病毒誘發的嚴重發作或吸入型類固醇用量；嚴重不良事件兩組相近。",
+"refs": [
+"32840597"
 ]
 }
 ]
@@ -2428,6 +2918,34 @@
 ]
 }
 ]
+},
+{
+"topic": "全身型 JIA 抗 IL-1",
+"items": [
+{
+"text": "Canakinumab 單劑後第 15 天 JIA ACR30 反應 84%，安慰劑 10%；撤藥試驗中持續用藥者 74% 無復發，改安慰劑者 25%。",
+"refs": [
+"23252526"
+]
+},
+{
+"text": "類固醇平均劑量從 0.34 降到 0.05 mg/kg/天，33% 停用類固醇；7 人發生巨噬細胞活化症候群，感染較多。",
+"refs": [
+"23252526"
+]
+}
+]
+},
+{
+"topic": "幼年型皮肌炎",
+"items": [
+{
+"text": "PRINTO RCT：新診斷幼年型皮肌炎，prednisone 加 methotrexate 或 ciclosporin 的 6 個月改善率（72%、70%）高於單用 prednisone（51%），作者認為安全性與減少類固醇的效果以加 methotrexate 較佳。",
+"refs": [
+"26645190"
+]
+}
+]
 }
 ]
 },
@@ -2578,6 +3096,41 @@
 ]
 }
 ]
+},
+{
+"topic": "Dravet 症候群",
+"items": [
+{
+"text": "Cannabidiol 20 mg/kg/天加在原有抗癲癇藥上，Dravet 症候群每月抽搐發作中位數從 12.4 降到 5.9，安慰劑從 14.9 降到 14.1。",
+"refs": [
+"28538134"
+]
+},
+{
+"text": "發作減少 ≥50% 的比例 43% 對 27%（差異不顯著）；cannabidiol 組腹瀉、嘔吐等副作用較多。",
+"refs": [
+"28538134"
+]
+}
+]
+},
+{
+"topic": "癲癇重積第二線用藥",
+"items": [
+{
+"text": "EcLiPSE：英國 30 家急診，6 個月–18 歲癲癇重積，levetiracetam 與 phenytoin 停止發作比例 70% 對 64%，時間 35 對 45 分鐘，差異不顯著。",
+"refs": [
+"31005385"
+]
+},
+{
+"text": "兩個大型試驗（EcLiPSE、ConSEPT）都顯示 levetiracetam 作為第二線用藥並未優於 phenytoin。",
+"refs": [
+"31005385",
+"31005386"
+]
+}
+]
 }
 ]
 },
@@ -2713,6 +3266,51 @@
 "text": "小芽孢菌（Microsporum）頭癬則以 griseofulvin 效果較好；terbinafine 4 週與 griseofulvin 8 週的服藥遵從性沒有差異。",
 "refs": [
 "27169520"
+]
+}
+]
+},
+{
+"topic": "難治頭蝨",
+"items": [
+{
+"text": "局部殺蟲劑失敗的頭蝨，口服 ivermectin 400 µg/kg（第 1、8 天）第 15 天無頭蝨 95.2%，malathion 洗劑 85.0%。",
+"refs": [
+"20220184"
+]
+},
+{
+"text": "兩組不良事件頻率沒有差異。",
+"refs": [
+"20220184"
+]
+}
+]
+},
+{
+"topic": "疥瘡集體治療",
+"items": [
+{
+"text": "斐濟島嶼社區試驗：全面投予 ivermectin 12 個月後疥瘡盛行率從 32.1% 降到 1.9%（減少 94%），優於全面投予 permethrin（62%）與標準照護（49%）。",
+"refs": [
+"26650152"
+]
+},
+{
+"text": "膿痂疹盛行率也隨之下降，以 ivermectin 組降幅最大（67%）。",
+"refs": [
+"26650152"
+]
+}
+]
+},
+{
+"topic": "青少年異位性皮膚炎生物製劑",
+"items": [
+{
+"text": "ECZTRA 6：12–17 歲中重度異位性皮膚炎，tralokinumab 16 週 IGA 0/1 為 17.5–21.4%，安慰劑 4.3%；EASI-75 約 28%（安慰劑 6.4%）。",
+"refs": [
+"37074705"
 ]
 }
 ]
@@ -2868,6 +3466,40 @@
 ]
 }
 ]
+},
+{
+"topic": "SMA 口服藥",
+"items": [
+{
+"text": "FIREFISH：1–7 個月第一型 SMA 嬰兒口服 risdiplam 12 個月，29% 能不靠支撐坐 ≥5 秒（此病自然病程不會達到）。",
+"refs": [
+"34320287"
+]
+},
+{
+"text": "與歷史對照相比，無永久呼吸器存活 85% 對 42%；這是開放標籤、無同期對照的研究。",
+"refs": [
+"34320287"
+]
+}
+]
+},
+{
+"topic": "軟骨發育不全",
+"items": [
+{
+"text": "Vosoritide 每天皮下注射 52 週，軟骨發育不全兒童年生長速度比安慰劑多 1.57 cm。",
+"refs": [
+"32891212"
+]
+},
+{
+"text": "作者指出尚不清楚是否能增加成人身高，以及長期治療的風險。",
+"refs": [
+"32891212"
+]
+}
+]
 }
 ]
 },
@@ -3019,6 +3651,34 @@
 ]
 }
 ]
+},
+{
+"topic": "裘馨氏肌肉失養症新類固醇",
+"items": [
+{
+"text": "4–7 歲 DMD 男童，vamorolone 6 mg/kg/天 24 週改善站起速度與 6 分鐘行走，優於安慰劑。",
+"refs": [
+"36036925"
+]
+},
+{
+"text": "Prednisone 組身高百分位下降、骨轉換指標降低，vamorolone 組則沒有。",
+"refs": [
+"36036925"
+]
+}
+]
+},
+{
+"topic": "下肢痙攣肉毒桿菌素",
+"items": [
+{
+"text": "Cochrane 2019（31 篇 RCT）：腦性麻痺下肢注射 A 型肉毒桿菌素，步態、踝關節活動度與痙攣有改善（中度證據），但對功能的改善有限。",
+"refs": [
+"31591703"
+]
+}
+]
 }
 ]
 },
@@ -3155,6 +3815,40 @@
 "text": "手術組在行為問題、嗜睡、症狀與生活品質改善較多，血壓百分位下降也較多。",
 "refs": [
 "38051326"
+]
+}
+]
+},
+{
+"topic": "嬰兒睡眠行為介入",
+"items": [
+{
+"text": "6–12 個月嚴重睡眠問題的嬰兒，行為介入 2 個月時睡眠問題解決較多（53/76 對 36/76），4 個月時兩組相近。",
+"refs": [
+"11991909"
+]
+},
+{
+"text": "憂鬱分數 ≥10 的母親，介入組 2 個月與 4 個月的憂鬱分數下降都較多。",
+"refs": [
+"11991909"
+]
+}
+]
+},
+{
+"topic": "兒童猝睡症",
+"items": [
+{
+"text": "7–16 歲合併猝倒的猝睡症，sodium oxybate 隨機撤藥：改安慰劑者每週猝倒增加中位 12.7 次，持續用藥者 0.3 次。",
+"refs": [
+"30169321"
+]
+},
+{
+"text": "常見副作用為遺尿等，試驗因療效明確提前停止安慰劑組。",
+"refs": [
+"30169321"
 ]
 }
 ]
@@ -3295,6 +3989,51 @@
 ]
 }
 ]
+},
+{
+"topic": "臨終高強度醫療",
+"items": [
+{
+"text": "加拿大安大略 815 名癌症死亡兒童：40.6% 臨終時接受高強度醫療，血液腫瘤風險最高（OR 2.5）。",
+"refs": [
+"28056201"
+]
+},
+{
+"text": "儘管緩和照護可近性增加，2004 年後加護病房、呼吸器等醫療強度反而上升。",
+"refs": [
+"28056201"
+]
+}
+]
+},
+{
+"topic": "傳承介入",
+"items": [
+{
+"text": "7–17 歲復發／難治癌症兒童的網路傳承介入（數位故事板）RCT，生活品質改善未達統計顯著，僅程序焦慮與外觀感受有小效果。",
+"refs": [
+"32996842"
+]
+},
+{
+"text": "150 對親子隨機分組，97 對納入分析。",
+"refs": [
+"32996842"
+]
+}
+]
+},
+{
+"topic": "新生兒緩和照護",
+"items": [
+{
+"text": "系統性回顧：新生兒緩和照護研究僅 8 篇、結果定義不一無法統合；專業緩和照護可能對家庭支持、溝通、症狀處理與哀傷照護有幫助。",
+"refs": [
+"32330969"
+]
+}
+]
 }
 ]
 }
@@ -3345,6 +4084,16 @@
 "cite": "March J, et al. Fluoxetine, cognitive-behavioral therapy, and their combination for adolescents with depression: Treatment for Adolescents With Depression Study (TADS) randomized controlled trial. JAMA. 2004;292:807-20.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/15315995/"
 },
+"32997908": {
+"pmid": "32997908",
+"cite": "Lei J, et al. HPV Vaccination and the Risk of Invasive Cervical Cancer. N Engl J Med. 2020;383:1340-1348.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/32997908/"
+},
+"20921118": {
+"pmid": "20921118",
+"cite": "Lock J, et al. Randomized clinical trial comparing family-based treatment with adolescent-focused individual therapy for adolescents with anorexia nervosa. Arch Gen Psychiatry. 2010;67:1025-32.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/20921118/"
+},
 "25705822": {
 "pmid": "25705822",
 "cite": "Du Toit G, et al. Randomized trial of peanut consumption in infants at risk for peanut allergy. N Engl J Med. 2015;372:803-13.",
@@ -3390,6 +4139,16 @@
 "cite": "Greenhawt M, et al. Phase 3 Trial of Epicutaneous Immunotherapy in Toddlers with Peanut Allergy. N Engl J Med. 2023;388:1755-1766.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/37163622/"
 },
+"36546624": {
+"pmid": "36546624",
+"cite": "Dellon ES, et al. Dupilumab in Adults and Adolescents with Eosinophilic Esophagitis. N Engl J Med. 2022;387:2317-2330.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/36546624/"
+},
+"22808958": {
+"pmid": "22808958",
+"cite": "Burks AW, et al. Oral immunotherapy for treatment of egg allergy in children. N Engl J Med. 2012;367:233-43.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/22808958/"
+},
 "28356445": {
 "pmid": "28356445",
 "cite": "McCrindle BW, et al. Diagnosis, Treatment, and Long-Term Management of Kawasaki Disease: A Scientific Statement for Health Professionals From the American Heart Association. Circulation. 2017;135:e927-e999.",
@@ -3430,6 +4189,16 @@
 "cite": "Wiegman A, et al. Familial hypercholesterolaemia in children and adolescents: gaining decades of life by optimizing detection and treatment. Eur Heart J. 2015;36:2425-37.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/26009596/"
 },
+"25405392": {
+"pmid": "25405392",
+"cite": "Lacro RV, et al. Atenolol versus losartan in children and young adults with Marfan's syndrome. N Engl J Med. 2014;371:2061-71.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/25405392/"
+},
+"20505177": {
+"pmid": "20505177",
+"cite": "Ohye RG, et al. Comparison of shunt types in the Norwood procedure for single-ventricle lesions. N Engl J Med. 2010;362:1980-92.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/20505177/"
+},
 "25917988": {
 "pmid": "25917988",
 "cite": "Christian CW, et al. The evaluation of suspected child physical abuse. Pediatrics. 2015;135:e1337-54.",
@@ -3469,6 +4238,16 @@
 "pmid": "25404722",
 "cite": "Hymel KP, et al. Validation of a clinical prediction rule for pediatric abusive head trauma. Pediatrics. 2014;134:e1537-44.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/25404722/"
+},
+"18832412": {
+"pmid": "18832412",
+"cite": "Kemp AM, et al. Patterns of skeletal fractures in child abuse: systematic review. BMJ. 2008;337:a1518.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/18832412/"
+},
+"19531526": {
+"pmid": "19531526",
+"cite": "Maguire S, et al. Which clinical features distinguish inflicted from non-inflicted brain injury? A systematic review. Arch Dis Child. 2009;94:860-7.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/19531526/"
 },
 "38245889": {
 "pmid": "38245889",
@@ -3525,6 +4304,16 @@
 "cite": "Macrae D, et al. A randomized trial of hyperglycemic control in pediatric intensive care. N Engl J Med. 2014;370:107-18.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/24401049/"
 },
+"16014597": {
+"pmid": "16014597",
+"cite": "Curley MA, et al. Effect of prone positioning on clinical outcomes in children with acute lung injury: a randomized controlled trial. JAMA. 2005;294:229-37.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/16014597/"
+},
+"11172153": {
+"pmid": "11172153",
+"cite": "Glaser N, et al. Risk factors for cerebral edema in children with diabetic ketoacidosis. The Pediatric Emergency Medicine Collaborative Research Committee of the American Academy of Pediatrics. N Engl J Med. 2001;344:264-9.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/11172153/"
+},
 "31570648": {
 "pmid": "31570648",
 "cite": "Wolraich ML, et al. Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents. Pediatrics. 2019;144.",
@@ -3564,6 +4353,16 @@
 "pmid": "20494434",
 "cite": "Green J, et al. Parent-mediated communication-focused treatment in children with autism (PACT): a randomised controlled trial. Lancet. 2010;375:2152-60.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/20494434/"
+},
+"24366990": {
+"pmid": "24366990",
+"cite": "Robins DL, et al. Validation of the modified checklist for Autism in toddlers, revised with follow-up (M-CHAT-R/F). Pediatrics. 2014;133:37-45.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/24366990/"
+},
+"17023867": {
+"pmid": "17023867",
+"cite": "Greenhill L, et al. Efficacy and safety of immediate-release methylphenidate treatment for preschoolers with ADHD. J Am Acad Child Adolesc Psychiatry. 2006;45:1284-1293.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/17023867/"
 },
 "19758692": {
 "pmid": "19758692",
@@ -3609,6 +4408,21 @@
 "pmid": "19439742",
 "cite": "Plint AC, et al. Epinephrine and dexamethasone in children with bronchiolitis. N Engl J Med. 2009;360:2079-89.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/19439742/"
+},
+"27131100": {
+"pmid": "27131100",
+"cite": "Freedman SB, et al. Effect of Dilute Apple Juice and Preferred Fluids vs Electrolyte Maintenance Solution on Treatment Failure Among Children With Mild Gastroenteritis: A Randomized Clinical Trial. JAMA. 2016;315:1966-74.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/27131100/"
+},
+"31005386": {
+"pmid": "31005386",
+"cite": "Dalziel SR, et al. Levetiracetam versus phenytoin for second-line treatment of convulsive status epilepticus in children (ConSEPT): an open-label, multicentre, randomised controlled trial. Lancet. 2019;393:2135-2145.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/31005386/"
+},
+"38843852": {
+"pmid": "38843852",
+"cite": "Leonard JC, et al. PECARN prediction rule for cervical spine imaging of children presenting to the emergency department with blunt trauma: a multicentre prospective observational study. Lancet Child Adolesc Health. 2024;8:482-490.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/38843852/"
 },
 "36250645": {
 "pmid": "36250645",
@@ -3660,6 +4474,16 @@
 "cite": "Weghuber D, et al. Once-Weekly Semaglutide in Adolescents with Obesity. N Engl J Med. 2022;387:2245-2257.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/36322838/"
 },
+"32543683": {
+"pmid": "32543683",
+"cite": "Laffel LM, et al. Effect of Continuous Glucose Monitoring on Glycemic Control in Adolescents and Young Adults With Type 1 Diabetes: A Randomized Clinical Trial. JAMA. 2020;323:2388-2396.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/32543683/"
+},
+"35045227": {
+"pmid": "35045227",
+"cite": "Ware J, et al. Randomized Trial of Closed-Loop Control in Very Young Children with Type 1 Diabetes. N Engl J Med. 2022;386:209-219.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/35045227/"
+},
 "29470322": {
 "pmid": "29470322",
 "cite": "Rosen R, et al. Pediatric Gastroesophageal Reflux Clinical Practice Guidelines: Joint Recommendations of the North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition and the European Society for Pediatric Gastroenterology, Hepatology, and Nutrition. J Pediatr Gastroenterol Nutr. 2018;66:516-554.",
@@ -3704,6 +4528,16 @@
 "pmid": "24162032",
 "cite": "Walters TD, et al. Increased effectiveness of early therapy with anti-tumor necrosis factor-α vs an immunomodulator in children with Crohn's disease. Gastroenterology. 2014;146:383-91.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/24162032/"
+},
+"28624578": {
+"pmid": "28624578",
+"cite": "Werkstetter KJ, et al. Accuracy in Diagnosis of Celiac Disease Without Biopsies in Clinical Practice. Gastroenterology. 2017;153:924-935.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/28624578/"
+},
+"19054529": {
+"pmid": "19054529",
+"cite": "Orenstein SR, et al. Multicenter, double-blind, randomized, placebo-controlled trial assessing the efficacy and safety of proton pump inhibitor lansoprazole in infants with symptoms of gastroesophageal reflux disease. J Pediatr. 2009;154:514-520.e4.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/19054529/"
 },
 "26465987": {
 "pmid": "26465987",
@@ -3755,6 +4589,16 @@
 "cite": "Ware RE, et al. Hydroxycarbamide versus chronic transfusion for maintenance of transcranial doppler flow velocities in children with sickle cell anaemia-TCD With Transfusions Changing to Hydroxyurea (TWiTCH): a multicentre, open-label, phase 3, non-inferiority trial. Lancet. 2016;387:661-670.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/26670617/"
 },
+"29945954": {
+"pmid": "29945954",
+"cite": "Heitink-Pollé KMJ, et al. Intravenous immunoglobulin vs observation in childhood immune thrombocytopenia: a randomized controlled trial. Blood. 2018;132:883-891.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/29945954/"
+},
+"20879881": {
+"pmid": "20879881",
+"cite": "Yu AL, et al. Anti-GD2 antibody with GM-CSF, interleukin-2, and isotretinoin for neuroblastoma. N Engl J Med. 2010;363:1324-34.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/20879881/"
+},
 "25349312": {
 "pmid": "25349312",
 "cite": "Ralston SL, et al. Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis. Pediatrics. 2014;134:e1474-502.",
@@ -3799,6 +4643,16 @@
 "pmid": "26382998",
 "cite": "Cunningham S, et al. Oxygen saturation targets in infants with bronchiolitis (BIDS): a double-blind, randomised, equivalence trial. Lancet. 2015;386:1041-8.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/26382998/"
+},
+"25472864": {
+"pmid": "25472864",
+"cite": "McNab S, et al. 140 mmol/L of sodium versus 77 mmol/L of sodium in maintenance intravenous fluid therapy for children in hospital (PIMS): a randomised controlled double-blind trial. Lancet. 2015;385:1190-7.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/25472864/"
+},
+"10390264": {
+"pmid": "10390264",
+"cite": "Hoberman A, et al. Oral versus initial intravenous therapy for urinary tract infections in young febrile children. Pediatrics. 1999;104:79-86.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/10390264/"
 },
 "34281996": {
 "pmid": "34281996",
@@ -3845,6 +4699,16 @@
 "cite": "Hoberman A, et al. Shortened Antimicrobial Treatment for Acute Otitis Media in Young Children. N Engl J Med. 2016;375:2446-2456.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/28002709/"
 },
+"19323633": {
+"pmid": "19323633",
+"cite": "Peltola H, et al. Prospective, randomized trial of 10 days versus 30 days of antimicrobial treatment, including a short-term course of parenteral therapy, for childhood septic arthritis. Clin Infect Dis. 2009;48:1201-10.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/19323633/"
+},
+"16940830": {
+"pmid": "16940830",
+"cite": "Clegg HW, et al. Treatment of streptococcal pharyngitis with once-daily compared with twice-daily amoxicillin: a noninferiority trial. Pediatr Infect Dis J. 2006;25:761-7.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/16940830/"
+},
 "35927462": {
 "pmid": "35927462",
 "cite": "Kemper AR, et al. Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation. Pediatrics. 2022;150.",
@@ -3890,6 +4754,16 @@
 "cite": "Watterberg KL, et al. Hydrocortisone to Improve Survival without Bronchopulmonary Dysplasia. N Engl J Med. 2022;386:1121-1131.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/35320643/"
 },
+"33382931": {
+"pmid": "33382931",
+"cite": "Kirpalani H, et al. Higher or Lower Hemoglobin Transfusion Thresholds for Preterm Infants. N Engl J Med. 2020;383:2639-2651.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/33382931/"
+},
+"24075361": {
+"pmid": "24075361",
+"cite": "Harris DL, et al. Dextrose gel for neonatal hypoglycaemia (the Sugar Babies Study): a randomised, double-blind, placebo-controlled trial. Lancet. 2013;382:2077-83.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/24075361/"
+},
 "28827377": {
 "pmid": "28827377",
 "cite": "Flynn JT, et al. Clinical Practice Guideline for Screening and Management of High Blood Pressure in Children and Adolescents. Pediatrics. 2017;140.",
@@ -3929,6 +4803,16 @@
 "pmid": "24965823",
 "cite": "Iijima K, et al. Rituximab for childhood-onset, complicated, frequently relapsing nephrotic syndrome or steroid-dependent nephrotic syndrome: a multicentre, double-blind, randomised, placebo-controlled trial. Lancet. 2014;384:1273-81.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/24965823/"
+},
+"31335316": {
+"pmid": "31335316",
+"cite": "Webb NJA, et al. Long term tapering versus standard prednisolone treatment for first episode of childhood nephrotic syndrome: phase III randomised controlled trial and economic evaluation. BMJ. 2019;365:l1800.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/31335316/"
+},
+"26880462": {
+"pmid": "26880462",
+"cite": "Greenbaum LA, et al. Eculizumab is a safe and effective treatment in pediatric patients with atypical hemolytic uremic syndrome. Kidney Int. 2016;89:701-11.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/26880462/"
 },
 "33280709": {
 "pmid": "33280709",
@@ -3970,6 +4854,16 @@
 "cite": "Lemanske RF, et al. Step-up therapy for children with uncontrolled asthma receiving inhaled corticosteroids. N Engl J Med. 2010;362:975-85.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/20197425/"
 },
+"22047557": {
+"pmid": "22047557",
+"cite": "Ramsey BW, et al. A CFTR potentiator in patients with cystic fibrosis and the G551D mutation. N Engl J Med. 2011;365:1663-72.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/22047557/"
+},
+"32840597": {
+"pmid": "32840597",
+"cite": "Forno E, et al. Effect of Vitamin D3 Supplementation on Severe Asthma Exacerbations in Children With Asthma and Low Vitamin D Levels: The VDKA Randomized Clinical Trial. JAMA. 2020;324:752-760.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/32840597/"
+},
 "35118829": {
 "pmid": "35118829",
 "cite": "Henderson LA, et al. American College of Rheumatology Clinical Guidance for Multisystem Inflammatory Syndrome in Children Associated With SARS-CoV-2 and Hyperinflammation in Pediatric COVID-19: Version 3. Arthritis Rheumatol. 2022;74:e1-e20.",
@@ -4009,6 +4903,16 @@
 "pmid": "22405251",
 "cite": "Kobayashi T, et al. Efficacy of immunoglobulin plus prednisolone for prevention of coronary artery abnormalities in severe Kawasaki disease (RAISE study): a randomised, open-label, blinded-endpoints trial. Lancet. 2012;379:1613-20.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/22405251/"
+},
+"23252526": {
+"pmid": "23252526",
+"cite": "Ruperto N, et al. Two randomized trials of canakinumab in systemic juvenile idiopathic arthritis. N Engl J Med. 2012;367:2396-406.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/23252526/"
+},
+"26645190": {
+"pmid": "26645190",
+"cite": "Ruperto N, et al. Prednisone versus prednisone plus ciclosporin versus prednisone plus methotrexate in new-onset juvenile dermatomyositis: a randomised trial. Lancet. 2016;387:671-678.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/26645190/"
 },
 "21285335": {
 "pmid": "21285335",
@@ -4055,6 +4959,16 @@
 "cite": "Powers SW, et al. Trial of Amitriptyline, Topiramate, and Placebo for Pediatric Migraine. N Engl J Med. 2017;376:115-124.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/27788026/"
 },
+"28538134": {
+"pmid": "28538134",
+"cite": "Devinsky O, et al. Trial of Cannabidiol for Drug-Resistant Seizures in the Dravet Syndrome. N Engl J Med. 2017;376:2011-2020.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/28538134/"
+},
+"31005385": {
+"pmid": "31005385",
+"cite": "Lyttle MD, et al. Levetiracetam versus phenytoin for second-line treatment of paediatric convulsive status epilepticus (EcLiPSE): a multicentre, open-label, randomised trial. Lancet. 2019;393:2125-2134.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/31005385/"
+},
 "30584062": {
 "pmid": "30584062",
 "cite": "Krowchuk DP, et al. Clinical Practice Guideline for the Management of Infantile Hemangiomas. Pediatrics. 2019;143.",
@@ -4094,6 +5008,21 @@
 "pmid": "27169520",
 "cite": "Chen X, et al. Systemic antifungal therapy for tinea capitis in children. Cochrane Database Syst Rev. 2016;2016:CD004685.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/27169520/"
+},
+"20220184": {
+"pmid": "20220184",
+"cite": "Chosidow O, et al. Oral ivermectin versus malathion lotion for difficult-to-treat head lice. N Engl J Med. 2010;362:896-905.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/20220184/"
+},
+"26650152": {
+"pmid": "26650152",
+"cite": "Romani L, et al. Mass Drug Administration for Scabies Control in a Population with Endemic Disease. N Engl J Med. 2015;373:2305-13.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/26650152/"
+},
+"37074705": {
+"pmid": "37074705",
+"cite": "Paller AS, et al. Efficacy and Safety of Tralokinumab in Adolescents With Moderate to Severe Atopic Dermatitis: The Phase 3 ECZTRA 6 Randomized Clinical Trial. JAMA Dermatol. 2023;159:596-605.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/37074705/"
 },
 "34211152": {
 "pmid": "34211152",
@@ -4135,6 +5064,16 @@
 "cite": "Day JW, et al. Onasemnogene abeparvovec gene therapy for symptomatic infantile-onset spinal muscular atrophy in patients with two copies of SMN2 (STR1VE): an open-label, single-arm, multicentre, phase 3 trial. Lancet Neurol. 2021;20:284-293.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/33743238/"
 },
+"34320287": {
+"pmid": "34320287",
+"cite": "Darras BT, et al. Risdiplam-Treated Infants with Type 1 Spinal Muscular Atrophy versus Historical Controls. N Engl J Med. 2021;385:427-435.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/34320287/"
+},
+"32891212": {
+"pmid": "32891212",
+"cite": "Savarirayan R, et al. Once-daily, subcutaneous vosoritide therapy in children with achondroplasia: a randomised, double-blind, phase 3, placebo-controlled, multicentre trial. Lancet. 2020;396:684-692.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/32891212/"
+},
 "28715518": {
 "pmid": "28715518",
 "cite": "Novak I, et al. Early, Accurate Diagnosis and Early Intervention in Cerebral Palsy: Advances in Diagnosis and Treatment. JAMA Pediatr. 2017;171:897-907.",
@@ -4175,6 +5114,16 @@
 "cite": "Thomas DG, et al. Benefits of strict rest after acute concussion: a randomized controlled trial. Pediatrics. 2015;135:213-23.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/25560444/"
 },
+"36036925": {
+"pmid": "36036925",
+"cite": "Guglieri M, et al. Efficacy and Safety of Vamorolone vs Placebo and Prednisone Among Boys With Duchenne Muscular Dystrophy: A Randomized Clinical Trial. JAMA Neurol. 2022;79:1005-1014.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/36036925/"
+},
+"31591703": {
+"pmid": "31591703",
+"cite": "Blumetti FC, et al. Botulinum toxin type A in the treatment of lower limb spasticity in children with cerebral palsy. Cochrane Database Syst Rev. 2019;10:CD001408.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/31591703/"
+},
 "22926173": {
 "pmid": "22926173",
 "cite": "Marcus CL, et al. Diagnosis and management of childhood obstructive sleep apnea syndrome. Pediatrics. 2012;130:576-84.",
@@ -4210,6 +5159,16 @@
 "cite": "Redline S, et al. Adenotonsillectomy for Snoring and Mild Sleep Apnea in Children: A Randomized Clinical Trial. JAMA. 2023;330:2084-2095.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/38051326/"
 },
+"11991909": {
+"pmid": "11991909",
+"cite": "Hiscock H, et al. Randomised controlled trial of behavioural infant sleep intervention to improve infant sleep and maternal mood. BMJ. 2002;324:1062-5.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/11991909/"
+},
+"30169321": {
+"pmid": "30169321",
+"cite": "Plazzi G, et al. Treatment of paediatric narcolepsy with sodium oxybate: a double-blind, placebo-controlled, randomised-withdrawal multicentre study and open-label investigation. Lancet Child Adolesc Health. 2018;2:483-494.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/30169321/"
+},
 "28448256": {
 "pmid": "28448256",
 "cite": "SECTION ON HOSPICE AND PALLIATIVE MEDICINE AND COMMITTEE ON HOSPITAL CARE. Pediatric Palliative Care and Hospice Care Commitments, Guidelines, and Recommendations. Pediatrics. 2013;132:966-972.",
@@ -4244,6 +5203,21 @@
 "pmid": "21555495",
 "cite": "Feudtner C, et al. Pediatric palliative care patients: a prospective multicenter cohort study. Pediatrics. 2011;127:1094-101.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/21555495/"
+},
+"28056201": {
+"pmid": "28056201",
+"cite": "Kassam A, et al. Predictors of and Trends in High-Intensity End-of-Life Care Among Children With Cancer: A Population-Based Study Using Health Services Data. J Clin Oncol. 2017;35:236-242.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/28056201/"
+},
+"32996842": {
+"pmid": "32996842",
+"cite": "Akard TF, et al. Randomized Clinical Trial of a Legacy Intervention for Quality of Life in Children with Advanced Cancer. J Palliat Med. 2021;24:680-688.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/32996842/"
+},
+"32330969": {
+"pmid": "32330969",
+"cite": "Zuniga-Villanueva G, et al. Specialized Pediatric Palliative Care in Neonates with Life-Limiting Illness: A Systematic Review. Am J Perinatol. 2021;38:e318-e329.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/32330969/"
 }
 }
 }
