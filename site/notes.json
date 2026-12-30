@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30（第九批）",
+"updated": "2026-12-30（第十批）",
 "basis": "ABP 各次專科 Content Outline；來源為 PubMed 收錄之指引、共識與重要試驗",
 "specialties": [
 {
@@ -946,6 +946,23 @@
 ]
 }
 ]
+},
+{
+"topic": "細支氣管炎",
+"items": [
+{
+"text": "CanBEST：6 週–12 個月細支氣管炎嬰兒，噴霧 epinephrine＋口服 dexamethasone 7 天內住院 17.1%，安慰劑 26.4%；但經多重比較校正後不顯著（P=0.07）。",
+"refs": [
+"19439742"
+]
+},
+{
+"text": "單用 epinephrine（23.7%）或單用 dexamethasone（25.6%）與安慰劑相比都沒有減少住院；沒有嚴重不良事件。",
+"refs": [
+"19439742"
+]
+}
+]
 }
 ]
 },
@@ -1228,6 +1245,23 @@
 ]
 }
 ]
+},
+{
+"topic": "克隆氏症早期治療",
+"items": [
+{
+"text": "RISK 世代（傾向分數配對）：新診斷的發炎型克隆氏症兒童，診斷 3 個月內使用抗 TNF，1 年無類固醇、無手術緩解 85.3%，早期免疫調節劑 60.3%。",
+"refs": [
+"24162032"
+]
+},
+{
+"text": "早期免疫調節劑與未早期使用免疫治療相比緩解率沒有差異；只有早期抗 TNF 組身高 z 值較基準上升。",
+"refs": [
+"24162032"
+]
+}
+]
 }
 ]
 },
@@ -1360,6 +1394,24 @@
 "text": "與先前的第八因子預防相比，emicizumab 使年出血率再降 68%；沒有血栓、血栓性微血管病變或新的第八因子抑制因子。",
 "refs": [
 "30157389"
+]
+}
+]
+},
+{
+"topic": "鐮刀型貧血中風預防",
+"items": [
+{
+"text": "TWiTCH：TCD 流速異常（≥200 cm/s）、已輸血至少 1 年且無嚴重血管病變的 4–16 歲鐮刀型貧血兒童，改用 hydroxyurea 維持的 TCD 流速不劣於持續每月輸血。",
+"refs": [
+"26670617"
+],
+"full": true
+},
+{
+"text": "24 個月內兩組都沒有中風，各有 3 次暫時性腦缺血；MRI 兩組都沒有新的腦梗塞。",
+"refs": [
+"26670617"
 ]
 }
 ]
@@ -1773,6 +1825,23 @@
 ]
 }
 ]
+},
+{
+"topic": "支氣管肺發育不全",
+"items": [
+{
+"text": "<30 週、出生 14–28 天仍插管 ≥7 天的早產兒，hydrocortisone 10 天療程與安慰劑相比，36 週時無中重度 BPD 存活率沒有顯著提高（16.6% 對 13.2%）。",
+"refs": [
+"35320643"
+]
+},
+{
+"text": "同一試驗 2 歲時無中重度神經發展障礙存活率兩組相近（36.9% 對 37.3%）；hydrocortisone 組需用藥的高血壓較多（4.3% 對 1.0%）。",
+"refs": [
+"35320643"
+]
+}
+]
 }
 ]
 },
@@ -2034,6 +2103,23 @@
 "text": "同一試驗中抗藥菌產生與不良事件少見，但作者指出此策略對抗藥性的影響仍需更多資料。",
 "refs": [
 "26575060"
+]
+}
+]
+},
+{
+"topic": "氣喘升階治療",
+"items": [
+{
+"text": "BADGER：6–17 歲、低劑量 fluticasone 控制不佳的氣喘兒童，加 LABA 最常是最佳反應，優於加倍 ICS（相對機率 1.7）或加 LTRA（1.6）。",
+"refs": [
+"20197425"
+]
+},
+{
+"text": "幾乎所有兒童（161/165）對三種升階方式反應不同，不少人的最佳反應是加倍 ICS 或 LTRA，需定期監測並個別調整。",
+"refs": [
+"20197425"
 ]
 }
 ]
@@ -2302,6 +2388,23 @@
 "text": "急性期 MRI 正常者，海馬迴體積仍較小且生長較慢，顯示熱性癲癇重積即使沒有影像異常也可能造成細微損傷。",
 "refs": [
 "24318290"
+]
+}
+]
+},
+{
+"topic": "兒童偏頭痛預防",
+"items": [
+{
+"text": "CHAMP：8–17 歲偏頭痛，amitriptyline、topiramate 與安慰劑 24 週後頭痛天數減半的比例分別為 52%、55%、61%，無顯著差異，試驗因無效提前終止。",
+"refs": [
+"27788026"
+]
+},
+{
+"text": "藥物組副作用較多：amitriptyline 疲倦（30% 對 14%）、口乾；topiramate 感覺異常（31% 對 8%）、體重減輕。",
+"refs": [
+"27788026"
 ]
 }
 ]
@@ -2954,6 +3057,23 @@
 ]
 }
 ]
+},
+{
+"topic": "接受緩和照護的兒童",
+"items": [
+{
+"text": "6 個北美醫院緩和團隊的前瞻世代（515 人）：主要疾病為遺傳／先天（40.8%）、神經肌肉（39.2%）與癌症（19.8%）；近半數有胃造口，47.2% 有認知障礙。",
+"refs": [
+"21555495"
+]
+},
+{
+"text": "追蹤 12 個月死亡 30.3%，會診到死亡中位 107 天；與成人緩和不同，多數兒童在開始緩和照護後存活超過一年。",
+"refs": [
+"21555495"
+]
+}
+]
 }
 ]
 }
@@ -3239,6 +3359,11 @@
 "cite": "Keeney GE, et al. Dexamethasone for acute asthma exacerbations in children: a meta-analysis. Pediatrics. 2014;133:493-9.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/24515516/"
 },
+"19439742": {
+"pmid": "19439742",
+"cite": "Plint AC, et al. Epinephrine and dexamethasone in children with bronchiolitis. N Engl J Med. 2009;360:2079-89.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/19439742/"
+},
 "36250645": {
 "pmid": "36250645",
 "cite": "Glaser N, et al. ISPAD clinical practice consensus guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state. Pediatr Diabetes. 2022;23:835-856.",
@@ -3324,6 +3449,11 @@
 "cite": "Minneci PC, et al. Association of Nonoperative Management Using Antibiotic Therapy vs Laparoscopic Appendectomy With Treatment Success and Disability Days in Children With Uncomplicated Appendicitis. JAMA. 2020;324:581-593.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/32730561/"
 },
+"24162032": {
+"pmid": "24162032",
+"cite": "Walters TD, et al. Increased effectiveness of early therapy with anti-tumor necrosis factor-α vs an immunomodulator in children with Crohn's disease. Gastroenterology. 2014;146:383-91.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/24162032/"
+},
 "26465987": {
 "pmid": "26465987",
 "cite": "Hunger SP, et al. Acute Lymphoblastic Leukemia in Children. N Engl J Med. 2015;373:1541-52.",
@@ -3368,6 +3498,11 @@
 "pmid": "30157389",
 "cite": "Mahlangu J, et al. Emicizumab Prophylaxis in Patients Who Have Hemophilia A without Inhibitors. N Engl J Med. 2018;379:811-822.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/30157389/"
+},
+"26670617": {
+"pmid": "26670617",
+"cite": "Ware RE, et al. Hydroxycarbamide versus chronic transfusion for maintenance of transcranial doppler flow velocities in children with sickle cell anaemia-TCD With Transfusions Changing to Hydroxyurea (TWiTCH): a multicentre, open-label, phase 3, non-inferiority trial. Lancet. 2016;387:661-670.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/26670617/"
 },
 "25349312": {
 "pmid": "25349312",
@@ -3489,6 +3624,11 @@
 "cite": "SUPPORT Study Group of the Eunice Kennedy Shriver NICHD Neonatal Research Network, et al. Target ranges of oxygen saturation in extremely preterm infants. N Engl J Med. 2010;362:1959-69.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/20472937/"
 },
+"35320643": {
+"pmid": "35320643",
+"cite": "Watterberg KL, et al. Hydrocortisone to Improve Survival without Bronchopulmonary Dysplasia. N Engl J Med. 2022;386:1121-1131.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/35320643/"
+},
 "28827377": {
 "pmid": "28827377",
 "cite": "Flynn JT, et al. Clinical Practice Guideline for Screening and Management of High Blood Pressure in Children and Adolescents. Pediatrics. 2017;140.",
@@ -3558,6 +3698,11 @@
 "pmid": "26575060",
 "cite": "Bacharier LB, et al. Early Administration of Azithromycin and Prevention of Severe Lower Respiratory Tract Illnesses in Preschool Children With a History of Such Illnesses: A Randomized Clinical Trial. JAMA. 2015;314:2034-2044.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/26575060/"
+},
+"20197425": {
+"pmid": "20197425",
+"cite": "Lemanske RF, et al. Step-up therapy for children with uncontrolled asthma receiving inhaled corticosteroids. N Engl J Med. 2010;362:975-85.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/20197425/"
 },
 "35118829": {
 "pmid": "35118829",
@@ -3633,6 +3778,11 @@
 "pmid": "24318290",
 "cite": "Lewis DV, et al. Hippocampal sclerosis after febrile status epilepticus: the FEBSTAT study. Ann Neurol. 2014;75:178-85.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/24318290/"
+},
+"27788026": {
+"pmid": "27788026",
+"cite": "Powers SW, et al. Trial of Amitriptyline, Topiramate, and Placebo for Pediatric Migraine. N Engl J Med. 2017;376:115-124.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/27788026/"
 },
 "30584062": {
 "pmid": "30584062",
@@ -3803,6 +3953,11 @@
 "pmid": "15371575",
 "cite": "Kreicbergs U, et al. Talking about death with children who have severe malignant disease. N Engl J Med. 2004;351:1175-86.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/15371575/"
+},
+"21555495": {
+"pmid": "21555495",
+"cite": "Feudtner C, et al. Pediatric palliative care patients: a prospective multicenter cohort study. Pediatrics. 2011;127:1094-101.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/21555495/"
 }
 }
 }
