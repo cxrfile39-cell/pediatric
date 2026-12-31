@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12355B">
+<title>國際會議 | 兒科次專科最新文獻週報</title>
+<meta name="description" content="兒科與 22 個次專科的主要國際會議時間、地點與官網連結，每月自動更新。">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--c1:#12355B;--c2:#E4572E;--c1-soft:#E6EDF6;--c2-soft:#FDECE6;--ink:#1B2430;--muted:#5B6675;--line:#D6DFEA;--bg:#FBF8F4}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Huninn","Zen Maru Gothic","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--ink);line-height:1.65;
+       background:var(--bg) radial-gradient(circle,rgba(18,53,91,.07) 1.6px,transparent 1.8px) 0 0/22px 22px}
+  a{color:var(--c1)}
+  .wrap{max-width:1100px;margin:0 auto}
+  header{background:var(--c1);color:#fff;padding:26px 20px 30px;border-bottom:6px solid var(--c2)}
+  header .top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  header h1{margin:0;font-size:clamp(1.35rem,3.2vw,2rem)}
+  header h1 span{color:var(--c2);background:#fff;padding:0 .4em;border-radius:14px;display:inline-block;transform:rotate(-2deg);margin-left:.15em}
+  header p{margin:.5rem 0 0;opacity:.9;font-size:.92rem}
+  .tabs{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+  .tabs a{color:#fff;text-decoration:none;border:2px solid rgba(255,255,255,.7);border-radius:999px;padding:3px 14px;font-weight:700;font-size:.9rem}
+  .tabs a.on{background:#fff;color:var(--c1);border-color:#fff}
+  main{padding:20px 20px 40px}
+  .bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 12px;display:flex;flex-direction:column;gap:10px}
+  .search{position:relative}
+  .search input{width:100%;padding:11px 14px 11px 42px;border:2.5px solid var(--c1);border-radius:999px;font:inherit;background:#fff}
+  .search input:focus{outline:none;border-color:var(--c2);box-shadow:0 0 0 4px var(--c2-soft)}
+  .search svg{position:absolute;left:14px;top:50%;width:20px;height:20px;transform:translateY(-50%)}
+  .specsel{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--c1);font-size:.9rem}
+  .specsel select{flex:1;max-width:360px;font:inherit;font-weight:700;color:var(--c1);background:#fff;border:2px solid var(--c1);border-radius:999px;padding:6px 14px;cursor:pointer}
+  .info{font-size:.88rem;color:var(--muted);margin:4px 0 14px}
+  .info b{color:#fff;background:var(--c2);border-radius:999px;padding:0 8px}
+  .spec{background:#fff;border:2.5px solid var(--c1);border-radius:22px;padding:16px 18px;margin-bottom:18px;box-shadow:0 5px 0 var(--c1-soft)}
+  .spec h2{margin:0 0 4px;color:var(--c1);font-size:1.15rem;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .spec h2 small{color:var(--muted);font-weight:500;font-size:.85rem}
+  .topic{margin-top:12px}
+  .topic h3{margin:0 0 4px;font-size:.98rem;color:var(--c2)}
+  .topic ul{margin:0;padding-left:1.2em}
+  .topic li{margin:.3em 0}
+  .topic li::marker{color:var(--c2)}
+  sup a{color:var(--c2);text-decoration:none;font-weight:700;font-size:.78em;margin-left:1px}
+  sup a:hover{text-decoration:underline}
+  .dag{color:var(--c1);font-weight:700;font-size:.8em;margin-left:2px;cursor:help;vertical-align:super}
+  details.refs{margin-top:12px;font-size:.84rem}
+  details.refs summary{cursor:pointer;color:var(--c1);font-weight:700}
+  details.refs ol{margin:.4em 0 0;padding-left:1.6em;color:#2F3A47}
+  details.refs li{margin:.2em 0}
+  .recent{margin-top:10px;background:var(--c2-soft);border:2px dashed var(--c2);border-radius:16px;padding:10px 14px;font-size:.86rem}
+  .recent h4{margin:0 0 4px;color:var(--c2);font-size:.92rem}
+  .recent h4 small{color:var(--muted);font-weight:500}
+  .recent ul{margin:0;padding-left:1.2em}
+  .recent li{margin:.25em 0}
+  .recent .meta{color:var(--muted);font-size:.8rem}
+  .recent details summary{cursor:pointer;color:var(--c1);font-weight:700;margin-top:4px}
+  mark{background:var(--c2-soft);color:inherit;border-radius:3px}
+  .empty{background:#fff;border:2.5px dashed var(--c1);border-radius:22px;padding:28px;text-align:center;color:var(--muted)}
+  .note{background:#fff;border:2.5px dashed var(--c1);border-radius:22px;padding:14px 18px;font-size:.86rem;color:#2F3A47;margin-top:24px}
+  footer{background:var(--c1);color:#fff;text-align:center;padding:22px 20px;font-size:.88rem;border-top:6px solid var(--c2)}
+  footer small{display:block;opacity:.75;margin-top:6px}
+
+  .tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .tools label.chk{font-size:.88rem;color:var(--c1);font-weight:700;display:flex;gap:6px;align-items:center;cursor:pointer}
+  .month{margin:18px 0 8px;color:var(--c1);font-size:1.05rem;border-bottom:2px dashed var(--line);padding-bottom:4px}
+  .conf{background:#fff;border:2.5px solid var(--c1);border-radius:18px;padding:12px 16px;margin-bottom:12px;box-shadow:0 4px 0 var(--c1-soft);display:grid;grid-template-columns:118px 1fr;gap:12px}
+  .conf.past{opacity:.55}
+  .date{background:var(--c1);color:#fff;border-radius:14px;text-align:center;padding:8px 4px;font-weight:700;line-height:1.3;align-self:start}
+  .date small{display:block;font-weight:500;font-size:.75rem;opacity:.85}
+  .conf h3{margin:0;font-size:1.02rem}
+  .conf h3 a{color:var(--c1);text-decoration:none}
+  .conf h3 a:hover{text-decoration:underline}
+  .conf .full{color:var(--muted);font-size:.84rem}
+  .conf .where{margin-top:4px;font-size:.9rem}
+  .tags{margin-top:6px;display:flex;gap:6px;flex-wrap:wrap}
+  .tag{font-size:.75rem;border-radius:999px;padding:1px 9px;border:1.5px solid var(--c1);color:var(--c1);background:var(--c1-soft)}
+  .tag.src-official{border-color:#2E7D32;color:#2E7D32;background:#E8F5E9}
+  .tag.src-other{border-color:var(--c2);color:var(--c2);background:var(--c2-soft)}
+  .remark{font-size:.8rem;color:var(--c2);margin-top:4px}
+  .soon{font-size:.75rem;background:var(--c2);color:#fff;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+  .pending{background:#fff;border:2.5px dashed var(--c1);border-radius:18px;padding:12px 16px;font-size:.88rem;margin-top:18px}
+  .pending ul{margin:.3em 0 0;padding-left:1.2em}
+  @media (max-width:560px){.conf{grid-template-columns:1fr}.date{display:flex;gap:8px;justify-content:center}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top"><h1>兒科次專科<span>國際會議</span></h1></div>
+    <p>兒科綜合與 22 個次專科主要學會年會的日期、地點與官網連結，每月自動重新查證並補上新年度會議。</p>
+    <nav class="tabs"><a href="./">📰 文獻週報</a><a href="notes.html">📒 重點筆記</a><a href="conferences.html" class="on">🗓️ 國際會議</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="bar">
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#12355B" stroke-width="2.8"/><path d="M15.5 15.5l5 5" stroke="#E4572E" stroke-width="3.2" stroke-linecap="round"/></svg>
+      <input type="search" id="q" placeholder="搜尋會議名稱或城市（例如 ESPID、Berlin）" aria-label="搜尋會議">
+    </label>
+    <div class="tools">
+      <label class="specsel">📂 分科 <select id="spec" aria-label="次專科"></select></label>
+      <label class="chk"><input type="checkbox" id="past"> 顯示已結束的會議</label>
+    </div>
+  </div>
+  <div class="info" id="info">載入中…</div>
+  <div id="list"></div>
+  <div id="pend"></div>
+
+  <div class="note">
+    <b>關於這份列表</b>：收錄兒科綜合與各次專科主要學會的國際年會。每一筆的日期與地點都以網路搜尋核對；
+    <span class="tag src-official">官網</span> 表示資料取自主辦學會或官方會議網站，
+    <span class="tag src-other">第三方</span> 表示取自會議資料庫或合作單位頁面，可能有誤差。
+    營利性「世界大會」類活動不收錄。列表每月 1 日自動重新查證並補上新公布的會議；報名與訂房前請務必再看官網。
+  </div>
+</main>
+
+<footer>
+  製作者 <strong>JH CHIU MD</strong> · 協作 <strong>Claude 5.5</strong>
+  <small id="upd"></small>
+</footer>
+<script>
+const $ = id => document.getElementById(id);
+const SPECS = {general:"General Pediatrics", adolescent:"Adolescent", allergy:"Allergy/Immunology", cardiology:"Cardiology", abuse:"Child Abuse", critical:"Critical Care", dbp:"Developmental-Behavioral", emergency:"Emergency", endocrinology:"Endocrinology", gi:"Gastroenterology", hemonc:"Hematology/Oncology", hospital:"Hospital Medicine", infectious:"Infectious Diseases", neonatology:"Neonatology", nephrology:"Nephrology", pulmonology:"Pulmonology", rheumatology:"Rheumatology", neurology:"Neurology", dermatology:"Dermatology", genetics:"Genetics/Metabolism", rehab:"Rehabilitation", sleep:"Sleep", palliative:"Palliative Care"};
+let DATA = null;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const today = new Date().toISOString().slice(0, 10);
+const MON = ["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"];
+function fmt(a, b) {
+  const [ya, ma, da] = a.split("-").map(Number), [yb, mb, db] = b.split("-").map(Number);
+  if (ma === mb) return `${ma}/${da}–${db}`;
+  return `${ma}/${da}–${mb}/${db}`;
+}
+function opts() {
+  const cur = new URLSearchParams(location.search).get("s") || location.hash.slice(1) || "all";
+  const count = k => DATA.items.filter(i => k === "all" || i.specs.includes(k)).length;
+  $("spec").innerHTML = `<option value="all">All (${count("all")})</option>` +
+    Object.entries(SPECS).map(([k, v]) => `<option value="${k}"${k === cur ? " selected" : ""}>${v} (${count(k)})</option>`).join("");
+  if (SPECS[cur]) $("spec").value = cur;
+}
+function render() {
+  const s = $("spec").value, q = $("q").value.trim().toLowerCase(), showPast = $("past").checked;
+  let list = DATA.items.filter(i => (s === "all" || i.specs.includes(s)) &&
+    (!q || (i.name + " " + i.short + " " + i.city + " " + i.country).toLowerCase().includes(q)) &&
+    (showPast || i.end >= today));
+  list.sort((a, b) => a.start.localeCompare(b.start));
+  const soonLimit = new Date(Date.now() + 60 * 864e5).toISOString().slice(0, 10);
+  let html = "", lastM = "";
+  for (const i of list) {
+    const m = i.start.slice(0, 7);
+    if (m !== lastM) { html += `<h2 class="month">${m.slice(0, 4)} 年 ${MON[+m.slice(5) - 1]}</h2>`; lastM = m; }
+    const past = i.end < today, soon = !past && i.start <= soonLimit;
+    html += `<div class="conf${past ? " past" : ""}">
+      <div class="date">${fmt(i.start, i.end)}<small>${i.start.slice(0, 4)}</small></div>
+      <div><h3><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.short)}</a>${soon ? '<span class="soon">即將舉行</span>' : ""}${past ? '<span class="soon" style="background:#8892a0">已結束</span>' : ""}</h3>
+      <div class="full">${esc(i.name)}</div>
+      <div class="where">📍 ${esc(i.city)}${i.country && i.country !== "Virtual" ? "，" + esc(i.country) : ""}</div>
+      <div class="tags">${i.specs.map(k => `<span class="tag">${esc(SPECS[k] || k)}</span>`).join("")}<span class="tag src-${i.src}">${i.src === "official" ? "官網" : "第三方"}</span></div>
+      ${i.remark ? `<div class="remark">⚠️ ${esc(i.remark)}</div>` : ""}</div></div>`;
+  }
+  $("list").innerHTML = html || '<div class="empty">沒有符合條件的會議。</div>';
+  $("info").innerHTML = `顯示 <b>${list.length}</b> 場會議` + (showPast ? "" : "（已隱藏結束的會議）");
+  const pend = (DATA.pending || []).filter(p => s === "all" || p.specs.includes(s));
+  $("pend").innerHTML = pend.length ? `<div class="pending"><b>⏳ 尚未公布日期</b><ul>${pend.map(p => `<li>${esc(p.short)}：${esc(p.remark)}</li>`).join("")}</ul></div>` : "";
+}
+$("spec").addEventListener("change", () => { render(); history.replaceState(null, "", $("spec").value === "all" ? location.pathname : "#" + $("spec").value); });
+$("past").addEventListener("change", render);
+let t = null; $("q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(render, 200); });
+fetch("conferences.json?t=" + Date.now(), {cache: "no-store"}).then(r => r.json()).then(d => {
+  DATA = d; opts(); render();
+  $("upd").textContent = `最後查證：${d.updated}`;
+}).catch(e => { $("info").textContent = "資料載入失敗，請重新整理。"; console.error(e); });
+</script>
+<script data-goatcounter="https://cxrfile2.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

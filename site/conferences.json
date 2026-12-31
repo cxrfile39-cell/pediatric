@@ -1,0 +1,563 @@
+{
+ "updated": "2027-01-01",
+ "note": "日期與地點逐一以搜尋結果核對；src=official 為主辦單位或其官方會議網站，src=other 為第三方會議資料庫或合作單位頁面，出發前請以官網為準。",
+ "items": [
+  {
+   "name": "Chadwick Conference on Child and Family Maltreatment (42nd, San Diego Conference)",
+   "short": "Chadwick 2027",
+   "specs": [
+    "abuse"
+   ],
+   "start": "2027-01-24",
+   "end": "2027-01-28",
+   "city": "線上",
+   "country": "Virtual",
+   "url": "https://www.chadwickcenter.org/conference/",
+   "src": "official",
+   "remark": "2027 年改為全線上"
+  },
+  {
+   "name": "ACEP Accelerate – Pediatric Emergency Medicine Assembly",
+   "short": "ACEP PEM Assembly",
+   "specs": [
+    "emergency"
+   ],
+   "start": "2027-01-25",
+   "end": "2027-01-27",
+   "city": "Lake Buena Vista, FL",
+   "country": "USA",
+   "url": "https://www.acep.org/pem",
+   "src": "official"
+  },
+  {
+   "name": "AAAAI Annual Meeting (AAAAI/WAO Joint Congress)",
+   "short": "AAAAI 2027",
+   "specs": [
+    "allergy"
+   ],
+   "start": "2027-02-19",
+   "end": "2027-02-22",
+   "city": "New Orleans",
+   "country": "USA",
+   "url": "https://annualmeeting.aaaai.org/",
+   "src": "official"
+  },
+  {
+   "name": "Society for Adolescent Health and Medicine Annual Meeting",
+   "short": "SAHM 2027",
+   "specs": [
+    "adolescent"
+   ],
+   "start": "2027-03-02",
+   "end": "2027-03-05",
+   "city": "Chicago",
+   "country": "USA",
+   "url": "https://adolescenthealth.org/2027-annual-meeting/",
+   "src": "official"
+  },
+  {
+   "name": "21st Congress of the International Pediatric Nephrology Association",
+   "short": "IPNA 2027",
+   "specs": [
+    "nephrology"
+   ],
+   "start": "2027-03-09",
+   "end": "2027-03-13",
+   "city": "Kyoto",
+   "country": "Japan",
+   "url": "https://theipna.org/ipna-congress/",
+   "src": "official"
+  },
+  {
+   "name": "SCCM Critical Care Congress",
+   "short": "SCCM 2027",
+   "specs": [
+    "critical"
+   ],
+   "start": "2027-03-14",
+   "end": "2027-03-16",
+   "city": "San Diego",
+   "country": "USA",
+   "url": "https://www.sccm.org/Annual-Congress/Future-Congress-Dates",
+   "src": "official"
+  },
+  {
+   "name": "Annual Assembly of Hospice and Palliative Care (AAHPM/HPNA)",
+   "short": "AAHPM 2027",
+   "specs": [
+    "palliative"
+   ],
+   "start": "2027-03-17",
+   "end": "2027-03-20",
+   "city": "Pittsburgh",
+   "country": "USA",
+   "url": "https://aahpm.org/education-events/annual-assembly",
+   "src": "official"
+  },
+  {
+   "name": "17th Congress of the European Paediatric Neurology Society",
+   "short": "EPNS 2027",
+   "specs": [
+    "neurology"
+   ],
+   "start": "2027-04-06",
+   "end": "2027-04-10",
+   "city": "Barcelona",
+   "country": "Spain",
+   "url": "https://www.epns.info/epns-congresses/",
+   "src": "official",
+   "remark": "實體＋線上"
+  },
+  {
+   "name": "ACMG Annual Clinical Genetics Meeting",
+   "short": "ACMG 2027",
+   "specs": [
+    "genetics"
+   ],
+   "start": "2027-04-13",
+   "end": "2027-04-17",
+   "city": "Minneapolis",
+   "country": "USA",
+   "url": "https://acmgmeeting.net/about-acmg/future-meetings",
+   "src": "official"
+  },
+  {
+   "name": "65th Annual ESPE Meeting",
+   "short": "ESPE 2027",
+   "specs": [
+    "endocrinology"
+   ],
+   "start": "2027-04-29",
+   "end": "2027-05-01",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "url": "https://www.eurospe.org/event/the-65th-annual-espe-meeting-2027-29-april-01-may-2027/",
+   "src": "official"
+  },
+  {
+   "name": "Pediatric Academic Societies Meeting",
+   "short": "PAS 2027",
+   "specs": [
+    "general"
+   ],
+   "start": "2027-04-30",
+   "end": "2027-05-03",
+   "city": "Minneapolis",
+   "country": "USA",
+   "url": "https://www.pas-meeting.org/2027-attendee/",
+   "src": "official"
+  },
+  {
+   "name": "ASPHO Conference",
+   "short": "ASPHO 2027",
+   "specs": [
+    "hemonc"
+   ],
+   "start": "2027-05-11",
+   "end": "2027-05-14",
+   "city": "Montréal",
+   "country": "Canada",
+   "url": "https://oncodaily.com/event/aspho-conference-563614",
+   "src": "other"
+  },
+  {
+   "name": "Pediatric Endocrine Society Annual Meeting",
+   "short": "PES 2027",
+   "specs": [
+    "endocrinology"
+   ],
+   "start": "2027-05-13",
+   "end": "2027-05-16",
+   "city": "Minneapolis",
+   "country": "USA",
+   "url": "https://touchendocrinology.com/supplier/pediatric-endocrine-society/",
+   "src": "other"
+  },
+  {
+   "name": "26th ESPD Congress (European Society for Pediatric Dermatology)",
+   "short": "ESPD 2027",
+   "specs": [
+    "dermatology"
+   ],
+   "start": "2027-05-13",
+   "end": "2027-05-15",
+   "city": "Bucharest",
+   "country": "Romania",
+   "url": "https://espd.info/",
+   "src": "official"
+  },
+  {
+   "name": "ATS International Conference",
+   "short": "ATS 2027",
+   "specs": [
+    "pulmonology",
+    "critical",
+    "sleep"
+   ],
+   "start": "2027-05-14",
+   "end": "2027-05-19",
+   "city": "New Orleans",
+   "country": "USA",
+   "url": "https://conferenceinc.net/event/ats-international-conference-2027-new-orleans/",
+   "src": "other"
+  },
+  {
+   "name": "INSAR Annual Meeting (International Society for Autism Research)",
+   "short": "INSAR 2027",
+   "specs": [
+    "dbp"
+   ],
+   "start": "2027-05-18",
+   "end": "2027-05-21",
+   "city": "Cape Town",
+   "country": "South Africa",
+   "url": "https://insar.confex.com/insar/2027/cfp.cgi",
+   "src": "official"
+  },
+  {
+   "name": "60th Annual Meeting of the AEPC (European Paediatric and Congenital Cardiology)",
+   "short": "AEPC 2027",
+   "specs": [
+    "cardiology"
+   ],
+   "start": "2027-05-19",
+   "end": "2027-05-22",
+   "city": "Prague",
+   "country": "Czech Republic",
+   "url": "https://www.emedevents.com/c/medical-conferences-2027/60th-annual-meeting-of-the-association-for-european-paediatric-and-congenital-cardiology-aepc-2027",
+   "src": "other"
+  },
+  {
+   "name": "10th EAP Congress & Mastercourse (European Academy of Paediatrics)",
+   "short": "EAP 2027",
+   "specs": [
+    "general"
+   ],
+   "start": "2027-05-20",
+   "end": "2027-05-23",
+   "city": "Barcelona",
+   "country": "Spain",
+   "url": "https://www.nvk.nl/?p=35683",
+   "src": "other"
+  },
+  {
+   "name": "SIOP Asia Congress",
+   "short": "SIOP Asia 2027",
+   "specs": [
+    "hemonc"
+   ],
+   "start": "2027-05-24",
+   "end": "2027-05-26",
+   "city": "Tashkent",
+   "country": "Uzbekistan",
+   "url": "https://oncodaily.com/societies/siop-629929",
+   "src": "other"
+  },
+  {
+   "name": "45th Annual Meeting of ESPID (European Society for Paediatric Infectious Diseases)",
+   "short": "ESPID 2027",
+   "specs": [
+    "infectious"
+   ],
+   "start": "2027-05-31",
+   "end": "2027-06-04",
+   "city": "Berlin",
+   "country": "Germany",
+   "url": "https://espidmeeting.org/",
+   "src": "official",
+   "remark": "實體＋線上"
+  },
+  {
+   "name": "SLEEP 2027 (APSS Annual Meeting)",
+   "short": "SLEEP 2027",
+   "specs": [
+    "sleep"
+   ],
+   "start": "2027-06-06",
+   "end": "2027-06-09",
+   "city": "Denver",
+   "country": "USA",
+   "url": "https://sleepresearchsociety.org/annual-meeting/",
+   "src": "official"
+  },
+  {
+   "name": "EULAR European Congress of Rheumatology",
+   "short": "EULAR 2027",
+   "specs": [
+    "rheumatology"
+   ],
+   "start": "2027-06-09",
+   "end": "2027-06-12",
+   "city": "Berlin",
+   "country": "Germany",
+   "url": "https://congress.eular.org/programme",
+   "src": "official"
+  },
+  {
+   "name": "EAACI Congress",
+   "short": "EAACI 2027",
+   "specs": [
+    "allergy"
+   ],
+   "start": "2027-06-11",
+   "end": "2027-06-14",
+   "city": "Helsinki",
+   "country": "Finland",
+   "url": "https://eaaci.org/eaaci-congress-2027/",
+   "src": "official"
+  },
+  {
+   "name": "22nd ESCAP International Congress (European Child and Adolescent Psychiatry)",
+   "short": "ESCAP 2027",
+   "specs": [
+    "dbp",
+    "adolescent"
+   ],
+   "start": "2027-06-24",
+   "end": "2027-06-26",
+   "city": "Athens",
+   "country": "Greece",
+   "url": "https://www.thisisathens.org/acvb/events-escap-22nd-international-congress-2027",
+   "src": "other"
+  },
+  {
+   "name": "Society for Pediatric Dermatology 52nd Annual Meeting",
+   "short": "SPD 2027",
+   "specs": [
+    "dermatology"
+   ],
+   "start": "2027-07-07",
+   "end": "2027-07-10",
+   "city": "（地點未公布）",
+   "country": "USA",
+   "url": "https://pedsderm.net/events/52nd-annual-meeting/",
+   "src": "official"
+  },
+  {
+   "name": "Pediatric Hospital Medicine (PHM) Meeting",
+   "short": "PHM 2027",
+   "specs": [
+    "hospital"
+   ],
+   "start": "2027-07-29",
+   "end": "2027-08-01",
+   "city": "New Orleans",
+   "country": "USA",
+   "url": "https://www.emedevents.com/c/medical-conferences-2027/pediatric-hospital-medicine-phm-meeting-2027",
+   "src": "other"
+  },
+  {
+   "name": "59th Annual Congress of SIOP (International Society of Paediatric Oncology)",
+   "short": "SIOP 2027",
+   "specs": [
+    "hemonc"
+   ],
+   "start": "2027-09-08",
+   "end": "2027-09-11",
+   "city": "Sydney",
+   "country": "Australia",
+   "url": "https://siop-online.org/event/siop-2027/",
+   "src": "official",
+   "remark": "SIOP 另一頁面寫 9/7–10，以官網最新公告為準"
+  },
+  {
+   "name": "32nd International Pediatric Association (IPA) Congress",
+   "short": "IPA 2027",
+   "specs": [
+    "general"
+   ],
+   "start": "2027-09-11",
+   "end": "2027-09-13",
+   "city": "Kigali",
+   "country": "Rwanda",
+   "url": "https://www.rcb.rw/International-Pedriatics-Association.html",
+   "src": "other",
+   "remark": "各來源日期不一（9/10–13 或 9/10–12）"
+  },
+  {
+   "name": "ERS Congress (European Respiratory Society)",
+   "short": "ERS 2027",
+   "specs": [
+    "pulmonology"
+   ],
+   "start": "2027-09-11",
+   "end": "2027-09-14",
+   "city": "Milan",
+   "country": "Italy",
+   "url": "https://www.ersnet.org/congress-and-events/congress",
+   "src": "official"
+  },
+  {
+   "name": "AACPDM 81st Annual Meeting (Cerebral Palsy and Developmental Medicine)",
+   "short": "AACPDM 2027",
+   "specs": [
+    "rehab",
+    "dbp"
+   ],
+   "start": "2027-09-22",
+   "end": "2027-09-25",
+   "city": "Denver",
+   "country": "USA",
+   "url": "https://www.aacpdm.org/",
+   "src": "official"
+  },
+  {
+   "name": "59th ESPN Annual Meeting (European Society for Paediatric Nephrology)",
+   "short": "ESPN 2027",
+   "specs": [
+    "nephrology"
+   ],
+   "start": "2027-10-04",
+   "end": "2027-10-08",
+   "city": "Florence",
+   "country": "Italy",
+   "url": "https://www.espn-online.org/next-events",
+   "src": "official",
+   "remark": "官網列 10/4 開始；結束日來自第三方"
+  },
+  {
+   "name": "IDWeek (IDSA/PIDS/SHEA/HIVMA/SIDP)",
+   "short": "IDWeek 2027",
+   "specs": [
+    "infectious"
+   ],
+   "start": "2027-10-06",
+   "end": "2027-10-09",
+   "city": "Boston",
+   "country": "USA",
+   "url": "https://intuitionlabs.ai/conferences/idweek-2027",
+   "src": "other"
+  },
+  {
+   "name": "AAP National Conference & Exhibition",
+   "short": "AAP NCE 2027",
+   "specs": [
+    "general"
+   ],
+   "start": "2027-10-15",
+   "end": "2027-10-19",
+   "city": "Chicago",
+   "country": "USA",
+   "url": "https://aapexperience.org/future-dates/",
+   "src": "official"
+  },
+  {
+   "name": "53rd Annual ISPAD Conference (Pediatric and Adolescent Diabetes)",
+   "short": "ISPAD 2027",
+   "specs": [
+    "endocrinology"
+   ],
+   "start": "2027-10-20",
+   "end": "2027-10-23",
+   "city": "Dublin",
+   "country": "Ireland",
+   "url": "https://www.ispad.org/events/annual-conference/future-conferences/dublin-ireland-2027.html",
+   "src": "official"
+  },
+  {
+   "name": "7th Congress of the joint European Neonatal Societies",
+   "short": "jENS 2027",
+   "specs": [
+    "neonatology"
+   ],
+   "start": "2027-10-21",
+   "end": "2027-10-25",
+   "city": "Bilbao",
+   "country": "Spain",
+   "url": "https://www.espr.eu/news/news-detail/Save-the-date-for-the-7th-Congress-of-the-joint-European-Neonata/594",
+   "src": "official"
+  },
+  {
+   "name": "AACAP Annual Meeting (Child and Adolescent Psychiatry)",
+   "short": "AACAP 2027",
+   "specs": [
+    "dbp",
+    "adolescent"
+   ],
+   "start": "2027-10-25",
+   "end": "2027-10-30",
+   "city": "New York",
+   "country": "USA",
+   "url": "https://www.aacap.org/AACAP/CME_and_Meetings/Future_Annual_Meetings.aspx",
+   "src": "official"
+  },
+  {
+   "name": "NASPGHAN Postgraduate Course and Annual Meeting",
+   "short": "NASPGHAN 2027",
+   "specs": [
+    "gi"
+   ],
+   "start": "2027-11-02",
+   "end": "2027-11-06",
+   "city": "Nashville",
+   "country": "USA",
+   "url": "https://www.emedevents.com/c/medical-conferences-2027/2027-north-american-society-for-pediatric-gastroenterology-hepatology-and-nutrition-naspghan-postgraduate-course-and-annual-meeting",
+   "src": "other"
+  },
+  {
+   "name": "ISPCAN International Congress",
+   "short": "ISPCAN 2027",
+   "specs": [
+    "abuse"
+   ],
+   "start": "2027-11-07",
+   "end": "2027-11-11",
+   "city": "Lugano",
+   "country": "Switzerland",
+   "url": "https://ispcan.org/congresses/lugano-2027/",
+   "src": "official"
+  }
+ ],
+ "pending": [
+  {
+   "short": "ESPGHAN 2027",
+   "specs": [
+    "gi"
+   ],
+   "remark": "第 59 屆年會，日期地點尚未公布"
+  },
+  {
+   "short": "ESPNIC 2027",
+   "specs": [
+    "critical",
+    "neonatology"
+   ],
+   "remark": "預計 2027 年 6 月，細節未公布"
+  },
+  {
+   "short": "PReS 2027",
+   "specs": [
+    "rheumatology"
+   ],
+   "remark": "預計 2027 年 9 月，細節未公布"
+  },
+  {
+   "short": "ECFS 2027",
+   "specs": [
+    "pulmonology"
+   ],
+   "remark": "法國里爾，日期未公布"
+  },
+  {
+   "short": "Hot Topics in Neonatology 2027",
+   "specs": [
+    "neonatology"
+   ],
+   "remark": "預計 2027 年 12 月（美國），日期未公布"
+  },
+  {
+   "short": "Child Neurology Society 2027",
+   "specs": [
+    "neurology"
+   ],
+   "remark": "日期地點未公布"
+  },
+  {
+   "short": "SDBP 2027",
+   "specs": [
+    "dbp"
+   ],
+   "remark": "日期地點未公布"
+  }
+ ]
+}
