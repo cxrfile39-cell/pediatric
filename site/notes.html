@@ -92,7 +92,7 @@
   <div class="note" id="about">
     <b>關於這份筆記</b>：筆記內容以英文撰寫（不另做中文翻譯）。主題依 ABP 各次專科 Content Outline 挑選，每條重點只寫來源直接支持的內容，並附上 PubMed（PMID）或官方指引連結；
     多數主題只收錄核心重點，會分批擴充。每條都已核對來源：一般條目與 PubMed 摘要內容一致；標 <b>†</b> 者因摘要未載明細節（或 PubMed 無摘要），是依指引或文章全文的建議撰寫，建議點開原文確認。
-    各科上方的「🆕 近期新指引」由網站每週一抓到的新指引自動列出（近 12 週），只附標題與連結、尚未整理成重點；確認後才會改寫為正式條目。
+    各科上方的「🆕 近期新指引」由網站每週一抓到的新指引自動列出（近 12 週），只附標題與連結；每週一下午由 Claude 逐篇讀過，有具體結論的改寫成正式條目並標 ✓，其餘保留連結。
     內容為學習整理，臨床決策請以原文與最新指引為準。
   </div>
 </main>
@@ -120,9 +120,9 @@ function recentBlock(s, words) {
   const list = RECENT.items.filter(g => (g.specialties || []).includes(s.name) &&
     (!words.length || words.every(w => (g.title + " " + g.journal).toLowerCase().includes(w))));
   if (!list.length) return "";
-  const li = g => `<li><a href="https://pubmed.ncbi.nlm.nih.gov/${esc(g.pmid)}/" target="_blank" rel="noopener">${hl(g.title)}</a> <span class="meta">${esc(g.journal)} · ${esc(g.date)}</span></li>`;
+  const li = g => `<li><a href="https://pubmed.ncbi.nlm.nih.gov/${esc(g.pmid)}/" target="_blank" rel="noopener">${hl(g.title)}</a> <span class="meta">${DATA.refs[g.pmid] ? "✓ 已寫入重點 · " : ""}${esc(g.journal)} · ${esc(g.date)}</span></li>`;
   const head = list.slice(0, 3).map(li).join(""), rest = list.slice(3).map(li).join("");
-  return `<div class="recent"><h4>🆕 近期新指引 <small>（每週自動收錄 ${RECENT.from}～${RECENT.to}，共 ${list.length} 篇；尚未整理成重點，請點原文）</small></h4>
+  return `<div class="recent"><h4>🆕 近期新指引 <small>（每週自動收錄 ${RECENT.from}～${RECENT.to}，共 ${list.length} 篇；標 ✓ 的已寫進下方重點，其餘請點原文）</small></h4>
     <ul>${head}</ul>${rest ? `<details><summary>顯示其餘 ${list.length - 3} 篇</summary><ul>${rest}</ul></details>` : ""}</div>`;
 }
 function render() {
